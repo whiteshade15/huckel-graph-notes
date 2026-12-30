@@ -20,6 +20,7 @@ Four further notes, on crystals and lattice polymers. Full texts in French, with
 | [graphene-fragments](graphene-fragments) | The exact number of graphene fragments of N atoms with the most bonds |
 | [graphene-polymers](graphene-polymers) | The largest number of contacts of a chain or ring polymer on the honeycomb lattice |
 | [cubic-lattice-rings](cubic-lattice-rings) | The largest number of contacts of a ring polymer on the cubic lattice |
+| [zeolite-aluminium-limits](zeolite-aluminium-limits) | The largest aluminium content of 23 zeolite frameworks when no ring of five holds two aluminium atoms |
 
 Four older notes. Each one starts with what is already known, what is not proved and what has not been checked.
 

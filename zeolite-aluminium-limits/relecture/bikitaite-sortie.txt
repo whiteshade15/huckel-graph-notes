@@ -1,0 +1,3 @@
+voisins dans l'orbite de 8, par site : Counter({3: 8})
+aretes internes a l'orbite de 8 dans chaque anneau de 5 : Counter({3: 8})
+maille 1x1x1, 4 Al dans l'orbite de 8, regle L : nombre d'anneaux a deux Al -> {8: 4}

@@ -1,0 +1,14 @@
+LP BEA T 14.0
+LP DDR T 25.5
+LP MOR L 19.2
+LP FER L 14.5
+LP MFI L 39.2
+LP MEL L 39.2
+BEA T (2, 2, 1) (13.5, 13.5, 'OPTIMAL')
+BEA T (1, 2, 2) (13.25, 13.25, 'OPTIMAL')
+DDR T (1, 1, 2) (22.5, 22.5, 'OPTIMAL')
+FER L (1, 1, 4) (14.25, 14.25, 'OPTIMAL')
+MFI L (1, 1, 2) (38.0, 38.0, 'OPTIMAL')
+MFI L (2, 1, 1) (36.0, 36.0, 'OPTIMAL')
+MEL L (1, 1, 2) (38.0, 38.5, 'FEASIBLE')
+BIK : contenu des anneaux de 5 en sites de l'orbite de 8 : Counter({4: 8})

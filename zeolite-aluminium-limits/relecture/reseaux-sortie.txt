@@ -1,0 +1,35 @@
+BEA L True anneaux5 48 48
+BIK pas de CIF RASPA
+BIK pas de CIF RASPA
+BOG L True anneaux5 48 48
+BOG T True anneaux5 48 48
+CAS pas de CIF RASPA
+CAS pas de CIF RASPA
+CFI T True anneaux5 20 20
+CON L True anneaux5 24 24
+CON T True anneaux5 24 24
+DON T True anneaux5 16 16
+FER T True anneaux5 40 40
+HEU pas de CIF RASPA
+HEU pas de CIF RASPA
+ISV T True anneaux5 32 32
+ITQ-1 T True anneaux5 48 48
+ITQ-12 T True anneaux5 8 8
+ITQ-3 T True anneaux5 32 32
+ITQ-7 T True anneaux5 32 32
+MAZ T True anneaux5 12 12
+MEI T True anneaux5 12 12
+MEL T True anneaux5 80 80
+MFI T True anneaux5 88 88
+MFS T True anneaux5 32 32
+MOR T True anneaux5 48 48
+MTW L True anneaux5 32 32
+MTW T True anneaux5 32 32
+SFF T True anneaux5 24 24
+STF T True anneaux5 12 12
+TON L True anneaux5 16 16
+TON T True anneaux5 16 16
+YUG pas de CIF RASPA
+BEA 64 orbites (suites) [4, 4, 8, 8, 8, 8, 8, 8, 8] OEIS 9 True anneaux5 48
+DDR 120 orbites (suites) [6, 6, 18, 18, 18, 18, 36] OEIS 7 True anneaux5 108
+ISV et ITQ-7 : memes suites de coordination jusqu'au rang 20 : True

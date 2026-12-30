@@ -1,0 +1,32 @@
+BEA    L n= 64 orbites=[4, 4, 8, 8, 8, 8, 8, 8, 8] anneaux5=48 avec corde=0 M=80/3 Si/Al=1.400 liaisons hors anneaux5=0 sans OEIS (suites distinctes 9, OEIS 0) OK
+BIK    L n= 12 orbites=[4, 8] anneaux5=8 avec corde=0 M=5 Si/Al=1.400 liaisons hors anneaux5=4 OEIS=oui (suites distinctes 2, OEIS 2) OK
+BIK    T n= 12 orbites=[4, 8] anneaux5=8 avec corde=0 M=3 Si/Al=3.000 liaisons hors anneaux5=4 OEIS=oui (suites distinctes 2, OEIS 2) OK
+BOG    L n= 96 orbites=[16, 16, 16, 16, 16, 16] anneaux5=48 avec corde=0 M=40 Si/Al=1.400 liaisons hors anneaux5=32 OEIS=oui (suites distinctes 6, OEIS 6) OK
+BOG    T n= 96 orbites=[16, 16, 16, 16, 16, 16] anneaux5=48 avec corde=0 M=24 Si/Al=3.000 liaisons hors anneaux5=32 OEIS=oui (suites distinctes 6, OEIS 6) OK
+CAS    L n= 24 orbites=[8, 8, 8] anneaux5=16 avec corde=0 M=10 Si/Al=1.400 liaisons hors anneaux5=4 OEIS=oui (suites distinctes 3, OEIS 3) OK
+CAS    T n= 24 orbites=[8, 8, 8] anneaux5=16 avec corde=0 M=6 Si/Al=3.000 liaisons hors anneaux5=4 OEIS=oui (suites distinctes 3, OEIS 3) OK
+CFI    T n= 32 orbites=[4, 4, 8, 8, 8] anneaux5=20 avec corde=0 M=8 Si/Al=3.000 liaisons hors anneaux5=8 OEIS=oui (suites distinctes 5, OEIS 5) OK
+CON    L n= 56 orbites=[8, 8, 8, 8, 8, 8, 8] anneaux5=24 avec corde=0 M=24 Si/Al=1.333 liaisons hors anneaux5=28 OEIS=oui (suites distinctes 7, OEIS 7) OK
+CON    T n= 56 orbites=[8, 8, 8, 8, 8, 8, 8] anneaux5=24 avec corde=0 M=14 Si/Al=3.000 liaisons hors anneaux5=28 OEIS=oui (suites distinctes 7, OEIS 7) OK
+DON    T n= 64 orbites=[8, 8, 8, 8, 8, 8, 8, 8] anneaux5=16 avec corde=0 M=16 Si/Al=3.000 liaisons hors anneaux5=56 OEIS=oui (suites distinctes 5, OEIS 5) OK
+FER    T n= 36 orbites=[4, 8, 8, 16] anneaux5=40 avec corde=0 M=7 Si/Al=4.143 liaisons hors anneaux5=4 OEIS=oui (suites distinctes 4, OEIS 4) OK
+HEU    L n= 36 orbites=[4, 8, 8, 8, 8] anneaux5=24 avec corde=0 M=16 Si/Al=1.250 liaisons hors anneaux5=4 OEIS=oui (suites distinctes 5, OEIS 5) OK
+HEU    T n= 36 orbites=[4, 8, 8, 8, 8] anneaux5=24 avec corde=0 M=8 Si/Al=3.500 liaisons hors anneaux5=4 OEIS=oui (suites distinctes 5, OEIS 5) OK
+ISV    T n= 64 orbites=[8, 8, 16, 16, 16] anneaux5=32 avec corde=0 M=16 Si/Al=3.000 liaisons hors anneaux5=40 OEIS=oui (suites distinctes 5, OEIS 5) OK
+ITQ-1  T n= 72 orbites=[4, 4, 4, 12, 12, 12, 12, 12] anneaux5=48 avec corde=0 M=33/2 Si/Al=3.364 liaisons hors anneaux5=24 OEIS=oui (suites distinctes 8, OEIS 8) OK
+ITQ-12 T n= 24 orbites=[8, 8, 8] anneaux5=8 avec corde=0 M=8 Si/Al=2.000 liaisons hors anneaux5=16 OEIS=oui (suites distinctes 3, OEIS 3) OK
+ITQ-3  T n= 64 orbites=[16, 16, 16, 16] anneaux5=32 avec corde=0 M=14 Si/Al=3.571 liaisons hors anneaux5=16 OEIS=oui (suites distinctes 4, OEIS 4) OK
+ITQ-7  T n= 64 orbites=[8, 8, 16, 16, 16] anneaux5=32 avec corde=0 M=16 Si/Al=3.000 liaisons hors anneaux5=40 OEIS=oui (suites distinctes 5, OEIS 5) OK
+MAZ    T n= 36 orbites=[12, 24] anneaux5=12 avec corde=0 M=9 Si/Al=3.000 liaisons hors anneaux5=24 OEIS=oui (suites distinctes 2, OEIS 2) OK
+MEI    T n= 34 orbites=[4, 6, 12, 12] anneaux5=12 avec corde=0 M=12 Si/Al=1.833 liaisons hors anneaux5=26 OEIS=oui (suites distinctes 4, OEIS 4) OK
+MEL    T n= 96 orbites=[8, 8, 16, 16, 16, 16, 16] anneaux5=80 avec corde=0 M=20 Si/Al=3.800 liaisons hors anneaux5=32 OEIS=oui (suites distinctes 7, OEIS 7) OK
+MFI    T n= 96 orbites=[8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8] anneaux5=88 avec corde=0 M=20 Si/Al=3.800 liaisons hors anneaux5=16 OEIS=oui (suites distinctes 12, OEIS 12) OK
+MFS    T n= 36 orbites=[2, 2, 4, 4, 4, 4, 8, 8] anneaux5=32 avec corde=0 M=8 Si/Al=3.500 liaisons hors anneaux5=2 OEIS=oui (suites distinctes 8, OEIS 8) OK
+MOR    T n= 48 orbites=[8, 8, 16, 16] anneaux5=48 avec corde=0 M=8 Si/Al=5.000 liaisons hors anneaux5=8 OEIS=oui (suites distinctes 4, OEIS 4) OK
+MTW    L n= 56 orbites=[8, 8, 8, 8, 8, 8, 8] anneaux5=32 avec corde=0 M=24 Si/Al=1.333 liaisons hors anneaux5=16 OEIS=oui (suites distinctes 7, OEIS 7) OK
+MTW    T n= 56 orbites=[8, 8, 8, 8, 8, 8, 8] anneaux5=32 avec corde=0 M=16 Si/Al=2.500 liaisons hors anneaux5=16 OEIS=oui (suites distinctes 7, OEIS 7) OK
+SFF    T n= 32 orbites=[4, 4, 4, 4, 4, 4, 4, 4] anneaux5=24 avec corde=0 M=7 Si/Al=3.571 liaisons hors anneaux5=8 OEIS=oui (suites distinctes 8, OEIS 8) OK
+STF    T n= 16 orbites=[2, 2, 4, 4, 4] anneaux5=12 avec corde=0 M=4 Si/Al=3.000 liaisons hors anneaux5=4 OEIS=oui (suites distinctes 5, OEIS 5) OK
+TON    L n= 24 orbites=[4, 4, 8, 8] anneaux5=16 avec corde=0 M=10 Si/Al=1.400 liaisons hors anneaux5=8 OEIS=oui (suites distinctes 4, OEIS 4) OK
+TON    T n= 24 orbites=[4, 4, 8, 8] anneaux5=16 avec corde=0 M=6 Si/Al=3.000 liaisons hors anneaux5=8 OEIS=oui (suites distinctes 4, OEIS 4) OK
+YUG    T n= 16 orbites=[8, 8] anneaux5=8 avec corde=0 M=4 Si/Al=3.000 liaisons hors anneaux5=4 OEIS=oui (suites distinctes 2, OEIS 2) OK

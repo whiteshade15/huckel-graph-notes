@@ -1,0 +1,19 @@
+MOR regle T 8 | anneaux de 5 seuls, sans L : [((1, 1, 1), 8.0, 8.0, 'OPTIMAL'), ((2, 1, 1), 8.0, 8.0, 'OPTIMAL'), ((1, 2, 1), 8.0, 8.0, 'OPTIMAL'), ((1, 1, 2), 8.0, 8.0, 'OPTIMAL')]
+FER regle T 7 | anneaux de 5 seuls, sans L : [((1, 1, 1), 8.0, 8.0, 'OPTIMAL'), ((2, 1, 1), 8.0, 8.0, 'OPTIMAL'), ((1, 2, 1), 8.0, 8.0, 'OPTIMAL'), ((1, 1, 2), 8.0, 8.0, 'OPTIMAL')]
+YUG regle T 4 | anneaux de 5 seuls, sans L : [((1, 1, 1), 4.0, 4.0, 'OPTIMAL'), ((2, 1, 1), 4.0, 4.0, 'OPTIMAL'), ((1, 2, 1), 4.0, 4.0, 'OPTIMAL'), ((1, 1, 2), 4.0, 4.0, 'OPTIMAL')]
+HEU regle T 8 | anneaux de 5 seuls, sans L : [((1, 1, 1), 8.0, 8.0, 'OPTIMAL'), ((2, 1, 1), 8.0, 8.0, 'OPTIMAL'), ((1, 2, 1), 8.0, 8.0, 'OPTIMAL'), ((1, 1, 2), 8.0, 8.0, 'OPTIMAL')]
+MAZ regle T 9 | anneaux de 5 seuls, sans L : [((1, 1, 1), 12.0, 12.0, 'OPTIMAL'), ((2, 1, 1), 12.0, 12.0, 'OPTIMAL'), ((1, 2, 1), 12.0, 12.0, 'OPTIMAL'), ((1, 1, 2), 12.0, 12.0, 'OPTIMAL')]
+BIK regle T 3 | anneaux de 5 seuls, sans L : [((1, 1, 1), 4.0, 4.0, 'OPTIMAL'), ((2, 1, 1), 4.0, 4.0, 'OPTIMAL'), ((1, 2, 1), 4.0, 4.0, 'OPTIMAL'), ((1, 1, 2), 4.0, 4.0, 'OPTIMAL')]
+BIK 4 Al (1, 1, 1) anneaux a deux Al par maille >= 4 (borne 4, OPTIMAL)
+BIK 4 Al (2, 1, 1) anneaux a deux Al par maille >= 4 (borne 4, OPTIMAL)
+BIK 4 Al (1, 2, 1) anneaux a deux Al par maille >= 4 (borne 4, OPTIMAL)
+BIK 4 Al (1, 1, 2) anneaux a deux Al par maille >= 4 (borne 4, OPTIMAL)
+BIK 4 Al (1, 2, 2) anneaux a deux Al par maille >= 4 (borne 4, OPTIMAL)
+BIK 4 Al (2, 1, 2) anneaux a deux Al par maille >= 4 (borne 4, OPTIMAL)
+BIK 4 Al (2, 2, 1) anneaux a deux Al par maille >= 4 (borne 4, OPTIMAL)
+MAZ 10 Al (1, 1, 1) anneaux a deux Al par maille >= 2 (borne 2, OPTIMAL)
+MAZ 10 Al (1, 1, 2) anneaux a deux Al par maille >= 2 (borne 2, OPTIMAL)
+MAZ 10 Al (2, 1, 1) anneaux a deux Al par maille >= 2 (borne 0, FEASIBLE)
+HEU 9 Al (1, 1, 1) anneaux a deux Al par maille >= 2 (borne 2, OPTIMAL)
+HEU 9 Al (1, 1, 2) anneaux a deux Al par maille >= 2 (borne 2, OPTIMAL)
+HEU 9 Al (2, 1, 1) anneaux a deux Al par maille >= 2 (borne 2, OPTIMAL)
