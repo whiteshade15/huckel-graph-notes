@@ -1,0 +1,34 @@
+alpha=0.417238  constante C=2(1-psi^-2)/alpha=2.561745
+m= 2 atomes= 4 ecart=1.236e+00 ecart*psi^m=2.654949
+m= 3 atomes= 6 ecart=8.901e-01 ecart*psi^m=2.801894
+m= 4 atomes= 8 ecart=5.899e-01 ecart*psi^m=2.721605
+m= 5 atomes=10 ecart=3.851e-01 ecart*psi^m=2.603552
+m= 6 atomes=12 ecart=2.619e-01 ecart*psi^m=2.594786
+m= 7 atomes=14 ecart=1.784e-01 ecart*psi^m=2.590744
+m= 8 atomes=16 ecart=1.208e-01 ecart*psi^m=2.571341
+m= 9 atomes=18 ecart=8.224e-02 ecart*psi^m=2.565354
+m=10 atomes=20 ecart=5.613e-02 ecart*psi^m=2.565907
+m=11 atomes=22 ecart=3.826e-02 ecart*psi^m=2.563653
+m=12 atomes=24 ecart=2.609e-02 ecart*psi^m=2.562086
+m=13 atomes=26 ecart=1.780e-02 ecart*psi^m=2.562194
+m=14 atomes=28 ecart=1.215e-02 ecart*psi^m=2.562086
+m=15 atomes=30 ecart=8.288e-03 ecart*psi^m=2.561794
+m=16 atomes=32 ecart=5.655e-03 ecart*psi^m=2.561772
+m=17 atomes=34 ecart=3.859e-03 ecart*psi^m=2.561797
+m=18 atomes=36 ecart=2.633e-03 ecart*psi^m=2.561758
+m=19 atomes=38 ecart=1.796e-03 ecart*psi^m=2.561744
+m=20 atomes=40 ecart=1.226e-03 ecart*psi^m=2.561751
+m=21 atomes=42 ecart=8.364e-04 ecart*psi^m=2.561749
+m=22 atomes=44 ecart=5.707e-04 ecart*psi^m=2.561745
+m=23 atomes=46 ecart=3.894e-04 ecart*psi^m=2.561746
+m=24 atomes=48 ecart=2.657e-04 ecart*psi^m=2.561746
+m=25 atomes=50 ecart=1.813e-04 ecart*psi^m=2.561745
+m=26 atomes=52 ecart=1.237e-04 ecart*psi^m=2.561745
+m=27 atomes=54 ecart=8.440e-05 ecart*psi^m=2.561746
+m=28 atomes=56 ecart=5.759e-05 ecart*psi^m=2.561746
+m=29 atomes=58 ecart=3.929e-05 ecart*psi^m=2.561745
+m=30 atomes=60 ecart=2.681e-05 ecart*psi^m=2.561746
+Fano |det|=24, 24^(m/7) avec m=7 : 24
+min(q-log) sur (0,9] = 0.0e+00
+max |det|^(1/m) aleatoire = 1.5746 <= 24^(1/7) = 1.5746
+theoreme A : 560725 coefficients verifies, aucune violation

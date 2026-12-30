@@ -1,0 +1,7 @@
+m=2 matrices=2 violations=0 egalite_partout=1
+m=3 matrices=8 violations=0 egalite_partout=1
+m=4 matrices=56 violations=0 egalite_partout=1
+m=5 matrices=616 violations=0 egalite_partout=1
+m=6 matrices=9856 violations=0 egalite_partout=1
+m=7 matrices=216832 violations=0 egalite_partout=1
+m=8 matrices=6288128 violations=0 egalite_partout=1

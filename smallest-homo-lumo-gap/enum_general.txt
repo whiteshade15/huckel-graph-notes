@@ -1,0 +1,10 @@
+m=2 n=4 matrices=6 inversibles=3 norme_max=1.618033989 ecart_min=1.236067977 det/perm: perm=1 | Kekule unique: norme=1.618033989 ecart=1.236067977
+10 11 
+m=3 n=6 matrices=84 inversibles=29 norme_max=2.414213562 ecart_min=0.828427125 det/perm: perm=3 | Kekule unique: norme=2.246979604 ecart=0.890083736
+110 101 111 
+m=4 n=8 matrices=1626 inversibles=592 norme_max=3.811561074 ecart_min=0.524719390 det/perm: perm=3 | Kekule unique: norme=3.390256885 ecart=0.589925799
+1100 1010 0101 1011 
+m=5 n=10 matrices=50230 inversibles=18250 norme_max=6.633766416 ecart_min=0.301487854 det/perm: perm=9 | Kekule unique: norme=5.193958343 ecart=0.385062773
+11000 10110 10101 01011 00111 
+m=6 n=12 matrices=2200390 inversibles=788710 norme_max=10.367315835 ecart_min=0.192913965 det/perm: perm=11 | Kekule unique: norme=7.637832193 ecart=0.261854404
+110000 101100 101010 010110 010101 001011 

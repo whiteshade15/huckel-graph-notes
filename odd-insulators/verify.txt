@@ -1,0 +1,5 @@
+order 47 edges 60 : connected, max degree 3, invertible, zero diagonal of the inverse
+order 49 edges 61 : connected, max degree 3, invertible, zero diagonal of the inverse
+order 81 edges 740 : simple, connected, isomorphic with its conduction graph
+A = 000110011 000101100 000011111 110000111 101000101 011000010 011110001 101101001 101110110
+B = 110111011 100110100 000111000 111000000 111011101 101010010 010010010 100001100 100010001

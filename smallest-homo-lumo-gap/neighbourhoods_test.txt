@@ -1,0 +1,1 @@
+max(2log|det|-somme phi) = 4.441e-16 (doit etre <=0) ; connexes q>7 : max |det|^(1/q)=1.4352
