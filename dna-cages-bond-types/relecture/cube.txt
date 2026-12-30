@@ -1,0 +1,21 @@
+cube n=8 m=12 aut=48
+paires orientees compatibles hors etoile : 24
+taille max de classe 3
+partitions brutes a 4 classes : 2
+partitions brutes a 5 classes : 96
+noeuds 546
+  4 petit : 2
+  5 autre : 4
+  5 petit : 24
+  5 valide : 68
+orbites candidates 8 ; brutes valides 68 ; orbites valides 5
+sous-groupe engendre par les carres : 12
+valide k=5 tuiles=7 stab=4 orbite=12 enantiomeres=1 min=8 solutions(n)=1 recollements=4 seule_solution_canonique=1 tailles1/2/3=0/3/2 : 0>1,0>2, 0>4,3>7, 1>3,2>3, 1>5,4>5,7>5, 2>6,4>6,7>6,
+valide k=5 tuiles=8 stab=2 orbite=24 enantiomeres=1 min=8 solutions(n)=1 recollements=2 seule_solution_canonique=1 tailles1/2/3=0/3/2 : 0>1,0>2, 0>4,5>4, 1>3,2>3,7>3, 1>5,7>5, 2>6,4>6,7>6,
+valide k=5 tuiles=6 stab=4 orbite=12 enantiomeres=1 min=8 solutions(n)=1 recollements=4 seule_solution_canonique=1 tailles1/2/3=0/3/2 : 0>1,0>2, 0>4,5>4,6>4, 1>3,2>3, 1>5,2>6, 3>7,5>7,6>7,
+valide k=5 tuiles=6 stab=4 orbite=12 enantiomeres=1 min=8 solutions(n)=1 recollements=4 seule_solution_canonique=1 tailles1/2/3=0/3/2 : 0>1,0>2, 0>4,5>4,6>4, 1>3,2>3,7>3, 1>5,2>6, 5>7,6>7,
+valide k=5 tuiles=8 stab=6 orbite=8 enantiomeres=1 min=8 solutions(n)=1 recollements=2 seule_solution_canonique=1 tailles1/2/3=0/3/2 : 0>1,0>2, 0>4,5>4,6>4, 1>3,2>3,7>3, 1>5,7>5, 2>6,7>6,
+total a rotation pres 5
+pots non isomorphes : 6 tuiles, 5 liaisons : 2
+pots non isomorphes : 7 tuiles, 5 liaisons : 1
+pots non isomorphes : 8 tuiles, 5 liaisons : 2

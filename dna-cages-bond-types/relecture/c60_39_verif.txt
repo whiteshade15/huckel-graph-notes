@@ -1,0 +1,9 @@
+libres 21 ppcm 11904 poids 2.583..3.667
+noeuds 89127
+total 0 : 1 solution(s)
+total 60 : 1 solution(s)
+solutions de total 60 toutes egales a 1 partout : 1
+
+real	0m0.030s
+user	0m0.022s
+sys	0m0.000s

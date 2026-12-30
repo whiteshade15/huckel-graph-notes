@@ -1,0 +1,7 @@
+tailles 16 16 49 49
+(I) squelette P,Q egaux : True
+(I) avec H P,Q egaux : True
+(W) histogrammes de distances squelette, avec H : True True
+(II) D squelette, 17 points : True
+(II) D avec H, grille 34x17 : True
+controle negatif (doit etre False) : False False

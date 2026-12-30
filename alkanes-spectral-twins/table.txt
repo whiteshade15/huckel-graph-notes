@@ -1,0 +1,20 @@
+n=4 isomeres=2 avec jumeau: A=0 L=0 general=0 tout(+D,D+H,Deg&D+H,Wiener)=0  
+n=5 isomeres=3 avec jumeau: A=0 L=0 general=0 tout(+D,D+H,Deg&D+H,Wiener)=0  
+n=6 isomeres=5 avec jumeau: A=0 L=0 general=0 tout(+D,D+H,Deg&D+H,Wiener)=0  
+n=7 isomeres=9 avec jumeau: A=0 L=0 general=0 tout(+D,D+H,Deg&D+H,Wiener)=0  
+n=8 isomeres=18 avec jumeau: A=0 L=0 general=0 tout(+D,D+H,Deg&D+H,Wiener)=0  
+n=9 isomeres=35 avec jumeau: A=10 L=0 general=0 tout(+D,D+H,Deg&D+H,Wiener)=0  
+n=10 isomeres=75 avec jumeau: A=4 L=0 general=0 tout(+D,D+H,Deg&D+H,Wiener)=0  
+n=11 isomeres=159 avec jumeau: A=44 L=6 general=2 tout(+D,D+H,Deg&D+H,Wiener)=0  
+n=12 isomeres=355 avec jumeau: A=91 L=6 general=2 tout(+D,D+H,Deg&D+H,Wiener)=0  
+n=13 isomeres=802 avec jumeau: A=274 L=18 general=2 tout(+D,D+H,Deg&D+H,Wiener)=0  
+n=14 isomeres=1858 avec jumeau: A=532 L=28 general=8 tout(+D,D+H,Deg&D+H,Wiener)=0  
+n=15 isomeres=4347 avec jumeau: A=1580 L=48 general=2 tout(+D,D+H,Deg&D+H,Wiener)=0  
+n=16 isomeres=10359 avec jumeau: A=3278 L=66 general=14 tout(+D,D+H,Deg&D+H,Wiener)=0  
+n=17 isomeres=24894 avec jumeau: A=9097 L=201 general=30 tout(+D,D+H,Deg&D+H,Wiener)=2  C(CC(C(CC)CC)C)(CCC(C)C)CCC   C(CCC(CC)CC)(C(CC(C)C)C)CCC
+n=18 isomeres=60523 avec jumeau: A=18495 L=210 general=30 tout(+D,D+H,Deg&D+H,Wiener)=4  C(CC(C(CC)CC)(C)C)(CCC(C)C)CCC   C(C(CC(C)C)(C)C)(CCC(CC)CC)CCC
+n=19 isomeres=148284 avec jumeau: A=46262 L=420 general=52 tout(+D,D+H,Deg&D+H,Wiener)=10  C(CC(C(CC)CC)CC)(C(CC(C)C)C)CCC   C(CC(C(CC)CC)C)(C(CC(C)C)CC)CCC
+n=20 isomeres=366319 avec jumeau: A=96264 L=572 general=108 tout(+D,D+H,Deg&D+H,Wiener)=22  C(CC(C(CC)CC)C(C)C)(C(CC(C)C)C)CCC   C(C(CC(C)C)C(C)C)(CC(C(CC)CC)C)CCC
+n=21 isomeres=910726 avec jumeau: A=237043 L=940 general=88 tout(+D,D+H,Deg&D+H,Wiener)=54  C(CC(CCC(C)C)CCC)(C(CC)CC)C(C(C)C)C   C(C(C(C(C)C)C)CC(C)C)(CCC(CC)CC)CCC
+n=22 isomeres=2278658 avec jumeau: A=497901 L=1359 general=258 tout(+D,D+H,Deg&D+H,Wiener)=128  C(C(CC(C)C)CCCC)(CC(C(CC)CC)(C)C)CCC   C(CC(C(CC)CC)CCCC)(C(CC(C)C)(C)C)CCC
+n=23 isomeres=5731580 avec jumeau: A=1187445 L=2366 general=516 tout(+D,D+H,Deg&D+H,Wiener)=314  C(C(C(CC)CC)CC(CC)C)C(C(CC(C)C)CC)CCC   C(C(CC(CC)C)CC(C)C)(CC(C(CC)CC)CC)CCC

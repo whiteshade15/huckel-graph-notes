@@ -1,0 +1,2 @@
+plus petit nombre de tuiles : (<HighsModelStatus.kOptimal: 7>, 60.0)
+tuiles qu'une solution de taille 60 pourrait omettre : []

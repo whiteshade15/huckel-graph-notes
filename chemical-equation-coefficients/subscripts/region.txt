@@ -1,0 +1,1 @@
+k=4 m=2 sommets>F 26, matrices |det|>29 : 50, max det/gcd = 30 : | 1,0,2,0 | 0,1,2,2 | 2,2,1,0 | 2,0,0,2

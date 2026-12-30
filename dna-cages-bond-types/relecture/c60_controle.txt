@@ -1,0 +1,4 @@
+certificats 39 images 3660
+etiquetages aleatoires a <=38 classes, tous refutes : 30000
+temoin negatif, etiquetage a 39 types refute ? False
+section 4, cas pair non nul, solutions : []

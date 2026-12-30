@@ -1,0 +1,27 @@
+dodeca n=20 m=30 aut=120
+paires orientees compatibles hors etoile : 0
+taille max de classe 3
+partitions brutes a 12 classes : 320
+partitions brutes a 13 classes : 68160
+noeuds 643357
+  12 petit : 320
+  13 autre : 356
+  13 petit : 66124
+  13 valide : 1680
+orbites candidates 579 ; brutes valides 1680 ; orbites valides 14
+sous-groupe engendre par les carres : 60
+valide k=13 tuiles=20 stab=1 orbite=120 enantiomeres=2 min=20 solutions(n)=1 recollements=8 seule_solution_canonique=1 tailles1/2/3=0/9/4 : 0>1,0>9, 0>10,12>10, 1>2,1>11, 2>3,2>12, 3>4,5>4, 3>13,11>13, 4>14,12>14,16>14, 5>6,16>6, 5>15,13>15,17>15, 6>7,17>7, 7>8,9>8, 8>18,10>18,16>18, 9>19,11>19,17>19,
+valide k=13 tuiles=20 stab=1 orbite=120 enantiomeres=2 min=20 solutions(n)=1 recollements=32 seule_solution_canonique=1 tailles1/2/3=0/9/4 : 0>1,0>9, 0>10,12>10, 1>2,1>11, 2>3,2>12, 3>4,5>4, 3>13,11>13,15>13, 4>14,12>14,16>14, 5>6,5>15, 6>7,6>16, 7>8,9>8, 7>17,15>17, 8>18,10>18,16>18, 9>19,11>19,17>19,
+valide k=13 tuiles=20 stab=1 orbite=120 enantiomeres=2 min=20 solutions(n)=1 recollements=32 seule_solution_canonique=1 tailles1/2/3=0/9/4 : 0>1,0>9, 0>10,12>10, 1>2,1>11, 2>3,2>12, 3>4,5>4, 3>13,11>13,15>13, 4>14,12>14,16>14, 5>6,5>15, 6>7,6>16, 7>8,9>8, 7>17,15>17,19>17, 8>18,10>18,16>18, 9>19,11>19,
+valide k=13 tuiles=20 stab=1 orbite=120 enantiomeres=2 min=20 solutions(n)=1 recollements=32 seule_solution_canonique=1 tailles1/2/3=0/9/4 : 0>1,0>9, 0>10,12>10, 1>2,1>11, 2>3,2>12, 3>4,5>4, 3>13,11>13,15>13, 4>14,12>14,16>14, 5>6,5>15, 6>7,6>16, 7>8,9>8,18>8, 7>17,15>17, 9>19,11>19,17>19, 10>18,16>18,
+valide k=13 tuiles=20 stab=1 orbite=120 enantiomeres=2 min=20 solutions(n)=1 recollements=32 seule_solution_canonique=1 tailles1/2/3=0/9/4 : 0>1,0>9, 0>10,12>10, 1>2,1>11, 2>3,2>12, 3>4,5>4, 3>13,11>13,15>13, 4>14,12>14,16>14, 5>6,5>15, 6>7,6>16, 7>8,9>8,18>8, 7>17,15>17,19>17, 9>19,11>19, 10>18,16>18,
+valide k=13 tuiles=20 stab=1 orbite=120 enantiomeres=2 min=20 solutions(n)=1 recollements=8 seule_solution_canonique=1 tailles1/2/3=0/9/4 : 0>1,0>9, 0>10,12>10, 1>2,1>11, 2>3,2>12, 3>4,5>4, 3>13,11>13,15>13, 4>14,12>14,16>14, 5>6,16>6, 5>15,17>15, 6>7,17>7, 7>8,9>8, 8>18,10>18,16>18, 9>19,11>19,17>19,
+valide k=13 tuiles=20 stab=1 orbite=120 enantiomeres=2 min=20 solutions(n)=1 recollements=8 seule_solution_canonique=1 tailles1/2/3=0/9/4 : 0>1,0>9, 0>10,12>10, 1>2,1>11, 2>3,2>12, 3>4,5>4,14>4, 3>13,11>13, 5>6,16>6, 5>15,13>15,17>15, 6>7,17>7, 7>8,9>8, 8>18,10>18,16>18, 9>19,11>19,17>19, 12>14,16>14,
+valide k=13 tuiles=20 stab=1 orbite=120 enantiomeres=2 min=20 solutions(n)=1 recollements=8 seule_solution_canonique=1 tailles1/2/3=0/9/4 : 0>1,0>9, 0>10,12>10, 1>2,1>11, 2>3,2>12, 3>4,5>4,14>4, 3>13,11>13,15>13, 5>6,16>6, 5>15,17>15, 6>7,17>7, 7>8,9>8, 8>18,10>18,16>18, 9>19,11>19,17>19, 12>14,16>14,
+valide k=13 tuiles=20 stab=1 orbite=120 enantiomeres=2 min=20 solutions(n)=1 recollements=8 seule_solution_canonique=1 tailles1/2/3=0/9/4 : 0>1,0>9, 0>10,12>10, 1>2,3>2,12>2, 1>11,13>11, 3>4,3>13, 4>5,6>5, 4>14,12>14,16>14, 5>15,13>15, 6>7,6>16, 7>8,9>8,18>8, 7>17,15>17,19>17, 9>19,11>19, 10>18,16>18,
+valide k=13 tuiles=20 stab=1 orbite=120 enantiomeres=2 min=20 solutions(n)=1 recollements=8 seule_solution_canonique=1 tailles1/2/3=0/9/4 : 0>1,0>9, 0>10,12>10, 1>2,3>2,12>2, 1>11,13>11, 3>4,5>4, 3>13,15>13, 4>14,12>14,16>14, 5>6,5>15, 6>7,6>16, 7>8,9>8,18>8, 7>17,15>17, 9>19,11>19,17>19, 10>18,16>18,
+valide k=13 tuiles=20 stab=1 orbite=120 enantiomeres=2 min=20 solutions(n)=1 recollements=8 seule_solution_canonique=1 tailles1/2/3=0/9/4 : 0>1,0>9, 0>10,12>10, 1>2,3>2,12>2, 1>11,13>11, 3>4,5>4, 3>13,15>13, 4>14,12>14,16>14, 5>6,5>15, 6>7,6>16, 7>8,9>8,18>8, 7>17,15>17,19>17, 9>19,11>19, 10>18,16>18,
+valide k=13 tuiles=20 stab=1 orbite=120 enantiomeres=2 min=20 solutions(n)=1 recollements=2 seule_solution_canonique=1 tailles1/2/3=0/9/4 : 0>1,0>9, 0>10,12>10, 1>2,3>2,12>2, 1>11,13>11, 3>4,5>4, 3>13,15>13, 4>14,12>14,16>14, 5>6,16>6, 5>15,17>15, 6>7,17>7, 7>8,9>8,18>8, 9>19,11>19,17>19, 10>18,16>18,
+valide k=13 tuiles=20 stab=1 orbite=120 enantiomeres=2 min=20 solutions(n)=1 recollements=8 seule_solution_canonique=1 tailles1/2/3=0/9/4 : 0>1,0>9, 0>10,12>10, 1>2,3>2,12>2, 1>11,13>11, 3>4,5>4,14>4, 3>13,15>13, 5>6,5>15, 6>7,6>16, 7>8,9>8,18>8, 7>17,15>17, 9>19,11>19,17>19, 10>18,16>18, 12>14,16>14,
+valide k=13 tuiles=20 stab=1 orbite=120 enantiomeres=2 min=20 solutions(n)=1 recollements=8 seule_solution_canonique=1 tailles1/2/3=0/9/4 : 0>1,0>9, 0>10,12>10, 1>2,3>2,12>2, 1>11,13>11, 3>4,5>4,14>4, 3>13,15>13, 5>6,5>15, 6>7,6>16, 7>8,9>8,18>8, 7>17,15>17,19>17, 9>19,11>19, 10>18,16>18, 12>14,16>14,
+total a rotation pres 28

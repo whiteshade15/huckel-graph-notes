@@ -1,0 +1,4 @@
+m=7 graphs=1  (R=63,T=204,FCxv?)
+m=7 graphs=1  (R=61,T=196,FEhv?)
+m=7 graphs=1  (R=59,T=194,FEhuO)
+m=7 graphs=1  (R=57,T=176,FQjR_)

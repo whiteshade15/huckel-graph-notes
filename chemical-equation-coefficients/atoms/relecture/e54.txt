@@ -1,0 +1,1 @@
+k=5 s=4 cols=125 nonsing=152782990 maxexp=324 formula=324 OK SNviol=0 lemviol=0 | a-def u=0:171 a-full u=0:252 b-def u=1:54 b-full u=1:81 c-def u=2:12 c-def u=3:2 c-full u=2:18 c-full u=3:4

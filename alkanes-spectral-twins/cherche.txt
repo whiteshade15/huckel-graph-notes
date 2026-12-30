@@ -1,0 +1,33 @@
+k=2 alkyles=1 dans une classe S2=0 paires par combinaison:
+k=3 alkyles=2 dans une classe S2=0 paires par combinaison:
+k=4 alkyles=4 dans une classe S2=0 paires par combinaison:
+k=5 alkyles=8 dans une classe S2=0 paires par combinaison:
+k=6 alkyles=17 dans une classe S2=0 paires par combinaison:
+k=7 alkyles=39 dans une classe S2=0 paires par combinaison:
+k=8 alkyles=89 dans une classe S2=0 paires par combinaison:
+k=9 alkyles=211 dans une classe S2=0 paires par combinaison:
+k=10 alkyles=507 dans une classe S2=0 paires par combinaison:
+k=11 alkyles=1238 dans une classe S2=0 paires par combinaison:
+k=12 alkyles=3057 dans une classe S2=0 paires par combinaison:
+k=13 alkyles=7639 dans une classe S2=0 paires par combinaison:
+k=14 alkyles=19241 dans une classe S2=0 paires par combinaison:
+k=15 alkyles=48865 dans une classe S2=0 paires par combinaison:
+k=16 alkyles=124906 dans une classe S2=2 paires par combinaison:
+   1 : S2 + D + D+H + Deg&D+H + WienerPoly
+        C(C(CCC(CC)CC)CCC)CC(C)C  C(CC(CCC(C)C)CCC)C(CC)CC
+k=17 alkyles=321198 dans une classe S2=6 paires par combinaison:
+   3 : S2 + D + D+H + Deg&D+H + WienerPoly
+        C(CC(C(CC(C)C)C)CCC)C(CC)CC  C(C(CC(C(CC)CC)C)CCC)CC(C)C
+        CC(CC(CCC(C)C)CCC)C(CC)CC  CC(C(CCC(CC)CC)CCC)CC(C)C
+k=18 alkyles=830219 dans une classe S2=16 paires par combinaison:
+   8 : S2 + D + D+H + Deg&D+H + WienerPoly
+        C(C(C(CCC(CC)CC)CCC)CC(C)C)C  C(C(CC(CCC(C)C)CCC)C(CC)CC)C
+        C(C(CC(C(CC)CC)C)CCC)(CC(C)C)C  C(CC(C(CC(C)C)C)CCC)(C(CC)CC)C
+k=19 alkyles=2156010 dans une classe S2=42 paires par combinaison:
+   21 : S2 + D + D+H + Deg&D+H + WienerPoly
+        CC(C(C(CCC(CC)CC)CCC)CC(C)C)C  CC(C(CC(CCC(C)C)CCC)C(CC)CC)C
+        C(C(CC(C(CC)CC)C(C)C)CCC)CC(C)C  C(CC(C(CC(C)C)C(C)C)CCC)C(CC)CC
+k=20 alkyles=5622109 dans une classe S2=112 paires par combinaison:
+   56 : S2 + D + D+H + Deg&D+H + WienerPoly
+        C(C(CCC(CC)CC)CCC)(C(C)(C)C)CC(C)C  C(CC(CCC(C)C)CCC)(C(CC)CC)C(C)(C)C
+        CC(CC(C(CC(C)C)CC)CCC)(C(CC)CC)C  CC(C(CC(C(CC)CC)CC)CCC)(CC(C)C)C

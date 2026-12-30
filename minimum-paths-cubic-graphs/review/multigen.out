@@ -1,0 +1,14 @@
+N=2 multigraphes=1 t=5
+N=4 multigraphes=2 t=30 R=19 T=49
+  bouts simples m=5 : R min=23 (6 couples graphe/arete), T min=57 (6) ; Pareto : (23,57) ; tous: (23,57)x6
+N=6 multigraphes=5 t=105 R=43 T=148
+  bouts simples m=7 : R min=57 (1 couples graphe/arete), T min=176 (1) ; Pareto : (57,176) ; tous: (57,176)x1 (59,194)x3 (61,196)x6 (63,204)x9
+N=8 multigraphes=16 t=284 R=81 T=369
+  bouts simples m=9 : R min=111 (2 couples graphe/arete), T min=457 (1) ; Pareto : (111,487) (127,457) ; tous: (111,487)x2 (127,457)x1 (127,503)x8 (135,511)x2 (135,561)x1 (137,513)x1 (139,513)x1 (139,565)x4 (143,569)x1 (145,537)x1 (145,571)x4 (145,591)x3 (147,573)x2 (149,595)x6 (151,603)x12 (153,599)x3 (153,613)x8 (155,615)x4
+N=10 multigraphes=66 t=685 R=143 T=828
+  bouts simples m=11 : R min=207 (4 couples graphe/arete), T min=1078 (1) ; Pareto : (207,1122) (269,1078)
+N=12 multigraphes=365 t=1466 R=231 T=1697
+  bouts simples m=13 : R min=337 (2 couples graphe/arete), T min=2397 (1) ; Pareto : (337,2415) (555,2397)
+N=14 multigraphes=2602 t=2945 R=379 T(simples)=4966
+  bouts simples m=15 : R min=575 (4 couples graphe/arete), T min=4966 (1) ; Pareto : (575,5086) (727,4966)
+N=16 multigraphes=23811 t=5502

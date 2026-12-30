@@ -1,0 +1,21 @@
+n=4 m=6 automorphismes=24 classes=22 non-étoiles=0
+  it 1 k=3 coupes=0 None 0s
+K4 B3 = 3 publié 3 tuiles 4
+n=8 m=12 automorphismes=48 classes=50 non-étoiles=6
+  it 1 k=4 coupes=0 ('petit', 6) 0s
+  it 2 k=5 coupes=8 None 0s
+cube B3 = 5 publié 5 tuiles 7
+n=6 m=12 automorphismes=48 classes=84 non-étoiles=6
+  it 1 k=4 coupes=0 None 0s
+octaèdre B3 = 4 publié 4 tuiles 5
+n=12 m=24 automorphismes=48 classes=156 non-étoiles=0
+  it 1 k=8 coupes=0 ('autre', 12) 0s
+  it 2 k=8 coupes=12 None 0s
+cuboctaèdre B3 = 8 publié 8 tuiles 12
+n=12 m=30 automorphismes=120 classes=342 non-étoiles=0
+  it 1 k=9 coupes=0 ('petit', 8) 0s
+  it 2 k=9 coupes=120 None 0s
+icosaèdre B3 = 9 publié 9 tuiles 12
+n=12 m=18 automorphismes=24 classes=82 non-étoiles=16
+  it 1 k=8 coupes=0 None 0s
+tétraèdre tronqué B3 = 8 publié 8 tuiles 12

@@ -1,0 +1,1 @@
+k=6 s=3 cols=83 nonsing=165627828 maxexp=96 formula=96 OK SNviol=0 lemviol=0 | a-def u=0:40 a-full u=0:72 b-def u=1:16 b-full u=1:32 c-def u=2:4 c-def u=3:1 c-full u=2:8 c-full u=3:2

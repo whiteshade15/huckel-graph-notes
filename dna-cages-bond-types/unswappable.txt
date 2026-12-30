@@ -1,0 +1,2 @@
+dodecahedron reconnections 750 giving the graph back 0
+truncated icosahedron reconnections 7650 giving the graph back 0

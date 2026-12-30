@@ -1,0 +1,9 @@
+coupes 3660
+taille 22 : 34761390 ensembles, orbites 34761390
+taille 23 : 3085020 ensembles, orbites 3085020
+taille 24 : 126715 ensembles, orbites 126715
+taille 25 : 0 ensembles, orbites 0
+partie 1/4 : 2352701 cas tous refutes, 7539437 noeuds
+partie 3/4 : 2346941 cas tous refutes, 7524072 noeuds
+partie 2/4 : 2346941 cas tous refutes, 7563660 noeuds
+partie 0/4 : 2346942 cas tous refutes, 7637504 noeuds

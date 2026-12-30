@@ -1,0 +1,54 @@
+10 DP 643 formule 643 OK sans pont >= 685 front 1 structures(enracinees) 1 ['L5(23,57) - L5(23,57)']
+      minimiseurs non isomorphes : 1 (arbres decores : 1)
+12 DP 1544 formule 1544 OK sans pont >= 1466 front 1 structures(enracinees) 1 ['L5(23,57) - L7(57,176)']
+      minimiseurs non isomorphes : 1 (arbres decores : 1)
+14 DP 2759 formule 2759 OK sans pont >= 2945 front 1 structures(enracinees) 1 ['L5(23,57) - [k2q2 tau4 L5(23,57)]']
+      minimiseurs non isomorphes : 1 (arbres decores : 1)
+16 DP 1828 formule 1828 OK sans pont >= 5502 front 1 structures(enracinees) 1 ['L5(23,57) - (L5(23,57) L5(23,57))']
+      minimiseurs non isomorphes : 1 (arbres decores : 1)
+18 DP 3545 formule 3545 OK sans pont >= 5987 front 2 structures(enracinees) 2 ['L5(23,57) - (L5(23,57) L7(57,176))', 'L7(57,176) - (L5(23,57) L5(23,57))']
+      minimiseurs non isomorphes : 1 (arbres decores : 1)
+20 DP 5864 formule 5864 OK sans pont >= 6586 front 5 structures(enracinees) 2 ['L5(23,57) - (L5(23,57) [k2q2 tau4 L5(23,57)])', 'L5(23,57) - [k2q2 tau4 (L5(23,57) L5(23,57))]']
+      minimiseurs non isomorphes : 1 (arbres decores : 1)
+22 DP 3589 formule 3589 OK sans pont >= 7311 front 2 structures(enracinees) 1 ['L5(23,57) - ((L5(23,57) L5(23,57)) L5(23,57))']
+      minimiseurs non isomorphes : 1 (arbres decores : 1)
+24 DP 6122 formule 6122 OK sans pont >= 8174 front 4 structures(enracinees) 3 ['L5(23,57) - ((L5(23,57) L5(23,57)) L7(57,176))', 'L5(23,57) - ((L5(23,57) L7(57,176)) L5(23,57))']
+      minimiseurs non isomorphes : 1 (arbres decores : 1)
+26 DP 9545 formule 9545 OK sans pont >= 9187 front 6 structures(enracinees) 3 ['L5(23,57) - ((L5(23,57) L5(23,57)) [k2q2 tau4 L5(23,57)])', 'L5(23,57) - ((L5(23,57) [k2q2 tau4 L5(23,57)]) L5(23,57))']
+      minimiseurs non isomorphes : 1 (arbres decores : 1)
+28 DP 5926 formule 5926 OK sans pont >= 10362 front 2 structures(enracinees) 2 
+      minimiseurs non isomorphes : 1 (arbres decores : 1)
+30 DP 9275 formule 9275 OK sans pont >= 11711 front 3 structures(enracinees) 6 
+      minimiseurs non isomorphes : 2 (arbres decores : 2)
+32 DP 13780 formule 13780 OK sans pont >= 13246 front 5 structures(enracinees) 10 
+      minimiseurs non isomorphes : 3 (arbres decores : 3)
+34 DP 8839 formule 8839 OK sans pont >= 14979 front 1 structures(enracinees) 3 
+      minimiseurs non isomorphes : 2 (arbres decores : 2)
+36 DP 13004 formule 13004 OK sans pont >= 16922 front 3 structures(enracinees) 12 
+      minimiseurs non isomorphes : 3 (arbres decores : 3)
+38 DP 18325 formule 18325 OK sans pont >= 19087 front 4 structures(enracinees) 24 
+      minimiseurs non isomorphes : 7 (arbres decores : 7)
+40 DP 12328 formule 12328 OK sans pont >= 21486 front 1 structures(enracinees) 6 
+      minimiseurs non isomorphes : 2 (arbres decores : 2)
+42 DP 17309 formule 17309 OK sans pont >= 24131 front 2 structures(enracinees) 26 
+      minimiseurs non isomorphes : 6 (arbres decores : 6)
+44 DP 23446 formule 23446 OK sans pont >= 27034 front 4 structures(enracinees) 61 
+      minimiseurs non isomorphes : 13 (arbres decores : 13)
+46 DP 16393 formule 16393 OK sans pont >= 30207 front 1 structures(enracinees) 11 
+      minimiseurs non isomorphes : 4 (arbres decores : 4)
+48 DP 22190 formule 22190 OK sans pont >= 33662 front 2 structures(enracinees) 57 
+      minimiseurs non isomorphes : 11 (arbres decores : -)
+50 DP 29143 formule 29143 OK sans pont >= 37411 front 4 structures(enracinees) 152 
+      minimiseurs non isomorphes : 30 (arbres decores : -)
+52 DP 21034 formule 21034 OK sans pont >= 41466 front 1 structures(enracinees) 23 
+      minimiseurs non isomorphes : 6 (arbres decores : -)
+54 DP 27647 formule 27647 OK sans pont >= 45839 front 2 structures(enracinees) 129 
+      minimiseurs non isomorphes : 23 (arbres decores : -)
+56 DP 35416 formule 35416 OK sans pont >= 50542 front 4 structures(enracinees) 386 
+      minimiseurs non isomorphes : 63 (arbres decores : -)
+58 DP 26251 formule 26251 OK sans pont >= 55587 front 1 structures(enracinees) 46 
+      minimiseurs non isomorphes : 11 (arbres decores : -)
+60 DP 33680 formule 33680 OK sans pont >= 60986 front 2 structures(enracinees) 294 
+      minimiseurs non isomorphes : 46 (arbres decores : -)
+62 DP 42265 formule 42265 OK sans pont >= 66751 front 4 structures(enracinees) 974 
+      minimiseurs non isomorphes : 147 (arbres decores : -)

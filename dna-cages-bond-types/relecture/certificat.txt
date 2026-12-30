@@ -1,0 +1,32 @@
+pot 0 vecteurs x de total<=20 : 2589 [(1, 1, 1, 1, 1, 1, 1)]
+pot 1 vecteurs x de total<=20 : 2619 [(1, 1, 1, 1, 1, 1, 1)]
+pot 2 vecteurs x de total<=20 : 2528 [(1, 1, 1, 1, 1, 1, 1)]
+pot 3 vecteurs x de total<=20 : 2558 [(1, 1, 1, 1, 1, 1, 1)]
+pot 4 vecteurs x de total<=20 : 2521 [(1, 1, 1, 1, 1, 1, 1)]
+pot 5 vecteurs x de total<=20 : 2619 [(1, 1, 1, 1, 1, 1, 1)]
+pot 6 vecteurs x de total<=20 : 2589 [(1, 1, 1, 1, 1, 1, 1)]
+pot 7 vecteurs x de total<=20 : 2649 [(1, 1, 1, 1, 1, 1, 1)]
+pot 8 vecteurs x de total<=20 : 2578 [(1, 1, 1, 1, 1, 1, 1)]
+pot 9 vecteurs x de total<=20 : 2640 [(1, 1, 1, 1, 1, 1, 1)]
+pot 10 vecteurs x de total<=20 : 2541 [(1, 1, 1, 1, 1, 1, 1)]
+pot 11 vecteurs x de total<=20 : 2674 [(1, 1, 1, 1, 1, 1, 1)]
+pot 12 vecteurs x de total<=20 : 2610 [(1, 1, 1, 1, 1, 1, 1)]
+pot 13 vecteurs x de total<=20 : 2578 [(1, 1, 1, 1, 1, 1, 1)]
+pot affiche (numerotation de la note)
+  r0 = 1/8*x3 + 1/8*x6 + 1/4*x8 + 1/2*x10
+  r1 = 1/4*x3 + 1/4*x6 + 1/2*x8
+  r2 = 1/2*x3 + 1/2*x6
+  r4 = 1/3*x3 + 1/6*x6 + 1/6*x15 + 1/3*x17
+  r5 = 1/2*x6 + 1/2*x15
+  r7 = 1/2*x6 + 1/2*x8
+  r9 = 1/3*x8 + 1/3*x10 + 1/3*x13
+  r11 = 1/2*x10 + 1/4*x13 + 1/8*x15 + 1/8*x17
+  r12 = 1/2*x13 + 1/4*x15 + 1/4*x17
+  r14 = 1/6*x6 + 1/6*x8 + 1/3*x13 + 1/3*x15
+  r16 = 1/2*x15 + 1/2*x17
+  r18 = 3/16*x3 + 1/48*x6 + 1/24*x8 + 1/4*x10 + 1/12*x13 + 1/24*x15 + 3/8*x17
+  r19 = 9/16*x3 + 1/16*x6 + 1/8*x8 + 1/4*x10
+  total = 71/24*x3 + 79/24*x6 + 35/12*x8 + 17/6*x10 + 5/2*x13 + 35/12*x15 + 31/12*x17
+(2589, [(1, 1, 1, 1, 1, 1, 1)])
+avec les seules congruences r0,1,2,4,5,7,9,11,12,14,16,19 : [(1, 1, 1, 1, 1, 1, 1)]
+doublements verifies 640 connexe : {True}

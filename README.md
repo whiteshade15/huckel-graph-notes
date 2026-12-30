@@ -39,6 +39,15 @@ Four further notes, on kinetics and thermodynamics. Full texts in French. The sa
 | [heat-capacity-peaks](heat-capacity-peaks/note.md) | How many peaks the heat capacity of a system with n + 1 energy levels can have. Partial: at most 2 for three levels, at most 2n − 1 for equally spaced levels; the general case is open |
 | [co-dependent-consortia](co-dependent-consortia/note.md) | The question left open by M. Függer, T. Nowak and N. Vincent (arXiv:2612.37104): with an external supply, n co-dependent strains can do with n − 1 mediators, but only for exactly tuned constants |
 
+Four further notes, on chemical equations, cubic graphs, alkanes and DNA cages. The same warnings apply.
+
+| Folder | Content |
+|---|---|
+| [chemical-equation-coefficients](chemical-equation-coefficients) | The largest coefficient in a uniquely balanced chemical equation, with a limit on the subscripts, on the number of atoms per molecule, or with fixed valences (three notes) |
+| [minimum-paths-cubic-graphs](minimum-paths-cubic-graphs) | The exact minimum number of paths in a connected cubic graph, and all minimisers, a question left open by S. Cambie (arXiv:2608.23542). The proof relies on one exhaustive table |
+| [alkanes-spectral-twins](alkanes-spectral-twins) | Almost all alkanes have isomers with the same graph spectra. Low novelty: B. D. McKay (1977) had the exchange behind it and the result for trees |
+| [dna-cages-bond-types](dna-cages-bond-types) | In the flexible tile model of DNA self-assembly, the dodecahedron needs exactly 13 bond types (at least 12 was already known to follow from a published theorem), and the truncated icosahedron 39 (by computer only) |
+
 The programs need Python 3. Some also need numpy, scipy, networkx, mpmath, sympy, a C++ compiler, or `geng` from nauty. Run each program from inside its own folder; usage is in the note or at the top of the program. Many comments and outputs are in French.
 
 Errors and missing references: please open an issue.

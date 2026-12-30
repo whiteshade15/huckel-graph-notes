@@ -1,0 +1,8 @@
+N=4 multigraphs=2  t=30  R=19 T=49
+N=6 multigraphs=5  t=105  R=43 T=148
+N=8 multigraphs=16  t=284  R=81 T=369
+N=10 multigraphs=66  t=685  R=143 T=828
+N=12 multigraphs=365  t=1466  R=231 T=1697
+N=14 multigraphs=2602  t=2945  R=379 T=-1
+N=16 multigraphs=23811  t=5502
+N=18 multigraphs=264993  t=9735

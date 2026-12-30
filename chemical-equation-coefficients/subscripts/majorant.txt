@@ -1,0 +1,6 @@
+k=2 sommets 16 : non majores par U 0 ; max en m=2,3,4 : 4 9 16 (U=4 9 16)
+k=3 sommets 512 : non majores par U 0 ; max en m=2,3,4 : 10 39 100 (U=10 39 100)
+k=4 sommets 65536 : non majores par U 0 ; max en m=2,3,4 : 36 189 624 (U=36 189 624)
+  sommets depassant F (m>=5) : 4 ; ambigus 0 ; voisins depassant F : 0 ; pgcd non multiple de 3 (m=5) : 0
+k=5 sommets 33554432 : non majores par U 0 ; max en m=2,3,4 : 130 1020 4420 (U=130 1020 4420)
+  sommets depassant F (m>=3) : 24 ; ambigus 0 ; voisins depassant F : 0 ; pgcd non multiple de 2 (m=3) : 0

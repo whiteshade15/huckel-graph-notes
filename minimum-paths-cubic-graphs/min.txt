@@ -1,0 +1,9 @@
+n=4 graphs=1 min=34 minimisers=1 C~
+n=6 graphs=2 min=135 minimisers=1 EUxo
+n=8 graphs=5 min=376 minimisers=1 GCXmd_
+n=10 graphs=19 min=643 minimisers=1 I?`cspoX?
+n=12 graphs=85 min=1544 minimisers=1 K?`CPbGP`gEG
+n=14 graphs=509 min=2759 minimisers=1 M??E@_Kof?EGF?BG?
+n=16 graphs=4060 min=1828 minimisers=1 O???E?oBEAWOKGK_@o?W_
+n=18 graphs=41301 min=3545 minimisers=1 Q???C@?K@OOg`OOgGS?k?EC?gG?
+n=20 graphs=510489 min=5864 minimisers=1 S????A?O@_@__g_gGIAA_Go?oG?w??WG?

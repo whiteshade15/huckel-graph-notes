@@ -1,0 +1,24 @@
+graphe affiche = dodecaedre (egalite des aretes), GP(10,2) isomorphe
+pot affiche : orbite no [0]
+trois premiers de dodeca_tous.txt : orbites [[0], [2], [4]]
+optimum de dodeca.txt : orbite [6]
+pot affiche, DFS Python : solutions equilibrees de total <=20 : [(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)] etats 11695
+pot 0: centres distincts 13, supports possibles 127, sans tous les centres 77, voisinages de I : rang 7/7, aretes entre centres 9, comp. [1, 2, 2, 8], tuile triple-centre 4, max bouts identiques 3
+pot 1: centres distincts 13, supports possibles 127, sans tous les centres 77, voisinages de I : rang 7/7, aretes entre centres 9, comp. [1, 2, 4, 6], tuile triple-centre 4, max bouts identiques 3
+pot 2: centres distincts 13, supports possibles 127, sans tous les centres 82, voisinages de I : rang 7/7, aretes entre centres 9, comp. [1, 2, 4, 6], tuile triple-centre 4, max bouts identiques 3
+pot 3: centres distincts 13, supports possibles 127, sans tous les centres 71, voisinages de I : rang 7/7, aretes entre centres 9, comp. [1, 2, 4, 6], tuile triple-centre 4, max bouts identiques 3
+pot 4: centres distincts 13, supports possibles 127, sans tous les centres 76, voisinages de I : rang 7/7, aretes entre centres 9, comp. [1, 2, 4, 6], tuile triple-centre 4, max bouts identiques 3
+pot 5: centres distincts 13, supports possibles 127, sans tous les centres 77, voisinages de I : rang 7/7, aretes entre centres 9, comp. [1, 2, 2, 8], tuile triple-centre 4, max bouts identiques 3
+pot 6: centres distincts 13, supports possibles 127, sans tous les centres 80, voisinages de I : rang 7/7, aretes entre centres 9, comp. [1, 2, 2, 8], tuile triple-centre 4, max bouts identiques 3
+pot 7: centres distincts 13, supports possibles 127, sans tous les centres 80, voisinages de I : rang 7/7, aretes entre centres 9, comp. [1, 2, 2, 8], tuile triple-centre 4, max bouts identiques 3
+pot 8: centres distincts 13, supports possibles 127, sans tous les centres 82, voisinages de I : rang 7/7, aretes entre centres 9, comp. [1, 2, 4, 6], tuile triple-centre 4, max bouts identiques 3
+pot 9: centres distincts 13, supports possibles 127, sans tous les centres 82, voisinages de I : rang 7/7, aretes entre centres 9, comp. [1, 4, 4, 4], tuile triple-centre 4, max bouts identiques 3
+pot 10: centres distincts 13, supports possibles 127, sans tous les centres 76, voisinages de I : rang 7/7, aretes entre centres 9, comp. [1, 4, 4, 4], tuile triple-centre 4, max bouts identiques 3
+pot 11: centres distincts 13, supports possibles 127, sans tous les centres 77, voisinages de I : rang 7/7, aretes entre centres 9, comp. [1, 2, 4, 6], tuile triple-centre 4, max bouts identiques 3
+pot 12: centres distincts 13, supports possibles 127, sans tous les centres 90, voisinages de I : rang 7/7, aretes entre centres 9, comp. [1, 4, 4, 4], tuile triple-centre 4, max bouts identiques 3
+pot 13: centres distincts 13, supports possibles 127, sans tous les centres 84, voisinages de I : rang 7/7, aretes entre centres 9, comp. [1, 4, 4, 4], tuile triple-centre 4, max bouts identiques 3
+|K|=12: independants 5, conditions du th. 3.2 remplies 0
+|K|=13: independants 320, conditions du th. 3.2 remplies 0
+|K|=14: independants 1240, conditions du th. 3.2 remplies 0
+|K|=15: independants 1912, conditions du th. 3.2 remplies 0
+|K|=16: independants 1510, conditions du th. 3.2 remplies 10

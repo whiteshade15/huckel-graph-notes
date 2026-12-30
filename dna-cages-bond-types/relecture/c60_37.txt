@@ -1,0 +1,3 @@
+tour 1 ensembles 0/26797 coupes 0 cas 1 t=0s tailles {}
+tour 3 ensembles 26797/26797 coupes 1560 cas 142894 t=2s tailles {6: 2, 14: 5, 16: 5, 22: 2, 30: 2, 32: 1, 40: 1}
+PASSE FINALE COMPLETE : ensembles 26797/26797 coupes 1560 cas refutes 142892 -> aucun etiquetage a 37 classes ; 3s

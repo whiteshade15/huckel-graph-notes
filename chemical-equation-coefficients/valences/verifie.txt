@@ -1,0 +1,26 @@
+criterion True
+Theorem 1 constructions: all even True all odd True one odd True [1000, 500, 2469]
+3 O/H 3 N/H 1 C/H 3
+4 O/H 4 N/H 6 C/H 4
+5 O/H 5 N/H 6 C/H 10
+6 O/H 6 N/H 12 C/H 12
+7 O/H 7 N/H 12 C/H 14
+8 O/H 8 N/H 20 C/H 24
+9 O/H 9 N/H 20 C/H 27
+10 O/H 10 N/H 30 C/H 30
+11 O/H 11 N/H 30 C/H 44
+12 O/H 12 N/H 42 C/H 48
+13 O/H 13 N/H 42 C/H 52
+14 O/H 14 N/H 56 C/H 70
+15 O/H 15 N/H 56 C/H 75
+16 O/H 16 N/H 72 C/H 80
+17 O/H 17 N/H 72 C/H 102
+18 O/H 18 N/H 90 C/H 108
+19 O/H 19 N/H 90 C/H 114
+20 O/H 20 N/H 110 C/H 140
+21 O/H 21 N/H 110 C/H 147
+22 O/H 22 N/H 132 C/H 154
+23 O/H 23 N/H 132 C/H 184
+24 O/H 24 N/H 156 C/H 192
+Theorem 2 for s<=24: True
+Theorem 2 families for 5<=s<=400: True

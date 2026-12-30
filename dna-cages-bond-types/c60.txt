@@ -1,0 +1,5 @@
+n=60 m=90 automorphismes=120 classes=330 non-étoiles=0
+  it 1 k=36 coupes=0 ('petit', 6) 0s
+  it 2 k=37 coupes=300 ('petit', 14) 6s
+  it 3 k=38 coupes=1020 ('petit', 30) 39s
+  it 4 k=38 coupes=1860 ('petit', 16) 50s

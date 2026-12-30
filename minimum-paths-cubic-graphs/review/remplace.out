@@ -1,0 +1,33 @@
+lemme A sur 1318 morceaux; types [(1, 3), (1, 4), (1, 5), (1, 6), (2, 2), (2, 3), (2, 4), (2, 5), (3, 1), (3, 2), (3, 3), (3, 4), (3, 5), (4, 1), (4, 2), (4, 3), (4, 4), (5, 1), (5, 2), (5, 3), (5, 4)]
+1 m=11 essais 2663 gain min 4112
+1 m=7 essais 2065 gain min 64
+1 m=9 essais 2522 gain min 338
+2 k=2 q=3 essais 1551 gain min 2304
+2 k=2 q=4 essais 1602 gain min 2880
+2 k=2 q=5 essais 1654 gain min 4562
+2 k=3 q=3 essais 1578 gain min 6912
+2 k=3 q=4 essais 1567 gain min 8640
+2 k=3 q=5 essais 1564 gain min 12196
+2 k=4 q=3 essais 1538 gain min 16988
+2 k=4 q=4 essais 1576 gain min 17280
+2 k=5 q=3 essais 1600 gain min 26684
+2 k=5 q=4 essais 1519 gain min 40704
+3a B5 essais 7561 gain min 154
+3a B7B7 essais 243 gain min 9256
+3b B5 k=3 essais 2997 gain min 1152
+3b B5 k=4 essais 1554 gain min 3456
+3b B5 k=5 essais 1506 gain min 6912
+3b B7 essais 4494 gain min 9496
+3c B5 essais 752 gain min 1728
+3c B7 essais 2823 gain min 4552
+4 essais 2614 gain min 10178
+4 vide essais 1118 gain min 7730
+5a essais 2577 gain min 6712
+5a vide essais 1155 gain min 4552
+5b essais 3732 gain min 6858
+formule = comptage direct n=10..70, 4 formes au hasard par n
+D9 (103, 333) [(11, (47, 690)), (13, (81, 1625)), (15, (115, 3716))] losange (11, 23) <_FuncPtr object at 0x7fa774e1cf50>
+
+real	4m0.751s
+user	3m59.652s
+sys	0m0.088s

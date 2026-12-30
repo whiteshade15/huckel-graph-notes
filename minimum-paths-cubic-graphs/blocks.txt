@@ -1,0 +1,7 @@
+m=5 graphs=1  (R=23,T=57,D]w)
+m=7 graphs=4  (R=57,T=176,FQjR_)
+m=9 graphs=18  (R=111,T=487,HCQbQqc)  (R=127,T=457,HCQTbPc)
+m=11 graphs=105  (R=207,T=1122,J?`@dQWXAK?)  (R=269,T=1078,J?`DDCwTAo?)
+m=13 graphs=777  (R=337,T=2415,L?`@CPOe?iCoW_)  (R=555,T=2397,L?AADA`L?wHOU?)
+m=15 graphs=7152  (R=575,T=5086,N?AA@ACSCWBCE_GoKG?)  (R=727,T=4966,N?AA@ACSCWIAE_GoDC?)
+m=17 graphs=79284  (R=883,T=10391,P??CA?__a_I@a_DOCg?X?AK?)  (R=967,T=10139,P?AA@?OACGW_WACgAK?S_AS?)  (R=1213,T=9903,P??CA?__a_I@a_DO@g@H?IC?)  (R=1413,T=9769,P??CA?__a_I@a_DO@a@H?IO?)  (R=1509,T=9417,P?AA@?OACGW_WAKGAK?S_Ao?)

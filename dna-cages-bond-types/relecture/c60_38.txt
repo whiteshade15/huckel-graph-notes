@@ -1,0 +1,3 @@
+tour 1 ensembles 0/316690 coupes 0 cas 1 t=0s tailles {}
+tour 11 ensembles 316690/316690 coupes 3660 cas 9413065 t=64s tailles {6: 2, 10: 1, 14: 6, 16: 4, 18: 1, 22: 2, 24: 2, 30: 5, 32: 1, 34: 4, 36: 3, 40: 1, 42: 3, 48: 2, 54: 1, 56: 1}
+PASSE FINALE COMPLETE : ensembles 316690/316690 coupes 3660 cas refutes 9413055 -> aucun etiquetage a 38 classes ; 124s

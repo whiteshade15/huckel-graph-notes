@@ -1,0 +1,9 @@
+N=2 multigraphes=1 t=5
+N=4 multigraphes=2 t=30
+N=6 multigraphes=5 t=105
+N=8 multigraphes=16 t=284
+N=10 multigraphes=66 t=685
+N=12 multigraphes=365 t=1466
+N=14 multigraphes=2602 t=2945
+N=16 multigraphes=23811 t=5502
+N=18 multigraphes=264993 t=9735

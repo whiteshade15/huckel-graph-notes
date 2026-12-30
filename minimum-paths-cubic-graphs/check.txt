@@ -1,0 +1,8 @@
+bridgeless (n, lower bound, theorem): [(20, 10334, 5864), (22, 11059, 3589), (24, 11922, 6122), (26, 12935, 9545), (28, 14110, 5926), (32, 16994, 13780)]
+Step 2: smallest saving (saving, q, k) (234.0, 5, 2)
+Step 3, q=1, k=3: saving 154
+Step 3, q=2, k = 3 : saving >= 0
+Step 3, q=2, k = 4 : saving >= 1728
+Step 3, q=2, k = 5 : saving >= 4608
+all checks passed
+extremal graphs, n = 10..52: direct count = formula
