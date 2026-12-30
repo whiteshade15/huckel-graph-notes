@@ -6,7 +6,7 @@ Cyrus White (whiteshade15), December 2026. Full text, in French: [note.md](note.
 
 **Result.** Largest number of contacts of a self-avoiding chain or ring of n sites on the honeycomb lattice, for every n. The chain case is probably a direct consequence of Harary and Harborth (1976).
 
-**Not read in full.** Harary and Harborth, *Extremal animals* (1976); Ferrone et al., Comput. Biol. Med. (2026), doi 10.1016/j.compbiomed.2026.112144, on open chains on the square and cubic lattices (abstract only).
+**Not read in full.** Harary and Harborth, *Extremal animals* (1976). **Closest work.** Ferrone et al., Comput. Biol. Med. (2026), doi 10.1016/j.compbiomed.2026.112144, treat open chains on the square, cubic and triangular lattices, not the honeycomb lattice and not rings; the supplementary files were not read.
 
 ## Reproduce
 Python 3, standard library only:

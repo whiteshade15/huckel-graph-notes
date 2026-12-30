@@ -6,7 +6,7 @@ Cyrus White (whiteshade15), December 2026. Full text, in French: [note.md](note.
 
 **Result.** Largest number of contacts of a self-avoiding ring of n sites on the cubic lattice, for every even n, with one exceptional family n = a³ + 1, a ≥ 3 odd.
 
-**Not read in full.** Ferrone et al., Comput. Biol. Med. (2026), doi 10.1016/j.compbiomed.2026.112144, on open chains (abstract only). It may contain something on rings. The proof does not use it.
+**Closest work.** Ferrone et al., Comput. Biol. Med. (2026), doi 10.1016/j.compbiomed.2026.112144, give the maximum for open chains (Theorem 8). The article does not treat rings; its supplementary files were not read. The proof does not use it.
 
 ## Reproduce
 Python 3, standard library only:

@@ -2,7 +2,7 @@
 Cyrus White (whiteshade15), 30 décembre 2026.
 Statuts : [P] prouvé ici, [C] cité et lu, [S] supposé ou lu en résumé, [G] conjecturé.
 
-> **Réserves.** Nous n'affirmons pas que ce résultat est nouveau. L'article de Ferrone et coauteurs (13/12/2026), qui donne la formule pour les chaînes ouvertes, n'a été lu qu'en résumé : il pourrait contenir un passage sur les anneaux. La preuve n'en dépend pas. Elle dépend du Fait 1, énoncé lu dans l'article cité, dont la preuve n'a pas été revérifiée ici ; pour n ≤ 300 000 il a été recalculé. Textes et relectures ont été produits avec l'aide d'une IA ; aucun spécialiste ne les a relus.
+> **Réserves.** Nous n'affirmons pas que ce résultat est nouveau. L'article de Ferrone et coauteurs (13/12/2026), qui donne la formule pour les chaînes ouvertes, a été lu sauf ses documents supplémentaires : il ne traite pas les anneaux. La preuve n'en dépend pas. Elle dépend du Fait 1, énoncé lu dans l'article cité, dont la preuve n'a pas été revérifiée ici ; pour n ≤ 300 000 il a été recalculé. Textes et relectures ont été produits avec l'aide d'une IA ; aucun spécialiste ne les a relus.
 
 ## 1. Énoncé
 Un anneau est un cycle auto-évitant de n sites de Z³ (n pair, n ≥ 4). Un contact est une paire de sites occupés voisins, non consécutifs dans l'anneau. P₃(n) est le nombre maximal de contacts. C'est l'énergie minimale, au signe près, de l'homopolymère cyclique (tout hydrophobe) du modèle HP. Forme équivalente : maximum de (arêtes induites) − n sur les ensembles de n sites ayant un cycle hamiltonien.
@@ -12,12 +12,12 @@ Pour m ≥ 1, h(m) = ⌈2√m⌉ ; h(0) = 0. Pour n ≥ 1, soit B le plus grand 
 ## 2. État de l'art
 - **Fait 1 [C].** Tout ensemble de n sites induit au plus 3n − σ(n) arêtes, et c'est atteint : Agnarsson et Lauria, « Extremal subgraphs of the d-dimensional grid graph », arXiv:1302.6517, théorème 6.4 (E_d(n) = dn − δ_d(n) ; pour d = 3, δ₃ est la somme de la demi-surface du quasi-cube, du demi-périmètre du quasi-carré et de 1 pour la barre, soit σ(n)). Énoncé, définitions et structure de la preuve lus ; preuve non revérifiée. Accord avec OEIS A007818 pour n ≤ 500.
 - Alonso et Cerf, « The three dimensional polyominoes of minimal area », EJC 3 (1996) R27 : même décomposition [S, résumé seulement, texte inaccessible d'ici].
-- **Chaînes ouvertes : déjà fait.** Ferrone et coauteurs, « Exact geometric bounds on hydrophobic contacts in lattice protein folding », Comput. Biol. Med., 13/12/2026, doi 10.1016/j.compbiomed.2026.112144 [S, résumé seulement] : le maximum pour une chaîne de n sites est 2n + 1 − A_min(n)/2 sur Z³, et une formule analogue sur Z². Le résumé ne parle pas d'anneaux. Le texte complet n'a pas pu être lu.
+- **Chaînes ouvertes : déjà fait.** Ferrone et coauteurs, « Exact geometric bounds on hydrophobic contacts in lattice protein folding », Comput. Biol. Med., 13/12/2026, doi 10.1016/j.compbiomed.2026.112144 [C, article lu, documents supplémentaires non lus] : théorème 8, le maximum pour une chaîne de n sites est 2n + 1 − A_min(n)/2 sur Z³ ; théorème 6, n + 1 − ⌈2√n⌉ sur Z². L'article ne parle pas de chaînes fermées.
 - Rien trouvé sur les anneaux (OpenAlex, Zenodo, web, issues GitHub ; recherche refaite le 30/12/2026 au soir).
 
 ## 3. Théorème [P, avec Fait 1]
 Pour tout n pair ≥ 4, **P₃(n) = 2n − σ(n) − ε(n)**, où ε(n) = 1 si n = a³ + 1 avec a impair ≥ 3 (n = 28, 126, 344, 730...), et 0 sinon.
-Fermer la chaîne coûte donc exactement un contact (la liaison de fermeture), sauf quand n vaut un cube impair plus un, où cela en coûte deux [comparaison avec les chaînes : S].
+Fermer la chaîne coûte donc exactement un contact (la liaison de fermeture), sauf quand n vaut un cube impair plus un, où cela en coûte deux [comparaison avec les chaînes : C, théorème 8 de Ferrone et coauteurs].
 
 n : P₃(n) = 4:0, 6:1, 8:4, 10:5, 12:8, 14:9, 16:12, 18:15, 20:16, 22:19, 24:22, 26:25, 28:26, 30:29, 32:32, 34:35, 36:39, 38:40, 40:43, 42:46, 44:49, 46:52, 48:56, 50:57, 52:60, 54:63, 56:66, 58:69, 60:73, 62:76, 64:80.
 
