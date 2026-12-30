@@ -1,6 +1,6 @@
 # Quels mécanismes catalytiques n'ont qu'un seul sommet d'activité ? Un critère exact
 
-Cyrus White, 30 décembre 2026.
+Cyrus White (whiteshade15), 30 décembre 2026.
 
 > **Réserves.** Textes, preuves, programmes et relectures ont été produits avec une IA (Claude) ; aucun spécialiste humain ne les a relus. Aucun énoncé équivalent n'a été trouvé, mais trois notices Zenodo au sujet voisin n'ont pas pu être ouvertes (§ 6) : aucune affirmation de nouveauté.
 
