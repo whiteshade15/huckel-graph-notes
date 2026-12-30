@@ -1,0 +1,14 @@
+ex5 sommet 1 t=0.1696 r=0.52969 X= [-0.0376, 0.4227, 0.6149]
+ex5 creux t=1.3529 r=0.04103 X= [-1.9969, 1.4765, 1.5205]
+ex5 sommet 2 t=2.4252 r=0.25375 X= [-1.991, 0.822, 2.169]
+ex5 en t=27/20 : r=0.041029 X= [-1.98461, 1.47047, 1.51414]
+ex5 ecart en x = 4 ln(t2/t1) = 10.640
+ex5 etape de plus grand X sur 301 points entre les deux sommets : [3] ; plus petite avance de X_3 : 0.0149 en t=0.5975
+ex5 maxima locaux sur 2001 points de t=0,05 a 5 : [0.17, 2.426]
+ex6 maxima locaux sur 995 points : [(0.19, 0.0007251581213244263), (0.69, 0.0018538169676752519)]
+ex6 optima u=0.18949 (r=7.2586e-04), 0.69001 (r=1.8538e-03), creux 0.22903 (r=5.8849e-04) ; rapport des T = 4.483
+ex6 X aux optima et au creux [[2.163, -1.278, 0.115], [2.929, -1.944, 0.015], [0.785, -0.031, 0.246]]
+
+real	0m51.905s
+user	0m51.812s
+sys	0m0.028s

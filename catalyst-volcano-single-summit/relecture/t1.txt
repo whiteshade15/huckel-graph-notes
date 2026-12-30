@@ -1,0 +1,5 @@
+LH                         sigma=[1. 1. 1.] | err X (DF) 3.1e-08 | err courbure 1.7e-04 | X>=0: 22 cas, |ln V/r|max 7.2e-09 | X<0: 38 cas, ln V/r min 3.0e-04 | X_S min 1.00
+CO+O2                      sigma=[2. 1. 2.] | err X (DF) 1.5e-05 | err courbure 1.4e-04 | X>=0: 28 cas, |ln V/r|max 7.2e-08 | X<0: 32 cas, ln V/r min 5.3e-04 | X_S min -2.05
+LH+inhib A*+*<->I(s=2)     sigma=[1. 1. 1. 0.] | err X (DF) 7.4e-08 | err courbure 2.4e-05 | X>=0: 25 cas, |ln V/r|max 1.1e-08 | X<0: 35 cas, ln V/r min 2.1e-06 | X_S min 0.52
+bidentee A->B+*            sigma=[1. 1. 1.] | err X (DF) 1.2e-10 | err courbure 5.3e-05 | X>=0: 60 cas, |ln V/r|max 1.5e-08 | X<0: 0 cas, ln V/r min 9.0e+00 | X_S min 0.69
+LH deux sortes de sites    sigma=[1. 1. 1.] | err X (DF) 1.8e-10 | err courbure 2.5e-05 | X>=0: 60 cas, |ln V/r|max 1.6e-08 | X<0: 0 cas, ln V/r min 9.0e+00 | X_S min 0.02

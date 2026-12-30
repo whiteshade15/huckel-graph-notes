@@ -1,0 +1,12 @@
+1. Volcan a deux sommets, A+*<->A*, B+*<->B*, A*+B*<->AB+2*, descripteur t=e^{x/4}
+   constante d'equilibre globale independante de t : oui
+   sommet t = 3/20 r = 0.50704606 (w,a,b) = (0.4128, 0.5844, 0.002789) X = [-0.019  0.374  0.645] somme 1.0 X_S = 1.645
+   sommet t = 49/20 r = 0.25350436 (w,a,b) = (0.0007055, 0.6792, 0.3201) X = [-1.803  0.737  2.066] somme 1.0 X_S = 3.066
+   creux t = 27/20 r = 0.041029419 (w,a,b) = (0.0003059, 0.9889, 0.01080) X = [-1.985  1.47   1.514] somme 1.0 X_S = 2.514
+   etat stationnaire unique (racines isolees exactement) en chacun des 59 points
+2. Deux temperatures optimales, etape 3 irreversible, u=e^{-1/T} (energies d'activation 1,8,2,4,3)
+   sommet u = 3/16 r = 0.000704942
+   creux  u = 9/40 r = 0.000589325
+   sommet u = 11/16 r = 0.00185373
+3. Classe C : mecanismes tires au hasard, cycles m_i X_i <-> m_i X_{i+1} (cas simple ; tests larges : relecture/t2.py, t5.py), etat trouve par bissection ; X_i et concavite
+   droites suivies : 256 ; plus petit X : 1.47e-07 ; plus grande derivee seconde discrete de ln r : -1.44e-03 (attendu <= 0)

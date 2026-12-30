@@ -1,0 +1,10 @@
+s = (1, 1, 1) taille <= 2 : 816 triplets ; {'ii': 168, 'non': 618} dont avec etape equilibree 390 ; plus petit X (classe) 1.80e-09 ; desaccords 0
+s = (1, 1, 1) taille <= 3 : 6000 triplets ; {'ii': 387, 'non': 5391} dont avec etape equilibree 2432 ; plus petit X (classe) 4.16e-10 ; desaccords 0
+s = (1, 1, 2) taille <= 2 : 35 triplets ; {'ii': 12, 'non': 19} dont avec etape equilibree 18 ; plus petit X (classe) 1.35e-09 ; desaccords 0
+s = (1, 1, 2) taille <= 3 : 1540 triplets ; {'ii': 137, 'non': 1235} dont avec etape equilibree 776 ; plus petit X (classe) 4.12e-12 ; desaccords 0
+s = (1, 2, 2) taille <= 2 : 1 triplets ; {'ii': 1, 'non': 0} dont avec etape equilibree 0 ; plus petit X (classe) 2.45e-07 ; desaccords 0
+s = (1, 2, 3) taille <= 3 : 4 triplets ; {'ii': 1, 'non': 3} dont avec etape equilibree 2 ; plus petit X (classe) 9.58e-07 ; desaccords 0
+
+real	0m18.973s
+user	0m18.984s
+sys	0m0.100s

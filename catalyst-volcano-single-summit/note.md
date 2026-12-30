@@ -1,0 +1,92 @@
+# Quels mécanismes catalytiques n'ont qu'un seul sommet d'activité ? Un critère exact
+
+Cyrus White, 30 décembre 2026.
+
+> **Réserves.** Textes, preuves, programmes et relectures ont été produits avec une IA (Claude) ; aucun spécialiste humain ne les a relus. Aucun énoncé équivalent n'a été trouvé, mais trois notices Zenodo au sujet voisin n'ont pas pu être ouvertes (§ 6) : aucune affirmation de nouveauté.
+
+Statuts : [P] prouvé ici, [C] cité et lu, [S] source lue en résumé ou par son titre, [G] conjecturé.
+
+**English summary.** Single-route mean-field surface kinetics. The steady-state rate never exceeds an explicit concave function V of the logarithms of the rate constants, and equals it exactly when no degree of rate control is negative. We characterise the mechanisms for which this holds for all rate constants: without equilibrated side steps, each step must consume one kind of surface species and each species must be consumed by one step. For those, log(rate) is concave along any log-linear descriptor, so a volcano plot, a rate-temperature curve (Arrhenius) or a rate-potential curve (Butler-Volmer) has at most one summit. For every other mechanism some log-linear descriptor gives a strict local minimum. With two kinds of sites, non-competitive Langmuir-Hinshelwood kinetics has at most one summit; the competitive one can have two (exact example). The one-summit direction, without equilibrated steps and given that steady states exist, is checked in Lean 4.
+
+## 1. Question et cadre
+On trace souvent l'activité d'un catalyseur contre une énergie de liaison : la courbe monte puis descend (principe de Sabatier, « volcan »). Y a-t-il toujours un seul sommet ? Même question pour la température optimale et pour le potentiel d'une électrode.
+
+**Cadre.** Champ moyen, état stationnaire positif. Espèces de surface j (site libre compris), taux θ_j > 0, chacune occupant s_j > 0 sites, Σ s_jθ_j = S. Étapes i, de vitesses F_i = k_i Π θ_j^{a_ij} et B_i = k'_i Π θ_j^{b_ij}, à constantes k_i > 0 et k'_i ≥ 0 ; les activités du gaz sont dans les constantes. Chaque étape garde les sites : Σ_j s_ja_ij = Σ_j s_jb_ij. **Une seule route** : autant d'étapes que d'espèces, et la seule relation Σ_i σ_i(a_i − b_i) = 0 a des σ_i ≥ 0. État stationnaire : F_i − B_i = σ_i r, avec r > 0. Les étapes à σ_i = 0 sont **équilibrées** (un inhibiteur qui s'adsorbe, par exemple ; k'_i > 0). Les autres, dites **actives**, consomment chacune au moins une espèce de surface.
+
+On pose κ = (ln k_i, ln k'_i), sans les coordonnées des k'_i nuls. Un *descripteur log-linéaire* est un paramètre x dont κ dépend de façon affine : énergie de liaison avec relations d'échelle et de Brønsted-Evans-Polanyi, potentiel (Butler-Volmer), logarithme d'une pression, ou 1/T pour des constantes d'Arrhenius.
+*Degré de contrôle* de Campbell : X_i = ∂ ln r/∂ ln k_i à k_i/k'_i fixé, pour une étape active ; X_S = ∂ ln r/∂ ln S. Un état est *régulier* si le système stationnaire linéarisé y est inversible.
+
+## 2. Résultats
+**Théorème 1 [P] (plafond concave).** Soit V(κ) la plus grande vitesse r permise par : σ_i r + B_i ≤ F_i pour les étapes actives, B_i = F_i pour les équilibrées, Σ s_jθ_j ≤ S. Alors ln V est concave, toute vitesse stationnaire vérifie r ≤ V, et en un état régulier **r = V si et seulement si aucun X_i n'est négatif**.
+
+**Théorème 2 [P] (critère exact).** Sont équivalents :
+ (i) aucun X_i n'est négatif, en tout état régulier et pour toutes les constantes k, k' > 0 ;
+ (ii) il existe une matrice L ≥ 0 (espèces × étapes actives) telle que a_act L = I et (a − b)_éq L = 0.
+Dans ce cas, dès que Π(k_i/k'_i)^{σ_i} > 1 (ou si un k'_i actif est nul), il existe exactement un état stationnaire, tous les X_i sont > 0, et **ln r est concave en κ : le long de tout descripteur log-linéaire, l'activité est constante ou a au plus un sommet.**
+*En clair, sans étape équilibrée :* (ii) dit que **chaque étape consomme une seule sorte d'espèce de surface, et chaque espèce est consommée par une seule étape**. L'adsorption dissociative A₂ + 2* → 2A* est permise ; A* + B* → … ne l'est pas. On peut y ajouter des inhibiteurs formés à l'équilibre à partir d'espèces du cycle.
+
+**Théorème 3 [P] (courbure exacte).** Le long d'un descripteur log-linéaire, en un état régulier, avec β_i = B_i/(σ_ir) et ˙ = d/dx :
+ d² ln r/dx² = − Σ_{actives} X_i β̇_i²/(β_i(1+β_i)) − (X_S/S) Σ_j s_jθ_j (d ln θ_j/dx)²
+(le terme i disparaît si k'_i = 0). Deux conséquences :
+- deux sommets stricts sur une branche régulière exigent quelque part un X_i < 0, une étape dont l'accélération ralentit la réaction ;
+- à constantes toutes > 0, là où un X_i est négatif, il existe un descripteur log-linéaire le long duquel l'activité passe par un minimum local strict. **Tout mécanisme hors du critère (ii) a donc un tel descripteur.** Réserve : ce descripteur modifie la constante d'équilibre globale, et un minimum local n'est pas encore « deux sommets ».
+
+**Théorème 4 [P] (plusieurs sortes de sites).** Une seule relation σ entre les étapes (donc, pour Q sortes de sites, Q − 1 étapes de moins que d'espèces), sans étape équilibrée, un bilan par sorte de site, chaque espèce sur une seule sorte. Si chaque étape consomme au plus une sorte d'espèce **par sorte de site**, et si chaque espèce est consommée par une seule étape, les conclusions du théorème 2 restent vraies. **Langmuir-Hinshelwood non compétitif (A et B sur des sites différents) n'a donc jamais deux sommets.**
+
+**Exemple 5 [P] (le compétitif peut en avoir deux).** A + * ⇌ A*, B + * ⇌ B*, A* + B* ⇌ AB + 2*, avec t = e^{x/4} et k = (148t ; 148t² ; 7t^{−2}), k' = (t^{−3}/20 ; 7t^{−2} ; t⁶/7). Les pentes de Brønsted valent 1/4, 1/2 et 1/4 et la constante d'équilibre globale ne dépend pas de t. La vitesse a **au moins deux sommets** (exactement deux dans nos calculs), vers t ≈ 0,17 (r ≈ 0,53) et t ≈ 2,43 (r ≈ 0,254), séparés par un creux (r ≈ 0,041 en t = 1,35, où X_A = −1,98). L'écart entre les sommets est d'environ 10,6 kT.
+**Exemple 6 [P] (deux températures optimales).** Même mécanisme, étape 3 irréversible, énergies d'activation 1, 8, 2, 4 et 3 (`verif.py`). Les deux optima sont à un rapport 4,5 en température absolue : exemple de principe.
+
+**Théorème 7 [P] (une étape lente).** Si une étape active est limitante et toutes les autres traitées comme équilibrées, ln r est concave pour TOUT mécanisme du cadre, même hors du critère. Tant que cette approximation est exacte, il n'y a donc qu'un sommet : deux sommets demandent que, quelque part, plusieurs étapes contrôlent la vitesse à la fois. L'étape de plus grand X_i peut rester la même : dans l'exemple 5, c'est partout l'étape 3 (calcul en 301 points).
+
+## 3. Ce que cela donne
+- Un second sommet, une courbe d'Arrhenius convexe ou une pente de Tafel qui diminue quand la surtension augmente ne peuvent pas venir d'un mécanisme du critère à constantes log-linéaires. Ils signalent un contrôle négatif, plusieurs routes, des interactions entre adsorbats, des constantes non log-linéaires (effet tunnel par exemple), une limite de transport ou un changement de mécanisme.
+- À l'inverse, un volcan à deux sommets est un indice d'adsorption compétitive plutôt que sur deux sortes de sites, tant qu'il n'y a qu'une route.
+- V est un plafond calculable par optimisation convexe, même s'il y a plusieurs états stationnaires.
+- Si toutes les constantes portent le facteur T d'Eyring, c'est r/T qui est log-concave en 1/T.
+
+## 4. Preuves
+**Multiplicateurs.** En un état régulier, soit (μ, λ) la solution de
+ Σ_i μ_i(F_ia_ij − B_ib_ij) = λ s_jθ_j pour tout j, Σ_i μ_iσ_i = 1/r (1)
+(matrice transposée du système linéarisé en (ln θ, r)). En différentiant F_i − B_i = σ_ir et Σ s_jθ_j = S, puis en sommant avec les poids μ_i :
+ d ln r = Σ μ_i(F_i d ln k_i − B_i d ln k'_i) + λ dS.
+Donc X_i = μ_iσ_ir, X_S = λS, Σ X_i = 1. En multipliant la ligne j de (1) par s_j et en sommant : λ Σ_j s_j²θ_j = Σ_i X_iP_i, où P_i = Σ_j s_ja_ij > 0. **Si tous les X_i ≥ 0, alors X_S > 0.**
+
+**Théorème 1.** En variables ρ = ln r et u = ln θ, les contraintes sont ln(σ_ie^{ρ−κ_i−a_i·u} + e^{κ'_i−κ_i+(b_i−a_i)·u}) ≤ 0, κ'_i + b_i·u = κ_i + a_i·u, et ln Σ s_je^{u_j} ≤ ln S : convexes ou affines en (ρ, u, κ) ensemble. L'ensemble permis est convexe, donc sup ρ est concave en κ. Un état stationnaire est permis, d'où r ≤ V. *Si* tous les X_i ≥ 0, λ > 0 et (1) est la condition de Karush-Kuhn-Tucker, suffisante pour un problème convexe : r = V (le signe est libre pour les égalités affines). *Seulement si* : si r = V, toutes les contraintes sont serrées et leurs gradients indépendants ; les conditions nécessaires donnent des multiplicateurs ≥ 0, et (1) n'a qu'une solution. ∎
+
+**Théorème 2.** Notons act et éq les deux groupes d'étapes, N le noyau de (a−b)_éq. Ces lignes sont indépendantes, car la seule relation charge toutes les étapes actives ; N a donc pour dimension le nombre d'étapes actives, et s ∈ N. Avec F_i = σ_ir(1+β_i), (1) s'écrit
+ Xᵀ M + νᵀ(a−b)_éq = λ(sθ)ᵀ, M = a_act + diag(β)(a_act − b_act). (2)
+*(ii) ⇒ (i).* Les colonnes de L sont dans N, et a_act y est un isomorphisme d'inverse L ; donc L a_act s = s. Multiplions (2) par L : XᵀQ = λ(Lᵀ(sθ))ᵀ, avec Q = I + diag(β)(I − b_actL). Q est ≤ 0 hors de la diagonale et Q(a_act s) = Ms = a_act s > 0 : c'est une M-matrice inversible, Q^{−1} ≥ 0 à diagonale > 0. Les colonnes de L étant non nulles, Lᵀ(sθ) > 0. Donc X = λ·(vecteur > 0), et Σ X_i = 1 donne λ > 0, X > 0. Avec Σ X_i = 0, le même calcul donne X = 0, λ = 0 puis ν = 0 : tout état stationnaire est régulier.
+*Existence.* Les lignes a_i − b_i n'ayant que la relation σ, on peut choisir θ avec F_i > B_i pour les étapes actives et F_i = B_i pour les autres dès que Π(k_i/k'_i)^{σ_i} > 1. Multiplier θ_j par e^{−cs_j} garde les rapports F_i/B_i et rend la somme Σ s_jθ_j petite : l'ensemble permis contient un point avec r > 0, et un point strictement permis. À r ≥ r₀ > 0, il est convexe fermé en u ; une direction de fuite d vérifie d ≤ 0, a_act d ≥ 0 et d ∈ N, donc a_act d = 0 et d = 0. Il est compact, l'optimum est atteint avec θ > 0. Les conditions d'optimalité donnent μ_i ≥ 0, λ ≥ 0 ; avec Y_i = μ_iF_i et γ_i = B_i/F_i < 1, YᵀL-multiplié donne Yᵀ(I − diag(γ)b_actL) = λ(Lᵀ(sθ))ᵀ, dont la matrice appliquée à a_act s vaut (1−γ_i)(a_act s)_i > 0. Donc λ > 0 et tous les μ_i > 0 : toutes les contraintes sont serrées, c'est un état stationnaire.
+*Unicité.* Deux états stationnaires ont la même vitesse V. Si leurs θ diffèrent, le milieu de leurs ln θ est permis à la même vitesse et vérifie Σ s_jθ_j < S (stricte convexité, sauf si θ' = cθ, exclu par le bilan). La contrainte de site serait lâche à un optimum, contre λ > 0. Le long d'une droite, r est analytique et ln r concave : constant, ou au plus un maximum.
+*(i) ⇒ (ii).* θ > 0, β > 0 et r > 0 sont libres (à Σ s_jθ_j = S près, ce qui ne change pas les signes, y étant linéaire en θ) : ils déterminent k et k'. Soit P une base de N. (a) Pour presque tout β, MP est inversible : dans det(MP), le coefficient de Π_{i≠l}β_i est le déterminant de lignes (a_i−b_i)P, i ≠ l, indépendantes et de noyau engendré par s, et de a_lP, avec a_l·s > 0. (b) Pour un tel β, soit L(β) = P(MP)^{−1}. Par (2), X = λL(β)ᵀ(sθ). Quand θ varie, y = L(β)ᵀ(sθ) décrit un cône ouvert convexe W. L'état est régulier si Σ y_i ≠ 0, et (i) dit alors que toutes les composantes de y ont le même signe. S'il y a au moins deux étapes actives et si W rencontrait l'hyperplan Σ y_i = 0, il le rencontrerait en un point y ≠ 0, limite de points à composantes de même signe : impossible. Donc W, connexe, est tout entier d'un signe, et L(β) ≥ 0 ou ≤ 0. Or L(β)(a_act s) = L(β)Ms = s > 0 : L(β) ≥ 0. (S'il n'y a qu'une étape active, L = s/(a·s) convient.) (c) La même égalité borne L(β)_{ji} par s_j/(a_i·s). Quand β → 0, une valeur d'adhérence L ≥ 0 vérifie a_actL = I et (a−b)_éqL = 0.
+*Sans étape équilibrée*, a est une matrice carrée ≥ 0 d'inverse ≥ 0. Si une ligne i de a avait deux termes non nuls, en colonnes j et l : pour k ≠ i, (aL)_{ik} = 0 force L_jk = L_lk = 0, et les lignes j et l de L seraient proportionnelles, contre l'inversibilité. Chaque ligne, donc chaque colonne, a exactement un terme non nul. *Inhibiteurs :* si I est formé à l'équilibre par Σ p_j j ⇌ I, on prend L_I = Σ_j p_jL_j. ∎
+
+**Théorème 3.** ln k_i = ln σ_i + ρ + ln(1+β_i) − a_i·u et ln k'_i = ln σ_i + ρ + ln β_i − b_i·u sont affines en x, donc de dérivée seconde nulle ; de même (a_i−b_i)·ü = 0 pour les étapes équilibrées. Sommons avec les poids X_i(1+β_i) et −X_iβ_i, et utilisons (1) :
+ 0 = ρ̈ − λ Σ s_jθ_jü_j + Σ X_i[(1+β_i)(ln(1+β_i))¨ − β_i(ln β_i)¨].
+Le crochet vaut β̇_i²/(β_i(1+β_i)), et le bilan dérivé deux fois donne Σ s_jθ_jü_j = −Σ s_jθ_ju̇_j². *Première conséquence :* si aucun X_i n'est < 0, X_S > 0 et ln r est concave. *Seconde :* si X_i < 0, on fait varier β_i seul à θ et r fixés au premier ordre (d ln k_i/dx = 1/(1+β_i), d ln k'_i/dx = 1/β_i) : pente nulle, courbure −X_i/(β_i(1+β_i)) > 0. ∎
+
+**Théorème 4.** Les théorèmes 1 et 3 gardent leur preuve avec un multiplicateur λ_q par sorte de site q (en sommant les lignes de la sorte q : λ_q Σ_{j∈q} s_j²θ_j = Σ_i X_iP_i^q, où P_i^q est le nombre de sites q consommés par l'étape i ; donc λ_q ≥ 0 si tous les X_i ≥ 0). Soit C_q les étapes qui consomment une espèce de sorte q. Une étape qui en produit une en consomme une, par le bilan ; les lignes de (1) des espèces de sorte q ne font donc intervenir que C_q, et C_q est en bijection avec ces espèces. Elles s'écrivent N_qμ_{C_q} = λ_q(s^qθ), où N_q est ≤ 0 hors de la diagonale et, pour la colonne i, la somme pondérée par s^q vaut (Σ_j s^q_ja_ij)(F_i − B_i) > 0 : M-matrice, et μ_{C_q} = λ_q·(vecteur > 0). Le graphe reliant étapes et sortes de sites est connexe, sinon chaque morceau aurait sa propre route. De proche en proche, tous les λ_q et μ_i ont le même signe, fixé par Σ X_i = 1. Existence et unicité comme au théorème 2 : chaque espèce est consommée, donc θ_j reste loin de 0 quand r ≥ r₀, et si deux états diffèrent, ils diffèrent sur une sorte q, dont la contrainte devient lâche. ∎
+
+**Exemples 5 et 6.** *Lemme : l'état stationnaire est unique et régulier pour toutes les constantes de ce mécanisme (étapes 1 et 2 réversibles, constante globale > 1).* À r donné, w = θ_*, a et b sont affines en r, avec w croissant. L'état est une racine de f(r) = k₃ab − k'₃w² − r, quadratique, avec f(0) > 0, et f < 0 là où a ou b s'annule. Comme a + b décroît, a et b ne croissent pas tous les deux. Si leurs pentes sont de signes contraires, f est concave : une seule racine, avec f' < 0. Sinon f décroît strictement. ∎ La vitesse est donc continue en x. `verif.py` encadre sa valeur par des rationnels en 59 points (exemple 5) et 76 points (exemple 6) : les inégalités entre ces encadrements montrent au moins deux sommets et un creux.
+
+**Théorème 7.** C'est le problème du théorème 1 avec une seule étape active. Les égalités fixent u à un multiple de s près, et r croît avec ce multiple comme Σ s_jθ_j (car s·a_1 = s·b_1 > 0) : l'état stationnaire est l'optimum, r = V. ∎
+
+## 5. Vérifications
+- **Lean 4 (`lean/Volcano.lean`, Mathlib v4.27.0), sans `sorry` ni axiome ajouté.** Vérifiés, à une sorte de site : la convexité jointe et le sens « si » du théorème 1, pour un état dont les multiplicateurs existent avec λ ≥ 0 ; la proposition « un état à multiplicateurs de bon signe est au-dessus de toute corde » pour un mécanisme quelconque ; et, dans la classe du théorème 2 sans étape équilibrée (k'_i = 0 permis), la concavité de ln r (`log_rate_concave`) et l'unicité de la vitesse (`rate_unique`).
+- **Non vérifiés en Lean :** l'existence de l'état, l'unicité des θ_j (seule celle de la vitesse l'est), le sens « seulement si », le critère exact (i) ⇒ (ii), les étapes équilibrées dans le critère, les théorèmes 3, 4 et 7, les exemples.
+- **Calculs (tests, pas des preuves), `relecture/` :** 2 372 mécanismes de la classe sur environ 700 000 états, plus petit X_i = 2·10⁻⁶ ; critère (ii) contre recherche d'un X_i < 0 sur 16 141 mécanismes au hasard, aucun désaccord ; 1 317 mécanismes à plusieurs sortes de sites, aucun X_i < 0 ; formules de X_i et de la courbure comparées à des différences finies.
+- **Deux relectures adverses séparées**, par des agents d'IA (`relecture/`, `relecture2/`) : aucune erreur grave. Elles ont corrigé deux phrases fausses. Le critère exact, la formule de courbure et le cas de plusieurs sortes de sites viennent du relecteur ; leurs preuves ont été refaites par l'auteur de la note, puis par le second relecteur.
+
+## 6. État de l'art
+Cherché le 30/12/2026 : web, OpenAlex, tickets GitHub.
+- **Cycle linéaire :** la concavité y découle aussitôt de la formule de King-Altman. L'apport commence avec les étapes non linéaires, le critère exact et le contraste entre une et deux sortes de sites.
+- **Degrés de contrôle** et Σ X_i = 1 : Campbell et coauteurs [S]. Degré de contrôle d'un intermédiaire et nombre moyen de sites, proche de notre formule pour X_S : J. Catal. 381, 53-62 (2020), doi 10.1016/j.jcat.2019.09.044 [S].
+- **Convexité en logarithmes :** le coût en enzymes à flux imposé est convexe en ln des concentrations (arXiv 1501.02454 [S], repris dans arXiv 1801.05742 [C, passages]). La cinétique élémentaire stationnaire est relâchée en contraintes convexes, puis retrouvée par une minimisation concave, dans R. Fleming et I. Thiele, « Variational kinetics », arXiv 2607.25217 [C, introduction et formulation]. Ces textes ne disent pas, dans ce que nous avons lu, quand l'état stationnaire est lui-même l'optimum.
+- **Volcans à plusieurs sommets** par plusieurs sortes de sites : arXiv 2605.02688 [S]. Volcan d'un cycle simple : arXiv 2612.39970 [C, passages].
+- **Non lus, à vérifier :** Zenodo 25106396 (« Strict Global Limits in Nonequilibrium Multi-Step Electrocatalysis… »), 25580492 et 25169471 (serveur saturé) ; les coefficients de contrôle du second ordre de l'analyse métabolique, apparentés au théorème 3.
+
+## 7. Limites et suite
+- Champ moyen, une seule route, pas d'interactions entre adsorbats.
+- [G] Tout mécanisme hors du critère a-t-il deux vrais sommets pour un descripteur à constante d'équilibre globale fixe et pentes de Brønsted entre 0 et 1 ? Ouvert ici, comme le critère exact à plusieurs sortes de sites.
+- Le critère porte sur toutes les constantes. Il ne dit pas si un état à contrôle négatif est stable, ni ce qui se passe si certaines étapes sont irréversibles par hypothèse.
+- Point le plus fragile : (i) ⇒ (ii) dans le théorème 2, étape (b).

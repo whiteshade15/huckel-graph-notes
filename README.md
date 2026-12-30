@@ -49,6 +49,12 @@ Four further notes, on chemical equations, cubic graphs, alkanes and DNA cages. 
 | [alkanes-spectral-twins](alkanes-spectral-twins) | Almost all alkanes have isomers with the same graph spectra. Low novelty: B. D. McKay (1977) had the exchange behind it and the result for trees |
 | [dna-cages-bond-types](dna-cages-bond-types) | In the flexible tile model of DNA self-assembly, the dodecahedron needs exactly 13 bond types (at least 12 was already known to follow from a published theorem), and the truncated icosahedron 39 (by computer only) |
 
+One further note, on catalysis, partly checked in Lean 4. Full text in French, with an English summary. The same warnings apply.
+
+| Folder | Content |
+|---|---|
+| [catalyst-volcano-single-summit](catalyst-volcano-single-summit/note.md) | Which single-route surface mechanisms always give a volcano plot with at most one summit: an exact criterion for a non-negative degree of rate control, log-concavity of the rate, and an exact competitive Langmuir-Hinshelwood example with at least two summits |
+
 The programs need Python 3. Some also need numpy, scipy, networkx, mpmath, sympy, a C++ compiler, or `geng` from nauty. Run each program from inside its own folder; usage is in the note or at the top of the program. Many comments and outputs are in French.
 
 Errors and missing references: please open an issue.

@@ -1,0 +1,11 @@
+'Volcano.log_rate_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Volcano.rate_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Volcano.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Volcano.ex1_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Volcano.ex2_steady' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Volcano.ex2_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Volcano.log_rate_concave : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] [Nonempty ι]
+  {M : Volcano.Mech ι ι} {m : ι → ℕ},
+  M.Single m →
+    ∀ {I : Set ℝ},
+      Convex ℝ I → ∀ {r : ℝ → ℝ} {θ : ℝ → ι → ℝ}, (∀ x ∈ I, M.Steady x (θ x) (r x)) → ConcaveOn ℝ I fun x => log (r x)

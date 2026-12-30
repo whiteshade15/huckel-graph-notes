@@ -1,0 +1,3 @@
+(C) 1317 mecanismes a 2 ou 3 sortes de sites dans la classe : min X_i=4.57e-08, min lambda_q=2.65e-05 ; hors construction : 66, dont 42 avec un X_i<0 observe
+(D) etats positifs (w,A,r) : [(0.260000, 0.0400000, 1.00000)] X = [ 0.943 -3.484  3.541] X_S = [-0.541] valeurs propres [-6.192+7.537j -6.192-7.537j -0.   +0.j   ]
+(E) X = [-0.633  1.189  0.444] ; ln r le long de la droite inclinee : [(-0.4, np.float64(0.02924)), (-0.2, np.float64(0.00681)), (-0.1, np.float64(0.00164)), (0, np.float64(-0.0)), (0.1, np.float64(0.00153)), (0.2, np.float64(0.00589)), (0.4, np.float64(0.02189))] ; courbure predite 0.3167

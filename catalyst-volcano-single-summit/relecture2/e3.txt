@@ -1,0 +1,6 @@
+theoreme 4 : 15349 mecanismes a 3 etapes toutes actives, 2 sortes ; dans la classe : 59 ; plus petit X_i ou lambda_q : 8.09e-14 ; violations 0
+hors classe : mecanismes avec un etat ou tous les X_i>0 et un lambda_q<0 : 0
+  exemple None
+theoreme 7 : 4000 mecanismes, plus grande derivee seconde discrete : 4.3e-14
+theoreme 3 (descripteur construit, exemple 5) : pente -1.5e-16, courbure 2.71971875, formule 2.71971875
+theoreme 3 (exemple 5, t=27/20) : courbure numerique 0.36209339, formule 0.36209339
