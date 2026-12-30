@@ -1,8 +1,8 @@
-# Hückel graphs: four notes
+# Hückel graphs and related notes
 
 Cyrus White (whiteshade15), December 2026.
 
-Four short notes on Hückel theory and molecular graphs. **They are not peer reviewed. The searches, proofs, programs and texts were produced with an AI system (Claude) and checked by separate AI reviewers and by programs. No human has checked the proofs yet.** Each note says which prior work we could not read. We do not claim priority.
+Five short notes on Hückel theory and molecular graphs. **They are not peer reviewed. The searches, proofs, programs and texts were produced with an AI system (Claude) and checked by separate AI reviewers and by programs. No human has checked the proofs yet.** Each note says which prior work we could not read. We do not claim priority.
 
 | Folder | Content |
 |---|---|
@@ -10,6 +10,7 @@ Four short notes on Hückel theory and molecular graphs. **They are not peer rev
 | [odd-insulators](odd-insulators/note.md) | Answers to Questions 1 and 2, and part of Question 3, of A. Birkinshaw, P. W. Fowler, J. Goedgebeur and J. Jooken (arXiv:2409.13518): chemical ipso omni-insulators of every odd order ≥ 47, and a graph of odd order (81) isomorphic with its conduction graph |
 | [smallest-homo-lumo-gap](smallest-homo-lumo-gap/note.md) | The smallest HOMO–LUMO gap with one Kekulé structure and at most three neighbours per atom. A bounded-degree version of a theorem of S. Barik, S. Fallat and D. Mondal (2026), whose full text we could not read |
 | [negative-bond-orders](negative-bond-orders/note.md) | How negative the Hückel bond order of two bonded atoms can be in the ground state |
+| [benzenoid-bond-orders](benzenoid-bond-orders/note.md) | Every bond of every benzenoid, whatever its size, has a Hückel bond order between 0.325 and 0.83 (computer-assisted, exact certificates). The true limits are not known |
 
 Four further notes, on crystals and lattice polymers. Full texts in French, with an English summary in each folder. The same warnings apply.
 
