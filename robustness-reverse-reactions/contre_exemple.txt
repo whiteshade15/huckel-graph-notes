@@ -1,0 +1,9 @@
+rang 5 (deficience 12-6-rang)
+bon etat stationnaire pour tout eps : True
+bon etat, eps=0, polynome [1, 21, 152, 466, 547, 93] mineurs de Hurwitz [21, 2726, 1031042, 526504880, 48964953840]
+etat de bord : f=0 True  T,U = 18 38  a= 0.82475165
+sommes des colonnes du bloc (b,c1,c2,c3) : [-23/2 + 3*sqrt(57)/2, 0, 0, 0]
+eps=1e-7 a=0.82487148 tous positifs True ; parties reelles non nulles, la plus grande -1.8328e-5
+eps=1e-8 a=0.82476364 tous positifs True ; parties reelles non nulles, la plus grande -1.8313e-5
+eps=1e-10 a=0.82475177 tous positifs True ; parties reelles non nulles, la plus grande -1.8312e-5
+eps=1e-12 a=0.82475165 tous positifs True ; parties reelles non nulles, la plus grande -1.8312e-5

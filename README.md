@@ -29,6 +29,15 @@ Four older notes. Each one starts with what is already known, what is not proved
 | [kekulean-benzenoid-counts](kekulean-benzenoid-counts/note.md) | Counts of Kekulean benzenoids by number of internal vertices, up to 16 hexagons. Not claimed as new |
 | [average-kissing-number-second-proof](average-kissing-number-second-proof/note.md) | A second proof that the average kissing number in dimension three is at least 12.616859. The bound was first proved by D. Yanitski |
 
+Four further notes, on kinetics and thermodynamics. Full texts in French. The same warnings apply.
+
+| Folder | Content |
+|---|---|
+| [robustness-reverse-reactions](robustness-reverse-reactions/note.md) | Questions 3 and 1 of S. Peng, C. Deng, Y. Zou and R. Li (arXiv:2612.01996) on concentration robustness with weak reverse reactions: every positive rational exponent occurs with at most two molecules per complex; stable steady states can stay far from the robust value. An earlier, withdrawn Zenodo record appears to answer question 1 |
+| [titration-buffer-maxima](titration-buffer-maxima/note.md) | A solution with N binding sites has at most N buffer maxima. A short corollary of a known theorem (Carnicer, Goodman and Peña, 1995) |
+| [heat-capacity-peaks](heat-capacity-peaks/note.md) | How many peaks the heat capacity of a system with n + 1 energy levels can have. Partial: at most 2 for three levels, at most 2n − 1 for equally spaced levels; the general case is open |
+| [co-dependent-consortia](co-dependent-consortia/note.md) | The question left open by M. Függer, T. Nowak and N. Vincent (arXiv:2612.37104): with an external supply, n co-dependent strains can do with n − 1 mediators, but only for exactly tuned constants |
+
 The programs need Python 3. Some also need numpy, scipy, networkx, mpmath, sympy, a C++ compiler, or `geng` from nauty. Run each program from inside its own folder; usage is in the note or at the top of the program. Many comments and outputs are in French.
 
 Errors and missing references: please open an issue.

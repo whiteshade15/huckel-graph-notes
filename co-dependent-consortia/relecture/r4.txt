@@ -1,0 +1,11 @@
+lemme K : 40000 tirages dont 28796 reductibles ; hausse max 2.1e-14 ; defaut de convexite max 2.7e-15 ; ecart trace (t=200) max 3.5e-03 (attendu <= log 6/200 = 9.0e-03)
+C (zdot>=0) nd+ : complet sat ; mixtes {'sat': 3, 'unsat': 3} (0.1 s)
+D (zdot>=0) nd+ : complet sat ; mixtes {'unsat': 1, 'sat': 1} (0.0 s)
+m 1 graine 0
+sus1_1.pkl suspects elimines 16 ; resistent 0
+m 1 graine 0
+sus1_2.pkl suspects elimines 15 ; resistent 0
+m 2 graine 0
+sus2_3.pkl suspects elimines 32 ; resistent 0
+m 2 graine 0
+sus2_4.pkl suspects elimines 28 ; resistent 0

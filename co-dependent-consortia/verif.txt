@@ -1,0 +1,24 @@
+1. Etat ou toutes les souches vivent : derivees exactement nulles
+   A n = 2..10 : OK
+   B n = 2..10 : OK
+2. Etats mixtes, chaque sous-ensemble propre non vide (z3, reels exacts) : attendu unsat
+   A n = 2 : 2 sous-ensembles, ['unsat']
+   A n = 3 : 6 sous-ensembles, ['unsat']
+   A n = 4 : 14 sous-ensembles, ['unsat']
+   B n = 2 : 2 sous-ensembles, ['unsat']
+   B n = 3 : 6 sous-ensembles, ['unsat']
+   B n = 4 : 14 sous-ensembles, ['unsat']
+3. Reglage : constante de reproduction de la souche n changee de n a n+1/100 ou n-1/100
+   A n = 2 k = 201/100 : tous vivants sat ; mixtes possibles (souches) [[2]]
+   A n = 2 k = 199/100 : tous vivants unsat ; mixtes possibles (souches) []
+   A n = 3 k = 301/100 : tous vivants sat ; mixtes possibles (souches) [[3], [1, 3]]
+   A n = 3 k = 299/100 : tous vivants unsat ; mixtes possibles (souches) []
+   B n = 2 k = 201/100 : tous vivants sat ; mixtes possibles (souches) [[2]]
+   B n = 2 k = 199/100 : tous vivants unsat ; mixtes possibles (souches) []
+   B n = 3 k = 301/100 : tous vivants sat ; mixtes possibles (souches) [[3], [1, 3]]
+   B n = 3 k = 299/100 : tous vivants unsat ; mixtes possibles (souches) []
+3b. Exemples C et D (relecteur) : etat complet exact, puis etats mixtes (attendu unsat) ; D avec u = racine de p
+   C : ['unsat', 'unsat', 'unsat', 'unsat', 'unsat', 'unsat']
+   D : ['unsat', 'unsat']
+4. Lemme K (test flottant, pas une preuve) : t -> lambda(D+tK) decroissante
+   plus grande hausse sur 3000 tirages : 0.0e+00

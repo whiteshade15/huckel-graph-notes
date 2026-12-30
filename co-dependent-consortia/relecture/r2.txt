@@ -1,0 +1,69 @@
+m 1 graine 1
+   ii CO-DEPENDANT 4
+   ii complet 8847
+   iii_pasnourr complet 5861
+   iv CO-DEPENDANT 2
+   iv complet 7820
+   libre CO-DEPENDANT 1147
+   libre VIOLE ii 1
+   libre VIOLE iii 1
+   libre VIOLE iv 1
+   libre complet 6836
+   libre dont tous mangent (A<1) 48
+   libre ratrape par grille fine 36
+   mange CO-DEPENDANT 10
+   mange complet 4626
+   non_regle complet 3325
+SUSPECTS ['ii', 'mange', 'mange', 'ii', 'mange', 'ii', 'mange', 'mange', 'iv', 'mange', 'ii', 'mange', 'mange', 'mange', 'iv', 'mange']
+m 1 graine 2
+   ii CO-DEPENDANT 5
+   ii complet 9190
+   iii_pasnourr CO-DEPENDANT 1
+   iii_pasnourr complet 6215
+   iv CO-DEPENDANT 4
+   iv complet 8153
+   libre CO-DEPENDANT 1240
+   libre VIOLE ii 1
+   libre VIOLE iii 1
+   libre VIOLE iv 1
+   libre complet 7321
+   libre dont tous mangent (A<1) 36
+   libre ratrape par grille fine 29
+   mange CO-DEPENDANT 5
+   mange complet 4855
+   non_regle complet 3536
+SUSPECTS ['ii', 'mange', 'mange', 'iv', 'mange', 'ii', 'iv', 'iii_pasnourr', 'mange', 'ii', 'ii', 'mange', 'iv', 'iv', 'ii']
+m 2 graine 3
+   ii CO-DEPENDANT 25
+   ii complet 813
+   ii ratrape par grille fine 7
+   iii_pasnourr CO-DEPENDANT 7
+   iii_pasnourr complet 546
+   iii_pasnourr ratrape par grille fine 8
+   iv complet 1096
+   libre CO-DEPENDANT 15
+   libre VIOLE ii 3
+   libre VIOLE iii 3
+   libre complet 410
+   libre ratrape par grille fine 2
+   mange complet 194
+   non_regle complet 120
+SUSPECTS ['ii', 'ii', 'ii', 'ii', 'ii', 'ii', 'ii', 'ii', 'ii', 'iii_pasnourr', 'ii', 'iii_pasnourr', 'ii', 'ii', 'iii_pasnourr', 'ii', 'ii', 'ii', 'ii', 'ii']
+m 2 graine 4
+   ii CO-DEPENDANT 22
+   ii complet 881
+   ii ratrape par grille fine 6
+   iii_pasnourr CO-DEPENDANT 6
+   iii_pasnourr complet 493
+   iii_pasnourr ratrape par grille fine 5
+   iv complet 1057
+   libre CO-DEPENDANT 16
+   libre VIOLE ii 1
+   libre VIOLE iii 1
+   libre complet 401
+   libre dont signal non nourriture 1
+   libre dont tous mangent (A<1) 1
+   libre ratrape par grille fine 3
+   mange complet 211
+   non_regle complet 122
+SUSPECTS ['ii', 'ii', 'ii', 'iii_pasnourr', 'ii', 'ii', 'ii', 'ii', 'iii_pasnourr', 'ii', 'ii', 'ii', 'iii_pasnourr', 'ii', 'ii', 'ii', 'ii', 'ii', 'iii_pasnourr', 'ii']

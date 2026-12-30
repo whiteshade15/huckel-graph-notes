@@ -1,0 +1,9 @@
+identites : OK
+seuil 16 pour deux sites : OK
+n = 1 nombre de pics : effectif {1: 300}
+n = 2 nombre de pics : effectif {1: 169, 2: 131}
+n = 3 nombre de pics : effectif {1: 120, 2: 130, 3: 50}
+n = 4 nombre de pics : effectif {1: 93, 2: 117, 3: 66, 4: 24}
+n = 5 nombre de pics : effectif {1: 72, 2: 85, 3: 91, 4: 40, 5: 12}
+n = 6 nombre de pics : effectif {1: 57, 2: 84, 3: 71, 4: 52, 5: 23, 6: 13}
+n = 7 nombre de pics : effectif {1: 56, 2: 46, 3: 67, 4: 69, 5: 29, 6: 17, 7: 16}

@@ -1,0 +1,6 @@
+identite du flot C : OK
+p/q = 1, k = 0 : r0 > 0, r0 + r1 C + r2 C^2 > 0 ( par 4 e1 e3 > e2^2 ), r3 > 0 ( direct )
+1 < p/q <= 5/4, k = 0 : r0 > 0, r0 + r1 C + r2 C^2 > 0 ( par 4 e1 e3 > e2^2 ), r3 > 0 ( direct )
+5/4 <= p/q <= 3/2, k = 0 : r0 > 0, r0 + r1 C + r2 C^2 > 0 ( direct ), r3 > 0 ( direct )
+p/q >= 3/2, k = 2q - p : r0 > 0, r0 + r1 C + r2 C^2 > 0 ( direct ), r3 > 0 ( discriminant )
+Theoreme D : certificat complet

@@ -1,0 +1,5 @@
+Commande : g++ -O3 -march=native -ffast-math total_pics.cpp -o tot ; ./tot n 1 45 entier   (calcul flottant, borne inferieure du maximum)
+n=1 entier=1 total 2 un cote 1 evals 421650 | n=1 entier=0 total 2 un cote 1 evals 413850
+n=2 entier=1 total 3 un cote 2 evals 289350 | n=2 entier=0 total 3 un cote 2 evals 352200
+n=3 entier=1 total 4 un cote 3 evals 316800 | n=3 entier=0 total 4 un cote 3 evals 274650
+n=4 entier=1 total 5 un cote 4 evals 269250 | n=4 entier=0 total 5 un cote 4 evals 274350

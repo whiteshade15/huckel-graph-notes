@@ -1,0 +1,40 @@
+m 1 graine 11
+m 1 graine 11
+   ii chemins 8228
+   ii mixte trouve (rayons) 8228
+   iii_pasnourr chemins 9914
+   iii_pasnourr mixte trouve (rayons) 9914
+   iv chemins 7759
+   iv mixte trouve (rayons) 7759
+   mange chemins 4562
+   mange mixte trouve (rayons) 4562
+m 1 graine 12
+m 1 graine 12
+   ii chemins 8795
+   ii mixte trouve (rayons) 8795
+   iii_pasnourr chemins 10276
+   iii_pasnourr mixte trouve (rayons) 10276
+   iv chemins 8179
+   iv mixte trouve (rayons) 8179
+   mange chemins 4739
+   mange mixte trouve (rayons) 4739
+m 2 graine 13
+m 2 graine 13
+   ii chemins 2256
+   ii mixte trouve (rayons) 2256
+   iii_pasnourr chemins 1188
+   iii_pasnourr mixte trouve (rayons) 1188
+   iv chemins 4643
+   iv mixte trouve (rayons) 4643
+   mange chemins 496
+   mange mixte trouve (rayons) 496
+m 2 graine 14
+m 2 graine 14
+   ii chemins 2423
+   ii mixte trouve (rayons) 2423
+   iii_pasnourr chemins 1300
+   iii_pasnourr mixte trouve (rayons) 1300
+   iv chemins 4814
+   iv mixte trouve (rayons) 4814
+   mange chemins 505
+   mange mixte trouve (rayons) 505
