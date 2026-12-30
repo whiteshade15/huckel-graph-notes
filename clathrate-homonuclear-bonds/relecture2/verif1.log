@@ -1,0 +1,18 @@
+solution.json: mailles 4 uns 92 h,P,cond (68, 92, (True, True, True))
+  A-A,B-B [34, 34]
+{'H': 2}
+ordre-222: (160, 152, (False, False, False)) Pn-Pn,T-T [16, 144] Pn par maille [19, 19, 19, 19, 19, 19, 19, 19] Pn par type Counter({'k': 72, 'i': 56, 'c': 24})
+identite h=17+d/4+3/4(x-paires)+ecarts verifiee sur 1600 arrangements
+cas d egalite de (3) (u,gamma,(ns,ns')) : {(0, 1, (1, 1)): 192, (1, 0, (0, 0)): 16} sites du voisinage 11
+x_f >= paires : ok
+groupe 48
+poids-mu1.json [1, 1] 16 88 136 sommes/D {'k': 24.0, 'i': 16.0, 'c': 6.0} {'ik': 48.0, 'kk': 12.0, 'ck': 24.0, 'ii': 8.0} exact True
+  min/max a 0 32 min/max b 0 35 nuls a,b 44 40
+  poids recus sites/D {48.0} 46 liaisons/D {48.0} 92
+  liaisons du reseau entre sites de l amas absentes : 0
+  centre [0.75 0.5  1.  ] rayon 0.791
+poids-mu1.3.json [13, 10] 160 88 136 sommes/D {'k': 31.2, 'i': 20.8, 'c': 7.8} {'ik': 48.0, 'kk': 12.0, 'ck': 24.0, 'ii': 8.0} exact True
+  min/max a 0 368 min/max b 0 371 nuls a,b 44 40
+  poids recus sites/D {62.4} 46 liaisons/D {48.0} 92
+  liaisons du reseau entre sites de l amas absentes : 0
+  centre [0.75 0.5  1.  ] rayon 0.791

@@ -1,0 +1,15 @@
+2 [[1, 0, 0], [0, 1, 0], [0, 0, 2]] min(h+P)/maille = 40.0 largeur max du front 16, etats 3562014
+2 [[1, 0, 0], [0, 1, 1], [0, 0, 2]] min(h+P)/maille = 40.0 largeur max du front 22, etats 132405278
+2 [[1, 0, 1], [0, 1, 0], [0, 0, 2]] min(h+P)/maille = 40.0 largeur max du front 22, etats 144534462
+2 [[1, 0, 1], [0, 1, 1], [0, 0, 2]] min(h+P)/maille = 40.0 largeur max du front 24, etats 568636318
+2 [[1, 0, 0], [0, 2, 0], [0, 0, 1]] min(h+P)/maille = 40.0 largeur max du front 16, etats 3624126
+2 [[1, 1, 0], [0, 2, 0], [0, 0, 1]] min(h+P)/maille = 40.0 largeur max du front 22, etats 128491742
+2 [[2, 0, 0], [0, 1, 0], [0, 0, 1]] min(h+P)/maille = 40.0 largeur max du front 16, etats 3484318
+3 [[1, 0, 0], [0, 1, 0], [0, 0, 3]] min(h+P)/maille = 40.0 largeur max du front 17, etats 6605214
+3 [[1, 0, 0], [0, 1, 1], [0, 0, 3]] min(h+P)/maille = 40.0 largeur max du front 22, etats 302525886
+3 [[1, 0, 0], [0, 1, 2], [0, 0, 3]] min(h+P)/maille = 40.0 largeur max du front 22, etats 282512606
+3 [[1, 0, 1], [0, 1, 0], [0, 0, 3]] min(h+P)/maille = 40.0 largeur max du front 22, etats 289574590
+3 [[1, 0, 1], [0, 1, 1], [0, 0, 3]] min(h+P)/maille = 39.333333333333336 largeur max du front 26, etats 5190652638
+3 [[1, 0, 1], [0, 1, 2], [0, 0, 3]] min(h+P)/maille = 39.333333333333336 largeur max du front 26, etats 5063033566
+3 [[1, 0, 2], [0, 1, 0], [0, 0, 3]] min(h+P)/maille = 40.0 largeur max du front 22, etats 291613214
+3 [[1, 0, 2], [0, 1, 1], [0, 0, 3]] min(h+P)/maille = 39.333333333333336 largeur max du front 26, etats 4954998046

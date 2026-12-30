@@ -1,0 +1,8 @@
+5073588 arbres fixes h<=13
+== exhaustif : arbres sans poche 4928586, avec poche 145002, etapes 7438162, h max 13, k max 3, marge min (3) 0 (4) 0, W_k a egalite 1926507, M>1:572762 f>1:79452 compG>1:0
+  prof: 1:2457880 2:2431836 3:38870
+  aucun echec
+
+real	3m55.748s
+user	3m31.235s
+sys	0m0.059s

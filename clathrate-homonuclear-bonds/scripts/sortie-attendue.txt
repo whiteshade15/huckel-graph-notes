@@ -1,0 +1,10 @@
+faits d'incidence : ok
+egalite : ii homo = 0 ik homo aux deux bouts : (0, 0, 1) (0, 1, 0)
+egalite : ii homo = 0 ik homo aux deux bouts : (0, 0, 1) (1, 0, 0)
+egalite : ii homo = 0 ik homo aux deux bouts : (0, 1, 0) (0, 0, 1)
+egalite : ii homo = 0 ik homo aux deux bouts : (0, 1, 0) (1, 0, 0)
+egalite : ii homo = 0 ik homo aux deux bouts : (1, 0, 0) (0, 0, 1)
+egalite : ii homo = 0 ik homo aux deux bouts : (1, 0, 0) (0, 1, 0)
+egalite : ii homo = 1 ik homo aux deux bouts : (0, 0, 0) (0, 0, 0)
+inegalite locale : ok (128 cas)
+solution : periodes [[1, 0, 1], [0, 1, 1], [0, 0, 4]] ; mailles 4 ; atomes de l'espece 1 : 92 sur 184 ; liaisons 0-0, 1-1 : 34 34 ; par maille : 17.0

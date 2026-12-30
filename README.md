@@ -11,6 +11,15 @@ Four short notes on Hückel theory and molecular graphs. **They are not peer rev
 | [smallest-homo-lumo-gap](smallest-homo-lumo-gap/note.md) | The smallest HOMO–LUMO gap with one Kekulé structure and at most three neighbours per atom. A bounded-degree version of a theorem of S. Barik, S. Fallat and D. Mondal (2026), whose full text we could not read |
 | [negative-bond-orders](negative-bond-orders/note.md) | How negative the Hückel bond order of two bonded atoms can be in the ground state |
 
+Four further notes, on crystals and lattice polymers. Full texts in French, with an English summary in each folder. The same warnings apply.
+
+| Folder | Content |
+|---|---|
+| [clathrate-homonuclear-bonds](clathrate-homonuclear-bonds) | The smallest number of bonds between like atoms in a type I clathrate with two species: 17 per cell in general, 20 at the composition 27:19 |
+| [graphene-fragments](graphene-fragments) | The exact number of graphene fragments of N atoms with the most bonds |
+| [graphene-polymers](graphene-polymers) | The largest number of contacts of a chain or ring polymer on the honeycomb lattice |
+| [cubic-lattice-rings](cubic-lattice-rings) | The largest number of contacts of a ring polymer on the cubic lattice |
+
 The programs need Python 3. Some also need numpy, scipy, networkx, mpmath, sympy, a C++ compiler, or `geng` from nauty. Run each program from inside its own folder; usage is in the note or at the top of the program. Many comments and outputs are in French.
 
 Errors and missing references: please open an issue.

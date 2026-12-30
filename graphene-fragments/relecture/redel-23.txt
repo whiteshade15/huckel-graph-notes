@@ -1,0 +1,27 @@
+1 total 2 pmin 3 c 2
+2 total 3 pmin 4 c 3
+3 total 6 pmin 5 c 6
+4 total 14 pmin 6 c 14
+5 total 36 pmin 7 c 36
+6 total 94 pmin 6 c 1
+7 total 250 pmin 7 c 6
+8 total 675 pmin 8 c 27
+9 total 1838 pmin 9 c 110
+10 total 5053 pmin 8 c 3
+11 total 14016 pmin 9 c 24
+12 total 39169 pmin 10 c 135
+13 total 110194 pmin 9 c 2
+14 total 311751 pmin 10 c 27
+15 total 886160 pmin 11 c 198
+16 total 2529260 pmin 10 c 3
+17 total 7244862 pmin 11 c 42
+18 total 20818498 pmin 12 c 356
+19 total 59994514 pmin 11 c 6
+20 total 173338962 pmin 12 c 87
+21 total 501994070 pmin 13 c 774
+22 total 1456891547 pmin 12 c 14
+23 total 4236446214 pmin 13 c 210
+
+real	0m53.455s
+user	0m53.266s
+sys	0m0.000s

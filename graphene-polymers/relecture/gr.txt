@@ -1,0 +1,13 @@
+== croissance uniforme bornee : arbres sans poche 2500, avec poche 0, etapes 8446, h max 358, k max 6, marge min (3) 0 (4) 0, W_k a egalite 1010, M>1:4729 f>1:3555 compG>1:0
+  prof: 1:9 2:239 3:1226 4:854 5:167 6:5
+  aucun echec
+== serpents (profondeur) : arbres sans poche 2500, avec poche 0, etapes 6616, h max 345, k max 5, marge min (3) 0 (4) 0, W_k a egalite 759, M>1:3261 f>1:3047 compG>1:0
+  prof: 1:64 2:941 3:1312 4:181 5:2
+  aucun echec
+== compacts : arbres sans poche 2500, avec poche 0, etapes 12149, h max 382, k max 10, marge min (3) 0 (4) 0, W_k a egalite 1227, M>1:7700 f>1:3674 compG>1:0
+  prof: 1:3 2:38 3:337 4:590 5:796 6:489 7:203 8:34 9:8 10:2
+  aucun echec
+
+real	0m55.363s
+user	0m34.974s
+sys	0m0.004s

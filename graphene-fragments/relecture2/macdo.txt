@@ -1,0 +1,7 @@
+C~ 1 L 60 elements 121 ok True
+C~ 2 L 30 elements 1241 ok True
+C~ 3 L 20 elements 4641 ok True
+C~ 4 L 16 elements 11937 ok True
+C~ 5 L 13 elements 18586 ok True
+lemme D a r blocs, e=1..5: 541 types, desaccords 0
+S_a = forme limite jusqu'a q^(2n-1): 1292 cas, desaccords 0

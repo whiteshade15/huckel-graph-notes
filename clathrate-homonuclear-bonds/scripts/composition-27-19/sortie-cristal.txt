@@ -1,0 +1,4 @@
+groupe d'ordre 48, transitif sur les types : {'k': 24, 'c': 6, 'i': 16} {'ik': 48, 'ck': 24, 'kk': 12, 'ii': 8}
+mu=1/1 : amas de 88 sites et 136 liaisons, minimum 624/16 = 20+19*mu (largeur 15) : ok
+mu=13/10 : amas de 88 sites et 136 liaisons, minimum 7152/160 = 20+19*mu (largeur 15) : ok
+2x2x2 : 152 Pn ; Pn-Pn 16 ; T-T 144 ; homo par maille 20.0

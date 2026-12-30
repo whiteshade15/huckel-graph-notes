@@ -1,0 +1,8 @@
+sites 46 Counter({'k': 24, 'i': 16, 'c': 6}) aretes 92 Counter({'ik': 48, 'ck': 24, 'kk': 12, 'ii': 8}) degres {4}
+faces Counter({5: 48, 6: 6})
+5-cycles du graphe 48 = faces pentagonales True ; cycles 3/4: 0
+pentagones Counter({('ciikk', 'ckckiiikik'): 24, ('iikkk', 'ikikikikkk'): 24})
+F1 Counter({('ik', (('D', 2), ('T', 1))): 48, ('ck', (('T', 2),)): 24, ('kk', (('D', 2),)): 12, ('ii', (('T', 3),)): 8})
+F2 Counter({('paire dans D', 1): 48, ('deg', ('ii', 'ik', 'ik', 'ik')): 16})
+autour ii (nb T, nb ik, ik distinctes) Counter({(3, 6, 6): 8})
+violations D/(2): 0  violations (3): 0  egalites (u,n,gamma,ik par T): {(0, (1, 1), 1, (0, 1, 1)): 192, (1, (0, 0), 0, (0, 0, 0)): 16}

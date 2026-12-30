@@ -1,0 +1,3 @@
+solution.json dans le reseau Voronoi : especes 92 92 homo 0-0/1-1 [34, 34] par type {'ik': 48, 'ck': 12, 'ii': 8} par maille 17.0
+B<=91 possible a 17/maille sur un des 35 reseaux d'indice 4 ? False
+B>=93 possible a 17/maille sur un des 35 reseaux d'indice 4 ? False

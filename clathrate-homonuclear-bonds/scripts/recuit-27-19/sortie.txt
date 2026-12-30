@@ -1,0 +1,4 @@
+recuit, 19 Pn par maille, minimum de Pn-Pn trouve (par maille) :
+2x2x2 : 16 soit 2,000 ; [[1,1,1],[0,2,0],[0,0,2]] (4 mailles, reseau cubique centre) : 2,000
+2 mailles 2,500 ; 3 : 2,333 ; 4 (autres) : 2,250 ; 5 : 2,400 ; 6 : 2,167 ; 8 (autre) : 2,125 ; 12 : 2,250
+aucun essai sous 2. Essais courts, echantillon de supermailles : indication, pas une preuve.

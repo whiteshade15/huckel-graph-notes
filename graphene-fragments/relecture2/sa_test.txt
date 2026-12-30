@@ -1,0 +1,49 @@
+p 1 kappa 0 K 40 types 2 centraux impairs 2 types manquants 0
+p 1 kappa 1 K 40 types 0 centraux impairs 0 types manquants 0
+p 1 kappa 2 K 40 types 2 centraux impairs 2 types manquants 0
+p 1 kappa 3 K 40 types 0 centraux impairs 0 types manquants 0
+p 2 kappa 0 K 40 types 5 centraux impairs 1 types manquants 0
+p 2 kappa 1 K 40 types 3 centraux impairs 0 types manquants 0
+p 2 kappa 2 K 40 types 5 centraux impairs 1 types manquants 0
+p 2 kappa 3 K 40 types 3 centraux impairs 0 types manquants 0
+p 3 kappa 0 K 40 types 8 centraux impairs 8 types manquants 0
+p 3 kappa 1 K 40 types 0 centraux impairs 0 types manquants 0
+p 3 kappa 2 K 40 types 8 centraux impairs 8 types manquants 0
+p 3 kappa 3 K 40 types 0 centraux impairs 0 types manquants 0
+p 4 kappa 0 K 36 types 14 centraux impairs 4 types manquants 0
+p 4 kappa 1 K 36 types 6 centraux impairs 0 types manquants 0
+p 4 kappa 2 K 36 types 14 centraux impairs 4 types manquants 0
+p 4 kappa 3 K 36 types 6 centraux impairs 0 types manquants 0
+p 5 kappa 0 K 36 types 20 centraux impairs 20 types manquants 0
+p 5 kappa 1 K 36 types 0 centraux impairs 0 types manquants 0
+p 5 kappa 2 K 36 types 20 centraux impairs 20 types manquants 0
+p 5 kappa 3 K 36 types 0 centraux impairs 0 types manquants 0
+p 6 kappa 0 K 24 types 30 centraux impairs 10 types manquants 0
+p 6 kappa 1 K 24 types 10 centraux impairs 0 types manquants 0
+p 6 kappa 2 K 24 types 30 centraux impairs 10 types manquants 0
+p 6 kappa 3 K 24 types 10 centraux impairs 0 types manquants 0
+p 7 kappa 0 K 24 types 40 centraux impairs 40 types manquants 0
+p 7 kappa 1 K 24 types 0 centraux impairs 0 types manquants 0
+p 7 kappa 2 K 24 types 40 centraux impairs 40 types manquants 0
+p 7 kappa 3 K 24 types 0 centraux impairs 0 types manquants 0
+p 8 kappa 0 K 26 types 55 centraux impairs 20 types manquants None
+p 8 kappa 1 K 26 types 15 centraux impairs 0 types manquants None
+p 8 kappa 2 K 26 types 55 centraux impairs 20 types manquants None
+p 8 kappa 3 K 26 types 15 centraux impairs 0 types manquants None
+p 9 kappa 0 K 26 types 70 centraux impairs 70 types manquants None
+p 9 kappa 1 K 26 types 0 centraux impairs 0 types manquants None
+p 9 kappa 2 K 26 types 70 centraux impairs 70 types manquants None
+p 9 kappa 3 K 26 types 0 centraux impairs 0 types manquants None
+p 10 kappa 0 K 22 types 91 centraux impairs 35 types manquants None
+p 10 kappa 1 K 22 types 21 centraux impairs 0 types manquants None
+p 10 kappa 2 K 22 types 91 centraux impairs 35 types manquants None
+p 10 kappa 3 K 22 types 21 centraux impairs 0 types manquants None
+p 11 kappa 0 K 22 types 112 centraux impairs 112 types manquants None
+p 11 kappa 1 K 22 types 0 centraux impairs 0 types manquants None
+p 11 kappa 2 K 22 types 112 centraux impairs 112 types manquants None
+p 11 kappa 3 K 22 types 0 centraux impairs 0 types manquants None
+total 1004 dont centraux impairs 644 desaccords 0 []
+
+real	0m3.128s
+user	0m2.167s
+sys	0m0.044s

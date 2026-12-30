@@ -1,0 +1,60 @@
+n=12 chemins(1er pas fixe) 776 W=2 formule 2 
+n=13 chemins(1er pas fixe) 1472 W=3 formule 3 
+n=14 chemins(1er pas fixe) 2796 W=3 formule 3 
+n=15 chemins(1er pas fixe) 5260 W=3 formule 3 
+n=16 chemins(1er pas fixe) 9964 W=4 formule 4 
+n=17 chemins(1er pas fixe) 18756 W=4 formule 4 
+n=18 chemins(1er pas fixe) 35400 W=4 formule 4 
+n=19 chemins(1er pas fixe) 66450 W=5 formule 5 
+n=20 chemins(1er pas fixe) 125168 W=5 formule 5 
+n=21 chemins(1er pas fixe) 234768 W=5 formule 5 
+n=22 chemins(1er pas fixe) 441332 W=6 formule 6 
+n=23 chemins(1er pas fixe) 826564 W=6 formule 6 
+n=24 chemins(1er pas fixe) 1551488 W=7 formule 7 
+n=25 chemins(1er pas fixe) 2903404 W=7 formule 7 
+n=26 chemins(1er pas fixe) 5442740 W=7 formule 7 
+n=27 chemins(1er pas fixe) 10175458 W=8 formule 8 
+n=28 chemins(1er pas fixe) 19053856 W=8 formule 8 
+n=29 chemins(1er pas fixe) 35598028 W=8 formule 8 
+n=30 chemins(1er pas fixe) 66596136 W=9 formule 9 
+n=31 chemins(1er pas fixe) 124332150 W=9 formule 9 
+n=32 chemins(1er pas fixe) 232405998 W=10 formule 10 
+n=33 chemins(1er pas fixe) 433651416 W=10 formule 10 
+n=34 chemins(1er pas fixe) 810017712 W=10 formule 10 
+n=35 chemins(1er pas fixe) 1510605650 W=11 formule 11 
+n=36 chemins(1er pas fixe) 2819861226 W=11 formule 11 
+n=1 chemins 1 W=0 formule 0 
+n=2 chemins 3 W=0 formule 0 
+n=3 chemins 6 W=0 formule 0 
+n=4 chemins 12 W=0 formule 0 
+n=5 chemins 24 W=0 formule 0 
+n=6 chemins 48 W=1 formule 1 
+n=7 chemins 90 W=1 formule 1 
+n=8 chemins 174 W=1 formule 1 
+n=9 chemins 336 W=1 formule 1 
+n=10 chemins 648 W=2 formule 2 
+n=11 chemins 1218 W=2 formule 2 
+n=6 anneaux 1 P=0 formule 0 
+n=8 anneaux 0 P=-1 formule -1 
+n=10 anneaux 3 P=1 formule 1 
+n=12 anneaux 2 P=0 formule 0 
+n=14 anneaux 12 P=2 formule 2 
+n=16 anneaux 18 P=1 formule 1 
+n=18 anneaux 65 P=3 formule 3 
+n=20 anneaux 138 P=2 formule 2 
+n=22 anneaux 432 P=5 formule 5 
+n=24 anneaux 1074 P=4 formule 4 
+n=26 anneaux 3231 P=6 formule 6 
+n=28 anneaux 8718 P=5 formule 5 
+n=30 anneaux 25999 P=8 formule 8 
+n=32 anneaux 73650 P=7 formule 7 
+n=34 anneaux 220215 P=9 formule 9 
+n=36 anneaux 643546 P=8 formule 8 
+n=38 anneaux 1937877 P=11 formule 11 
+n=40 anneaux 5783700 P=10 formule 10 
+n=42 anneaux 17564727 P=12 formule 12 
+ACCORD
+
+real	0m41.552s
+user	0m36.008s
+sys	0m0.008s

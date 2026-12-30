@@ -1,0 +1,9 @@
+plan (1, 0, 0) (0, 1, 0) mailles/couche 1 largeur 9
+  min_s T^n(0), n=0..: [0, 16, 34, 52, 70, 88, 106, 124, 142, 160, 178, 196, 214, 232, 250, 268] ... couches 40, 0s
+  borne inferieure certifiee par potentiel : 18 par couche = 18.0 par maille ; pente observee 18.0
+plan (1, -1, 0) (0, 0, 1) mailles/couche 1 largeur 14
+  min_s T^n(0), n=0..: [0, 13, 31, 48, 65, 83, 100, 117, 135, 152, 169, 187, 204, 221, 239, 256] ... couches 40, 0s
+  borne inferieure certifiee par potentiel : 52/3 par couche = 17.333333333333332 par maille ; pente observee 17.3
+plan (1, 0, 1) (0, 1, 1) mailles/couche 1 largeur 20
+  min_s T^n(0), n=0..: [0, 11, 28, 45, 63, 80, 98, 115, 132, 149, 166, 183, 200, 217, 234, 251] ... couches 40, 5s
+  borne inferieure certifiee par potentiel : 17 par couche = 17.0 par maille ; pente observee 17.0

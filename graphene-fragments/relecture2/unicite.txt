@@ -1,0 +1,2 @@
+equivalence N<=600: True ; Nmax(p) explicite: True ; hors 6.3/6.4: [3, 7, 19, 27, 47, 59, 87, 103, 139, 159, 203, 227, 279, 307, 367, 399, 467, 503, 579]
+hors familles = (p^2-7)/6, p impair non mult. de 3: True

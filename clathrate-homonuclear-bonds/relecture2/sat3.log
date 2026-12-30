@@ -1,0 +1,9 @@
+P>=19, Pn-Pn<=2 (h<=20 si P=19) : UNSAT 0.63 s
+preuve DRAT 44500 lignes 831 var 1558 clauses
+P>=19, Pn-Pn<=3 (h<=22 si P=19) : SAT 0.02 s
+P>=20, Pn-Pn<=1 (h<=14 si P=20) : UNSAT 0.05 s
+P>=20, Pn-Pn<=2 (h<=16 si P=20) : UNSAT 0.14 s
+P>=18, Pn-Pn<=2 (h<=24 si P=18) : SAT 0.01 s
+P>=18, Pn-Pn<=3 (h<=26 si P=18) : SAT 0.0 s
+P>=17, Pn-Pn<=3 (h<=30 si P=17) : SAT 0.0 s
+P>=17, Pn-Pn<=4 (h<=32 si P=17) : SAT 0.0 s

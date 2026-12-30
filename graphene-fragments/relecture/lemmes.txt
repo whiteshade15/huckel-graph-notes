@@ -1,0 +1,3 @@
+lemmes B,C : N<=60, 41445 formes, toutes simples, d'aire N, distinctes, nombre = comptage sans hypothese ; p-h : {0: 35793, 1: 5652}
+lemme D : 612 types (p=2..7, inversions 0..8, donc au-dela de p) conformes
+lemme D vrai aussi pour un seul a_i non nul (p=2..6) : hypothese superflue

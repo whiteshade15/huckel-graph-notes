@@ -1,0 +1,7 @@
+== recuit : arbres sans poche 1651, avec poche 463, etapes 5497, h max 104, k max 8, marge min (3) 0 (4) 0, W_k a egalite 1713, M>1:1595 f>1:226 compG>1:0
+  prof: 1:148 2:465 3:460 4:218 5:141 6:96 7:98 8:25
+  aucun echec
+
+real	0m6.453s
+user	0m6.423s
+sys	0m0.012s
