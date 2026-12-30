@@ -1,0 +1,6 @@
+n=2^10  alpha~3.5686806  alpha/sqrt(log2 n)=1.12852  (k=n/2^2.8339)
+n=2^20  alpha~4.7503282  alpha/sqrt(log2 n)=1.06221  (k=n/2^4.245)
+n=2^40  alpha~6.4828402  alpha/sqrt(log2 n)=1.02503  (k=n/2^6.182)
+n=2^80  alpha~9.0327633  alpha/sqrt(log2 n)=1.00989  (k=n/2^8.8588)
+n=2^160  alpha~12.705244  alpha/sqrt(log2 n)=1.00444  (k=n/2^12.593)
+n=2^320  alpha~17.927792  alpha/sqrt(log2 n)=1.00219  (k=n/2^17.849)

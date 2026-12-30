@@ -1,0 +1,7 @@
+n=7 part=0/4 arbres=4 alpha=1.746496323573737 candidats=1 nbest=1
+  parents: -1 0 1 1 0 4 4
+n=7 part=1/4 arbres=3 alpha=1.814194992988415 candidats=1 nbest=1
+  parents: -1 0 1 2 0 4 5
+n=7 part=2/4 arbres=3 alpha=3.390736724184163 candidats=1 nbest=1
+  parents: -1 0 1 0 3 0 5
+n=7 part=3/4 arbres=1 alpha=1000000000.000000000000000 candidats=0 nbest=0

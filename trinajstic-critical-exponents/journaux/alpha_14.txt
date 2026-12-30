@@ -1,0 +1,8 @@
+n=14 part=0/4 arbres=822 alpha=2.366073832991405 candidats=4 nbest=1
+  parents: -1 0 1 1 1 1 1 0 7 8 8 8 8 8
+n=14 part=1/4 arbres=814 alpha=2.179651189172929 candidats=16 nbest=1
+  parents: -1 0 1 2 2 2 2 0 7 8 9 9 9 9
+n=14 part=2/4 arbres=777 alpha=2.268990640589504 candidats=15 nbest=1
+  parents: -1 0 1 2 2 2 2 0 7 8 8 8 8 8
+n=14 part=3/4 arbres=746 alpha=2.629336823785622 candidats=12 nbest=1
+  parents: -1 0 0 0 0 0 0 0 7 8 9 9 9 9

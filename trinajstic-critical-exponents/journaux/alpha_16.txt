@@ -1,0 +1,8 @@
+n=16 part=0/4 arbres=4956 alpha=2.319322170436671 candidats=6 nbest=1
+  parents: -1 0 1 2 2 2 2 2 0 8 9 10 11 11 11 11
+n=16 part=1/4 arbres=4901 alpha=2.644595232649567 candidats=23 nbest=1
+  parents: -1 0 1 2 3 3 3 3 0 8 9 10 10 10 10 9
+n=16 part=2/4 arbres=4782 alpha=2.351890768239878 candidats=26 nbest=1
+  parents: -1 0 1 2 3 3 3 3 0 8 9 10 11 11 11 11
+n=16 part=3/4 arbres=4681 alpha=2.251169065085067 candidats=25 nbest=1
+  parents: -1 0 1 2 2 2 2 2 0 8 9 10 10 10 10 10

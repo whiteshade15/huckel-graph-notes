@@ -1,0 +1,8 @@
+n=20 part=0/4 arbres=205221 alpha=2.415754262910634 candidats=6 nbest=1
+  parents: -1 0 1 2 2 2 2 2 2 2 0 10 11 12 12 12 12 12 12 12
+n=20 part=1/4 arbres=206446 alpha=2.389022525739315 candidats=34 nbest=1
+  parents: -1 0 1 2 3 3 3 3 3 3 0 10 11 12 13 13 13 13 13 13
+n=20 part=2/4 arbres=206259 alpha=2.407794968872857 candidats=51 nbest=1
+  parents: -1 0 1 2 2 2 2 2 2 2 0 10 11 12 13 13 13 13 13 13
+n=20 part=3/4 arbres=205139 alpha=2.604939273607512 candidats=48 nbest=1
+  parents: -1 0 1 2 2 2 2 2 2 2 0 10 11 11 11 11 11 11 11 11

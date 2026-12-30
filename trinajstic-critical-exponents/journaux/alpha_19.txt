@@ -1,0 +1,8 @@
+n=19 part=0/4 arbres=79142 alpha=2.672616763928221 candidats=3 nbest=1
+  parents: -1 0 1 1 1 1 1 1 1 1 0 10 11 12 12 12 12 12 12
+n=19 part=1/4 arbres=79958 alpha=2.506229284315156 candidats=35 nbest=1
+  parents: -1 0 1 2 2 2 2 2 2 2 0 10 11 11 11 11 11 11 11
+n=19 part=2/4 arbres=79781 alpha=2.448747985109531 candidats=47 nbest=1
+  parents: -1 0 1 2 3 4 4 4 4 4 0 10 11 12 13 13 13 13 13
+n=19 part=3/4 arbres=79074 alpha=2.342961635395994 candidats=48 nbest=1
+  parents: -1 0 1 2 3 3 3 3 3 3 0 10 11 12 12 12 12 12 12

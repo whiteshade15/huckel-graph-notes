@@ -1,0 +1,8 @@
+n=13 part=0/4 arbres=341 alpha=2.356375594269071 candidats=3 nbest=1
+  parents: -1 0 1 1 1 1 1 0 7 8 8 8 8
+n=13 part=1/4 arbres=347 alpha=2.610817648271317 candidats=11 nbest=1
+  parents: -1 0 1 2 3 4 5 0 7 8 8 8 8
+n=13 part=2/4 arbres=318 alpha=2.402326159401364 candidats=13 nbest=1
+  parents: -1 0 1 2 3 4 4 0 7 8 8 8 8
+n=13 part=3/4 arbres=295 alpha=2.137283630491456 candidats=10 nbest=1
+  parents: -1 0 1 2 2 2 2 0 7 8 8 8 8

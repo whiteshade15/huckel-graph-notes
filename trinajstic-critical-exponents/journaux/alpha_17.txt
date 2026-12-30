@@ -1,0 +1,8 @@
+n=17 part=0/4 arbres=12356 alpha=2.587109428489817 candidats=2 nbest=1
+  parents: -1 0 1 1 1 1 1 1 1 0 9 10 11 11 11 11 11
+n=17 part=1/4 arbres=12134 alpha=2.756812642424906 candidats=27 nbest=1
+  parents: -1 0 1 2 3 4 4 4 3 0 9 10 11 12 12 12 12
+n=17 part=2/4 arbres=11937 alpha=2.381051871967635 candidats=38 nbest=1
+  parents: -1 0 1 2 2 2 2 2 2 0 9 10 10 10 10 10 10
+n=17 part=3/4 arbres=12202 alpha=2.295719586022972 candidats=36 nbest=1
+  parents: -1 0 1 2 3 3 3 3 3 0 9 10 11 11 11 11 11

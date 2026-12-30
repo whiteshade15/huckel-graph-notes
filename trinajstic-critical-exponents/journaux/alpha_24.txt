@@ -1,0 +1,8 @@
+n=24 part=0/4 arbres=9822607 alpha=2.519904893174196 candidats=9 nbest=1
+  parents: -1 0 1 2 2 2 2 2 2 2 2 2 0 12 13 14 15 15 15 15 15 15 15 15
+n=24 part=1/4 arbres=9819160 alpha=2.458340137970220 candidats=52 nbest=1
+  parents: -1 0 1 2 3 3 3 3 3 3 3 3 0 12 13 14 15 15 15 15 15 15 15 15
+n=24 part=2/4 arbres=9829531 alpha=2.595054912941211 candidats=62 nbest=1
+  parents: -1 0 1 2 2 2 2 2 2 2 2 2 0 12 13 14 14 14 14 14 14 14 14 14
+n=24 part=3/4 arbres=9828599 alpha=2.502355992779227 candidats=82 nbest=1
+  parents: -1 0 1 2 3 4 4 4 4 4 4 4 0 12 13 14 15 15 15 15 15 15 15 15

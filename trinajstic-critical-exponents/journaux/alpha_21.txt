@@ -1,0 +1,8 @@
+n=21 part=0/4 arbres=537863 alpha=2.556852235641281 candidats=6 nbest=1
+  parents: -1 0 1 2 3 4 5 5 5 5 5 0 11 12 13 14 14 14 14 14 14
+n=21 part=1/4 arbres=537426 alpha=2.397447443625679 candidats=41 nbest=1
+  parents: -1 0 1 2 3 3 3 3 3 3 3 0 11 12 13 13 13 13 13 13 13
+n=21 part=2/4 arbres=535145 alpha=2.629153495606968 candidats=53 nbest=1
+  parents: -1 0 1 2 2 2 2 2 2 2 2 0 11 12 12 12 12 12 12 12 12
+n=21 part=3/4 arbres=534071 alpha=2.453653359963088 candidats=68 nbest=1
+  parents: -1 0 1 2 3 4 4 4 4 4 4 0 11 12 13 14 14 14 14 14 14

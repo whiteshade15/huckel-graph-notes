@@ -1,0 +1,8 @@
+n=26 part=0/4 arbres=69975225 alpha=2.613622404683047 candidats=9 nbest=1
+  parents: -1 0 1 2 3 4 4 4 4 4 4 4 4 0 13 14 15 16 17 18 18 18 18 18 18 18
+n=26 part=1/4 arbres=69961520 alpha=2.534564349826882 candidats=65 nbest=1
+  parents: -1 0 1 2 3 4 4 4 4 4 4 4 4 0 13 14 15 16 17 17 17 17 17 17 17 17
+n=26 part=2/4 arbres=69930772 alpha=2.501525252796371 candidats=87 nbest=1
+  parents: -1 0 1 2 3 3 3 3 3 3 3 3 3 0 13 14 15 16 16 16 16 16 16 16 16 16
+n=26 part=3/4 arbres=69925933 alpha=2.524316934171782 candidats=105 nbest=1
+  parents: -1 0 1 2 3 4 4 4 4 4 4 4 4 0 13 14 15 16 16 16 16 16 16 16 16 16

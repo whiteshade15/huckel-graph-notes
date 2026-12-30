@@ -20,6 +20,15 @@ Four further notes, on crystals and lattice polymers. Full texts in French, with
 | [graphene-polymers](graphene-polymers) | The largest number of contacts of a chain or ring polymer on the honeycomb lattice |
 | [cubic-lattice-rings](cubic-lattice-rings) | The largest number of contacts of a ring polymer on the cubic lattice |
 
+Four older notes. Each one starts with what is already known, what is not proved and what has not been checked.
+
+| Folder | Content |
+|---|---|
+| [trinajstic-critical-exponents](trinajstic-critical-exponents/note.md) | Explicit bounds for the exponent up to which the star minimises the general Trinajstić index of trees, and computed values for n ≤ 26. The limit itself was already known |
+| [cubic-graphs-minimum-wiener](cubic-graphs-minimum-wiener/note.md) | Upper bounds for the smallest Wiener index of cubic graphs on 40, 42, 44 and 46 vertices. Not proved minimal; the values for 40 and 42 were already known |
+| [kekulean-benzenoid-counts](kekulean-benzenoid-counts/note.md) | Counts of Kekulean benzenoids by number of internal vertices, up to 16 hexagons. Not claimed as new |
+| [average-kissing-number-second-proof](average-kissing-number-second-proof/note.md) | A second proof that the average kissing number in dimension three is at least 12.616859. The bound was first proved by D. Yanitski |
+
 The programs need Python 3. Some also need numpy, scipy, networkx, mpmath, sympy, a C++ compiler, or `geng` from nauty. Run each program from inside its own folder; usage is in the note or at the top of the program. Many comments and outputs are in French.
 
 Errors and missing references: please open an issue.

@@ -1,0 +1,8 @@
+n=8 part=0/4 arbres=8 alpha=1.798554808438967 candidats=2 nbest=1
+  parents: -1 0 1 1 0 4 5 5
+n=8 part=1/4 arbres=7 alpha=1.928994787001824 candidats=2 nbest=1
+  parents: -1 0 1 2 0 4 5 5
+n=8 part=2/4 arbres=5 alpha=2.000000000000000 candidats=2 nbest=1
+  parents: -1 0 1 2 0 4 5 6
+n=8 part=3/4 arbres=3 alpha=2.256214394729604 candidats=2 nbest=1
+  parents: -1 0 0 0 0 4 5 6

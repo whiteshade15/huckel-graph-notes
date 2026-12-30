@@ -1,0 +1,8 @@
+n=9 part=0/4 arbres=16 alpha=2.019239841091259 candidats=2 nbest=1
+  parents: -1 0 1 1 1 0 5 6 6
+n=9 part=1/4 arbres=13 alpha=2.445733657498989 candidats=3 nbest=1
+  parents: -1 0 1 2 1 0 5 6 6
+n=9 part=2/4 arbres=11 alpha=2.068487320376796 candidats=2 nbest=1
+  parents: -1 0 1 2 3 0 5 6 6
+n=9 part=3/4 arbres=7 alpha=1.922916827784039 candidats=1 nbest=1
+  parents: -1 0 1 2 2 0 5 6 6

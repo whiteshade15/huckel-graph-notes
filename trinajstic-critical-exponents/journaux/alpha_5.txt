@@ -1,0 +1,5 @@
+n=5 part=0/4 arbres=2 alpha=1.394954602170754 candidats=1 nbest=1
+  parents: -1 0 1 0 3
+n=5 part=1/4 arbres=1 alpha=1000000000.000000000000000 candidats=0 nbest=0
+n=5 part=2/4 arbres=0 alpha=1000000000.000000000000000 candidats=0 nbest=0
+n=5 part=3/4 arbres=0 alpha=1000000000.000000000000000 candidats=0 nbest=0

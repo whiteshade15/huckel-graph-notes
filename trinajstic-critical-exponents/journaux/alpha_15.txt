@@ -1,0 +1,8 @@
+n=15 part=0/4 arbres=2010 alpha=2.257439428080141 candidats=3 nbest=1
+  parents: -1 0 1 2 3 3 3 3 0 8 9 10 10 10 10
+n=15 part=1/4 arbres=1983 alpha=2.632224367180933 candidats=18 nbest=1
+  parents: -1 0 1 2 3 4 5 5 0 8 9 10 11 11 11
+n=15 part=2/4 arbres=1907 alpha=2.792685755662955 candidats=25 nbest=1
+  parents: -1 0 1 2 3 4 5 6 0 8 9 10 11 11 11
+n=15 part=3/4 arbres=1841 alpha=2.256840462261586 candidats=21 nbest=1
+  parents: -1 0 1 2 2 2 2 2 0 8 9 9 9 9 9

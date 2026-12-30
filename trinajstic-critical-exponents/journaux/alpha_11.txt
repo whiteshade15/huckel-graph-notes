@@ -1,0 +1,8 @@
+n=11 part=0/4 arbres=62 alpha=2.025674143918632 candidats=4 nbest=1
+  parents: -1 0 1 2 2 2 0 6 7 7 7
+n=11 part=1/4 arbres=66 alpha=2.145676753360947 candidats=6 nbest=1
+  parents: -1 0 1 2 3 3 0 6 7 7 7
+n=11 part=2/4 arbres=57 alpha=2.335735734789862 candidats=6 nbest=1
+  parents: -1 0 1 2 3 4 0 6 7 7 7
+n=11 part=3/4 arbres=50 alpha=2.504348395897242 candidats=4 nbest=1
+  parents: -1 0 1 2 3 2 0 6 7 7 7
