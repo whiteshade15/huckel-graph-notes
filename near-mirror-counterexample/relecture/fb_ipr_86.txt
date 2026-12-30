@@ -1,0 +1,2 @@
+n=86 isomeres 19 sans symetrie 6 dont profondeur 2 (theoreme 2 confirme) 0
+--- bilan

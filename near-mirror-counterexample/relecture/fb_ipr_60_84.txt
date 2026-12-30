@@ -1,0 +1,14 @@
+n=60 isomeres 1 sans symetrie 0 dont profondeur 2 (theoreme 2 confirme) 0
+n=62 isomeres 0 sans symetrie 0 dont profondeur 2 (theoreme 2 confirme) 0
+n=64 isomeres 0 sans symetrie 0 dont profondeur 2 (theoreme 2 confirme) 0
+n=66 isomeres 0 sans symetrie 0 dont profondeur 2 (theoreme 2 confirme) 0
+n=68 isomeres 0 sans symetrie 0 dont profondeur 2 (theoreme 2 confirme) 0
+n=70 isomeres 1 sans symetrie 0 dont profondeur 2 (theoreme 2 confirme) 0
+n=72 isomeres 1 sans symetrie 0 dont profondeur 2 (theoreme 2 confirme) 0
+n=74 isomeres 1 sans symetrie 0 dont profondeur 2 (theoreme 2 confirme) 0
+n=76 isomeres 2 sans symetrie 0 dont profondeur 2 (theoreme 2 confirme) 0
+n=78 isomeres 5 sans symetrie 0 dont profondeur 2 (theoreme 2 confirme) 0
+n=80 isomeres 7 sans symetrie 0 dont profondeur 2 (theoreme 2 confirme) 0
+n=82 isomeres 9 sans symetrie 0 dont profondeur 2 (theoreme 2 confirme) 0
+n=84 isomeres 24 sans symetrie 1 dont profondeur 2 (theoreme 2 confirme) 0
+--- bilan

@@ -1,0 +1,8 @@
+n=48 ASYM orient - ordre 2 m'=1 connexe cordes/region 1
+n=48 sym  orient - ordre 2 m'=1 connexe cordes/region 1
+n=48 sym  orient - ordre 70 m'=24 NON-CONNEXE cordes/region 12
+n=48 isomeres 199 sans symetrie 117 dont profondeur 2 (theoreme 2 confirme) 14
+--- bilan
+    14  ASYM orient - ordre 2 m'=1 connexe cordes/region 1
+     8  sym  orient - ordre 2 m'=1 connexe cordes/region 1
+     2  sym  orient - ordre 70 m'=24 NON-CONNEXE cordes/region 12

@@ -1,0 +1,12 @@
+128A liaisons basculables 6 (H) vraie ? False
+  bascule (7, 18) sens -1 ordre (faces) 6 suite g [(8, 19), (23, 63), (7, 18)]
+  bascule (8, 19) sens -1 ordre (faces) 6 suite g [(7, 18), (23, 63), (8, 19)]
+128B liaisons basculables 6 (H) vraie ? False
+  bascule (22, 65) sens -1 ordre (faces) 6 suite g [(23, 63), (7, 18), (22, 65)]
+  bascule (23, 63) sens -1 ordre (faces) 6 suite g [(22, 65), (7, 18), (23, 63)]
+198A liaisons basculables 3 (H) vraie ? True
+  bascule (30, 50) sens -1 ordre (faces) 6 suite g [(31, 51), (26, 55), (30, 50)]
+  bascule (31, 51) sens -1 ordre (faces) 6 suite g [(30, 50), (26, 55), (31, 51)]
+198B liaisons basculables 3 (H) vraie ? True
+  bascule (15, 41) sens -1 ordre (faces) 6 suite g [(16, 42), (17, 37), (15, 41)]
+  bascule (16, 42) sens -1 ordre (faces) 6 suite g [(15, 41), (17, 37), (16, 42)]

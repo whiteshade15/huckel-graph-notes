@@ -1,0 +1,39 @@
+n=20 isomeres 1 sans symetrie 0 dont profondeur 2 (theoreme 2 confirme) 0
+n=22 isomeres 0 sans symetrie 0 dont profondeur 2 (theoreme 2 confirme) 0
+n=24 isomeres 1 sans symetrie 0 dont profondeur 2 (theoreme 2 confirme) 0
+n=26 isomeres 1 sans symetrie 0 dont profondeur 2 (theoreme 2 confirme) 0
+n=28 sym  orient - ordre 2 m'=1 connexe cordes/region 1
+n=28 sym  orient - ordre 8 m'=2 connexe cordes/region 1
+n=28 isomeres 2 sans symetrie 0 dont profondeur 2 (theoreme 2 confirme) 0
+n=30 isomeres 3 sans symetrie 0 dont profondeur 2 (theoreme 2 confirme) 0
+n=32 sym  orient - ordre 28 m'=18 NON-CONNEXE cordes/region 9
+n=32 isomeres 6 sans symetrie 0 dont profondeur 2 (theoreme 2 confirme) 0
+n=34 sym  orient + ordre 30 m'=11 NON-CONNEXE cordes/region 11
+n=34 sym  orient - ordre 70 m'=24 NON-CONNEXE cordes/region 12
+n=34 isomeres 6 sans symetrie 0 dont profondeur 2 (theoreme 2 confirme) 0
+n=36 ASYM orient - ordre 2 m'=1 connexe cordes/region 1
+n=36 sym  orient - ordre 42 m'=20 NON-CONNEXE cordes/region 10
+n=36 isomeres 15 sans symetrie 2 dont profondeur 2 (theoreme 2 confirme) 2
+n=38 sym  orient - ordre 84 m'=26 NON-CONNEXE cordes/region 13
+n=38 sym  orient - ordre 90 m'=28 NON-CONNEXE cordes/region 14
+n=38 isomeres 17 sans symetrie 7 dont profondeur 2 (theoreme 2 confirme) 3
+n=40 sym  orient - ordre 48 m'=22 NON-CONNEXE cordes/region 11
+n=40 isomeres 40 sans symetrie 8 dont profondeur 2 (theoreme 2 confirme) 2
+n=42 isomeres 45 sans symetrie 23 dont profondeur 2 (theoreme 2 confirme) 5
+n=44 sym  orient - ordre 60 m'=22 NON-CONNEXE cordes/region 11
+n=44 isomeres 89 sans symetrie 42 dont profondeur 2 (theoreme 2 confirme) 8
+n=46 sym  orient - ordre 132 m'=34 NON-CONNEXE cordes/region 17
+n=46 isomeres 116 sans symetrie 69 dont profondeur 2 (theoreme 2 confirme) 7
+--- bilan
+    30  ASYM orient - ordre 2 m'=1 connexe cordes/region 1
+     4  sym  orient + ordre 30 m'=11 NON-CONNEXE cordes/region 11
+     2  sym  orient - ordre 132 m'=34 NON-CONNEXE cordes/region 17
+    50  sym  orient - ordre 2 m'=1 connexe cordes/region 1
+     4  sym  orient - ordre 28 m'=18 NON-CONNEXE cordes/region 9
+     2  sym  orient - ordre 42 m'=20 NON-CONNEXE cordes/region 10
+     4  sym  orient - ordre 48 m'=22 NON-CONNEXE cordes/region 11
+     4  sym  orient - ordre 60 m'=22 NON-CONNEXE cordes/region 11
+     2  sym  orient - ordre 70 m'=24 NON-CONNEXE cordes/region 12
+     8  sym  orient - ordre 8 m'=2 connexe cordes/region 1
+     2  sym  orient - ordre 84 m'=26 NON-CONNEXE cordes/region 13
+     2  sym  orient - ordre 90 m'=28 NON-CONNEXE cordes/region 14

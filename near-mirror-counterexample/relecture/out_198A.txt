@@ -1,0 +1,9 @@
+../scripts/cage198A.json n 198 plan, 3-connexe, faces 5/6 : 12 89 IPR True |Aut| = 1
+ deficience 1 : classes 198 paires testees par VF2 198 non triviaux 0
+ deficience 2 : classes 19500 paires testees par VF2 19509 non triviaux 6
+   (33, 160) (45, 159) auto-inverse False sens {-1: 190} pas un presque-miroir
+   (45, 159) (33, 160) auto-inverse False sens {-1: 190} pas un presque-miroir
+   (101, 114) (105, 116) auto-inverse False sens {-1: 190} pas un presque-miroir
+   (105, 116) (101, 114) auto-inverse False sens {-1: 190} pas un presque-miroir
+   (110, 113) (111, 115) auto-inverse False sens {-1: 192} pas un presque-miroir
+   (111, 115) (110, 113) auto-inverse False sens {-1: 192} pas un presque-miroir

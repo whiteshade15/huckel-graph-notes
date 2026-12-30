@@ -1,0 +1,4 @@
+n=96 ASYM orient - ordre 2 m'=1 connexe cordes/region 1
+n=96 isomeres 187 sans symetrie 108 dont profondeur 2 (theoreme 2 confirme) 2
+--- bilan
+     2  ASYM orient - ordre 2 m'=1 connexe cordes/region 1

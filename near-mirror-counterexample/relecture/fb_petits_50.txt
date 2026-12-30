@@ -1,0 +1,10 @@
+n=50 ASYM orient - ordre 2 m'=1 connexe cordes/region 1
+n=50 sym  orient - ordre 2 m'=1 connexe cordes/region 1
+n=50 sym  orient - ordre 42 m'=20 NON-CONNEXE cordes/region 10
+n=50 sym  orient - ordre 6 m'=3 connexe cordes/region 1
+n=50 isomeres 271 sans symetrie 195 dont profondeur 2 (theoreme 2 confirme) 18
+--- bilan
+    18  ASYM orient - ordre 2 m'=1 connexe cordes/region 1
+     4  sym  orient - ordre 2 m'=1 connexe cordes/region 1
+     2  sym  orient - ordre 42 m'=20 NON-CONNEXE cordes/region 10
+     2  sym  orient - ordre 6 m'=3 connexe cordes/region 1

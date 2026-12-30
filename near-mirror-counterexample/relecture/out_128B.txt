@@ -1,0 +1,9 @@
+../scripts/cage128B.json n 128 plan, 3-connexe, faces 5/6 : 12 54 IPR True |Aut| = 1
+ deficience 1 : classes 128 paires testees par VF2 128 non triviaux 0
+ deficience 2 : classes 8125 paires testees par VF2 8134 non triviaux 6
+   (23, 79) (34, 76) auto-inverse False sens {-1: 120} pas un presque-miroir
+   (34, 76) (23, 79) auto-inverse False sens {-1: 120} pas un presque-miroir
+   (24, 80) (35, 77) auto-inverse False sens {-1: 122} pas un presque-miroir
+   (35, 77) (24, 80) auto-inverse False sens {-1: 122} pas un presque-miroir
+   (25, 81) (36, 78) auto-inverse False sens {-1: 120} pas un presque-miroir
+   (36, 78) (25, 81) auto-inverse False sens {-1: 120} pas un presque-miroir

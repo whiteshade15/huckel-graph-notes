@@ -1,0 +1,48 @@
+cage128A.json : fullerene a 128 atomes, pentagones isoles, 3-connexe
+  asymetrique : seul automorphisme = identite
+  deficience 1 : 0 automorphismes partiels non triviaux
+  deficience 2 : 6 automorphismes partiels non triviaux
+    (28, 76) -> (34, 78) | auto-inverse False | atomes ou phi(phi(x))!=x : 122 | interieurs renverses 120 / 120 | fixes 0
+    (34, 78) -> (28, 76) | auto-inverse False | atomes ou phi(phi(x))!=x : 122 | interieurs renverses 120 / 120 | fixes 0
+    (29, 30) -> (35, 36) | auto-inverse False | atomes ou phi(phi(x))!=x : 122 | interieurs renverses 122 / 122 | fixes 0
+    (35, 36) -> (29, 30) | auto-inverse False | atomes ou phi(phi(x))!=x : 122 | interieurs renverses 122 / 122 | fixes 0
+    (31, 75) -> (37, 77) | auto-inverse False | atomes ou phi(phi(x))!=x : 122 | interieurs renverses 120 / 120 | fixes 0
+    (37, 77) -> (31, 75) | auto-inverse False | atomes ou phi(phi(x))!=x : 122 | interieurs renverses 120 / 120 | fixes 0
+  presque-miroirs de deficience 2 : 0
+  CONTRE-EXEMPLE CONFIRME
+cage128B.json : fullerene a 128 atomes, pentagones isoles, 3-connexe
+  asymetrique : seul automorphisme = identite
+  deficience 1 : 0 automorphismes partiels non triviaux
+  deficience 2 : 6 automorphismes partiels non triviaux
+    (23, 79) -> (34, 76) | auto-inverse False | atomes ou phi(phi(x))!=x : 122 | interieurs renverses 120 / 120 | fixes 0
+    (34, 76) -> (23, 79) | auto-inverse False | atomes ou phi(phi(x))!=x : 122 | interieurs renverses 120 / 120 | fixes 0
+    (24, 80) -> (35, 77) | auto-inverse False | atomes ou phi(phi(x))!=x : 122 | interieurs renverses 122 / 122 | fixes 0
+    (35, 77) -> (24, 80) | auto-inverse False | atomes ou phi(phi(x))!=x : 122 | interieurs renverses 122 / 122 | fixes 0
+    (25, 81) -> (36, 78) | auto-inverse False | atomes ou phi(phi(x))!=x : 122 | interieurs renverses 120 / 120 | fixes 0
+    (36, 78) -> (25, 81) | auto-inverse False | atomes ou phi(phi(x))!=x : 122 | interieurs renverses 120 / 120 | fixes 0
+  presque-miroirs de deficience 2 : 0
+  CONTRE-EXEMPLE CONFIRME
+cage198A.json : fullerene a 198 atomes, pentagones isoles, 3-connexe
+  asymetrique : seul automorphisme = identite
+  deficience 1 : 0 automorphismes partiels non triviaux
+  deficience 2 : 6 automorphismes partiels non triviaux
+    (33, 160) -> (45, 159) | auto-inverse False | atomes ou phi(phi(x))!=x : 194 | interieurs renverses 190 / 190 | fixes 0
+    (45, 159) -> (33, 160) | auto-inverse False | atomes ou phi(phi(x))!=x : 194 | interieurs renverses 190 / 190 | fixes 0
+    (101, 114) -> (105, 116) | auto-inverse False | atomes ou phi(phi(x))!=x : 194 | interieurs renverses 190 / 190 | fixes 0
+    (105, 116) -> (101, 114) | auto-inverse False | atomes ou phi(phi(x))!=x : 194 | interieurs renverses 190 / 190 | fixes 0
+    (110, 113) -> (111, 115) | auto-inverse False | atomes ou phi(phi(x))!=x : 194 | interieurs renverses 192 / 192 | fixes 0
+    (111, 115) -> (110, 113) | auto-inverse False | atomes ou phi(phi(x))!=x : 194 | interieurs renverses 192 / 192 | fixes 0
+  presque-miroirs de deficience 2 : 0
+  CONTRE-EXEMPLE CONFIRME
+cage198B.json : fullerene a 198 atomes, pentagones isoles, 3-connexe
+  asymetrique : seul automorphisme = identite
+  deficience 1 : 0 automorphismes partiels non triviaux
+  deficience 2 : 6 automorphismes partiels non triviaux
+    (60, 72) -> (64, 75) | auto-inverse False | atomes ou phi(phi(x))!=x : 194 | interieurs renverses 190 / 190 | fixes 0
+    (64, 75) -> (60, 72) | auto-inverse False | atomes ou phi(phi(x))!=x : 194 | interieurs renverses 190 / 190 | fixes 0
+    (61, 62) -> (65, 66) | auto-inverse False | atomes ou phi(phi(x))!=x : 194 | interieurs renverses 192 / 192 | fixes 0
+    (65, 66) -> (61, 62) | auto-inverse False | atomes ou phi(phi(x))!=x : 194 | interieurs renverses 192 / 192 | fixes 0
+    (63, 124) -> (67, 126) | auto-inverse False | atomes ou phi(phi(x))!=x : 194 | interieurs renverses 190 / 190 | fixes 0
+    (67, 126) -> (63, 124) | auto-inverse False | atomes ou phi(phi(x))!=x : 194 | interieurs renverses 190 / 190 | fixes 0
+  presque-miroirs de deficience 2 : 0
+  CONTRE-EXEMPLE CONFIRME

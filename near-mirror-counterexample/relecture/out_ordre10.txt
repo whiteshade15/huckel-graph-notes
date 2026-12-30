@@ -1,0 +1,24 @@
+n 30 cages C5 1 {}
+n 40 cages C5 2 {}
+n 50 cages C5 2 {}
+n 60 cages C5 4 {}
+n 70 cages C5 2 {}
+n 80 cages C5 5 {}
+n 90 cages C5 4 {}
+n 100 cages C5 6 {}
+n 110 cages C5 4 {(-1, 10, 'IPR', '|Aut|=2'): 40}
+n 120 cages C5 9 {}
+n 130 cages C5 4 {}
+n 140 cages C5 8 {}
+n 150 cages C5 8 {}
+n 160 cages C5 10 {}
+n 170 cages C5 6 {}
+n 180 cages C5 13 {}
+n 190 cages C5 6 {}
+n 200 cages C5 14 {}
+n 210 cages C5 10 {}
+n 220 cages C5 12 {}
+n 230 cages C5 8 {}
+n 240 cages C5 20 {}
+n 250 cages C5 10 {}
+n 260 cages C5 14 {(-1, 10, 'IPR', '|Aut|=2'): 40}

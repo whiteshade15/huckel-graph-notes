@@ -1,0 +1,9 @@
+temoin_presque_miroir_98.json n 98 plan, 3-connexe, faces 5/6 : 12 39 IPR True |Aut| = 1
+ deficience 1 : classes 98 paires testees par VF2 98 non triviaux 0
+ deficience 2 : classes 4753 paires testees par VF2 4753 non triviaux 6
+   (27, 39) (27, 39) auto-inverse True sens {-1: 90} PRESQUE-MIROIR
+   (28, 38) (28, 38) auto-inverse True sens {-1: 92} PRESQUE-MIROIR
+   (29, 70) (29, 70) auto-inverse True sens {-1: 90} PRESQUE-MIROIR
+   (32, 43) (32, 43) auto-inverse True sens {-1: 90} PRESQUE-MIROIR
+   (33, 42) (33, 42) auto-inverse True sens {-1: 92} PRESQUE-MIROIR
+   (34, 71) (34, 71) auto-inverse True sens {-1: 90} PRESQUE-MIROIR
