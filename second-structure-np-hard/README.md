@@ -6,6 +6,7 @@ Almodóvar, Ellis-Monaghan, Harsy, Johnson and Sorrells ([arXiv 2108.00035](http
 
 **Reservations.** The bare conjecture has a half-page proof, so the difficulty is modest; the restricted version is the main content. The journal version of the source (2024) still states the conjecture as open. Our literature search found no earlier proof. Classical NP-completeness results are cited, not re-proved.
 
+- `second-graph-np-hard.pdf`: short article for specialists (start here).
 - `note.md`: the note, with both proofs.
 - `lean/SecondStructure.lean`: Lean 4 proof that the construction for the restricted version is correct. Not covered: NP-completeness of the starting problems, running time, and the short proof.
 - `reduction.py`, `teste.py`, `teste.txt`: construction and tests (10 seconds; `pip install networkx ortools`).

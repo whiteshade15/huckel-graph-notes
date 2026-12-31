@@ -8,7 +8,7 @@ Five short notes on Hückel theory and molecular graphs. **They are not peer rev
 |---|---|
 | [regular-nut-graphs](regular-nut-graphs/note.md) | A proof of Conjecture 45 of N. Bašić and P. W. Fowler (arXiv:2610.15679): the bipartite edge frustrations of d-regular nut graphs, for every d ≥ 3 |
 | [signed-nut-orders](signed-nut-orders/note.md) | Questions 23 and 24 of N. Bašić, P. W. Fowler, T. Pisanski and I. Sciriha (arXiv:2009.09018): for every degree at least 6, which orders admit a regular unbalanced signed nut graph. Algebraic principle and induction checked in Lean |
-| [odd-insulators](odd-insulators/note.md) | Answers to Questions 1 and 2, and part of Question 3, of A. Birkinshaw, P. W. Fowler, J. Goedgebeur and J. Jooken (arXiv:2409.13518): chemical ipso omni-insulators of every odd order ≥ 47, and a graph of odd order (81) isomorphic with its conduction graph |
+| [odd-insulators](odd-insulators/note.md) | Answers to Questions 1 and 2, and part of Question 3, of A. Birkinshaw, P. W. Fowler, J. Goedgebeur and J. Jooken (arXiv:2409.13518): chemical ipso omni-insulators of every odd order ≥ 47, and a graph of odd order (81) isomorphic with its conduction graph. Short article: [PDF](odd-insulators/odd-omni-insulators.pdf) |
 | [smallest-homo-lumo-gap](smallest-homo-lumo-gap/note.md) | The smallest HOMO–LUMO gap with one Kekulé structure and at most three neighbours per atom. A bounded-degree version of a theorem of S. Barik, S. Fallat and D. Mondal (2026), whose full text we could not read |
 | [negative-bond-orders](negative-bond-orders/note.md) | How negative the Hückel bond order of two bonded atoms can be in the ground state |
 | [benzenoid-bond-orders](benzenoid-bond-orders/note.md) | Every bond of every benzenoid, whatever its size, has a Hückel bond order between 0.325 and 0.83 (computer-assisted, exact certificates). The true limits are not known |
@@ -50,7 +50,7 @@ Four further notes, on chemical equations, cubic graphs, alkanes and DNA cages. 
 | [minimum-paths-cubic-graphs](minimum-paths-cubic-graphs) | The exact minimum number of paths in a connected cubic graph, and all minimisers, a question left open by S. Cambie (arXiv:2608.23542). The proof relies on one exhaustive table |
 | [alkanes-spectral-twins](alkanes-spectral-twins) | Almost all alkanes have isomers with the same graph spectra. Low novelty: B. D. McKay (1977) had the exchange behind it and the result for trees |
 | [dna-cages-bond-types](dna-cages-bond-types) | In the flexible tile model of DNA self-assembly, the dodecahedron needs exactly 13 bond types (at least 12 was already known to follow from a published theorem), and the truncated icosahedron 39 (by computer only) |
-| [second-structure-np-hard](second-structure-np-hard) | Proof of a conjecture of Almodóvar, Ellis-Monaghan et al. (arXiv 2108.00035): deciding whether DNA tiles made for one structure can also form another of the same size is NP-hard, even with at most four arms per tile; construction checked in Lean 4 |
+| [second-structure-np-hard](second-structure-np-hard) | Proof of a conjecture of Almodóvar, Ellis-Monaghan et al. (arXiv 2108.00035): deciding whether DNA tiles made for one structure can also form another of the same size is NP-hard, even with at most four arms per tile; construction checked in Lean 4. Short article: [PDF](second-structure-np-hard/second-graph-np-hard.pdf) |
 
 One further note, on catalysis, partly checked in Lean 4. Full text in French, with an English summary. The same warnings apply.
 

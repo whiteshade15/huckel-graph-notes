@@ -16,14 +16,16 @@ def det(M):
     return s * M[-1][-1]
 from itertools import product
 print('beta(1..4) =', [max(abs(det(B)) for B in combinations(list(product((0, 1), repeat=n)), n)) for n in range(1, 5)])
-types = set()
+types = set(); best = 0; five = 0
 for B in combinations(S, 5):
     D = det(B)
-    if abs(D) > 5: raise SystemExit('beta(5) > 5')
+    best = max(best, abs(D)); five += abs(D) == 5
     if abs(D) != 5: continue
     for v in range(5):                                         # solve  B x = e_v,  y = 5x
         y = [(-1) ** (v + i) * det([r[:i] + r[i+1:] for k, r in enumerate(B) if k != v]) * D // 5 for i in range(5)]
         if all(y) and sum(y) == 1: types.add(tuple(sorted(y)))
+print('beta(5) =', best, ' sets of five rows with determinant +-5:', five)
+if best != 5: raise SystemExit('unexpected')
 dot = lambda y, s: sum(a * b for a, b in zip(y, s))
 def covers(need, Z, k=0):
     if not any(need): yield []; return
