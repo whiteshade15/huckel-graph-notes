@@ -1,0 +1,15 @@
+6.2 : (c, nb de solutions, rotations?, ordre)
+  c=1 8 [(-1, 1), (-1, 3), (1, 1), (1, 3)]
+  c=2 10 [(1, 2), (1, 3)]
+  c=3 0 []
+  c=4 0 []
+  c=5 0 []
+  c=6 0 []
+6.3 (iii) : tous les mots circulaires avec a1=l1 lettres 1
+  echecs : 0
+6.3 (vii) : solutions (type,l,j,l0,delta0,P0)
+   roue5 5 1 9 4 4 pgcd 1
+   roue5 5 2 8 4 3 pgcd 1
+   roue6 6 1 11 4 5 pgcd 1
+   roue6 6 2 10 4 4 pgcd 2
+   roue6 6 3 9 4 3 pgcd 3

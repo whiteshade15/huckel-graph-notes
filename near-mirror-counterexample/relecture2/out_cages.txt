@@ -1,0 +1,15 @@
+scripts/cage128A.json faces 66 IPR True |Aut| 1 basculables 6
+    ((7, 18), {'M': 3, 'r': 3, 'c': 1, 'connexe': True, 'b': [1], 'disjointes': True, 'ordre': 6, 'sens': -1})
+    ((8, 19), {'M': 3, 'r': 3, 'c': 1, 'connexe': True, 'b': [1], 'disjointes': True, 'ordre': 6, 'sens': -1})
+scripts/cage128B.json faces 66 IPR True |Aut| 1 basculables 6
+    ((22, 65), {'M': 3, 'r': 3, 'c': 1, 'connexe': True, 'b': [1], 'disjointes': True, 'ordre': 6, 'sens': -1})
+    ((23, 63), {'M': 3, 'r': 3, 'c': 1, 'connexe': True, 'b': [1], 'disjointes': True, 'ordre': 6, 'sens': -1})
+scripts/cage198A.json faces 101 IPR True |Aut| 1 basculables 3
+    ((30, 50), {'M': 3, 'r': 3, 'c': 1, 'connexe': True, 'b': [1], 'disjointes': True, 'ordre': 6, 'sens': -1})
+    ((31, 51), {'M': 3, 'r': 3, 'c': 1, 'connexe': True, 'b': [1], 'disjointes': True, 'ordre': 6, 'sens': -1})
+scripts/cage198B.json faces 101 IPR True |Aut| 1 basculables 3
+    ((15, 41), {'M': 3, 'r': 3, 'c': 1, 'connexe': True, 'b': [1], 'disjointes': True, 'ordre': 6, 'sens': -1})
+    ((16, 42), {'M': 3, 'r': 3, 'c': 1, 'connexe': True, 'b': [1], 'disjointes': True, 'ordre': 6, 'sens': -1})
+relecture/temoin_presque_miroir_98.json faces 51 IPR True |Aut| 1 basculables 6
+    ((26, 27), {'M': 1, 'r': 1, 'c': 1, 'connexe': True, 'b': [1], 'disjointes': True, 'ordre': 2, 'sens': -1})
+    ((32, 33), {'M': 1, 'r': 1, 'c': 1, 'connexe': True, 'b': [1], 'disjointes': True, 'ordre': 2, 'sens': -1})

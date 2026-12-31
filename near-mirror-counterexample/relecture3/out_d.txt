@@ -1,0 +1,40 @@
+C20 : 1 fullerenes
+C24 : 1 fullerenes
+C26 : 1 fullerenes
+C28 : 2 fullerenes
+C30 : 3 fullerenes
+C32 : 6 fullerenes
+C34 : 6 fullerenes
+C36 : 15 fullerenes
+   1 F asymetriques : 2
+   2 F_e~F ipr=0 T' morceaux=1 M=1 renverse=1 ordre faces=2 atomes=2/2 : 2
+C38 : 17 fullerenes
+   1 F asymetriques : 7
+   2 F_e~F ipr=0 T' morceaux=1 M=1 renverse=1 ordre faces=2 atomes=2/2 : 4
+C40 : 40 fullerenes
+   1 F asymetriques : 8
+   2 F_e~F ipr=0 T' morceaux=1 M=1 renverse=1 ordre faces=2 atomes=2/2 : 2
+C42 : 45 fullerenes
+   1 F asymetriques : 23
+   2 F_e~F ipr=0 T' morceaux=1 M=1 renverse=1 ordre faces=2 atomes=2/2 : 6
+C44 : 89 fullerenes
+   1 F asymetriques : 42
+   2 F_e~F ipr=0 T' morceaux=1 M=1 renverse=1 ordre faces=2 atomes=2/2 : 8
+C46 : 116 fullerenes
+   1 F asymetriques : 69
+   2 F_e~F ipr=0 T' morceaux=1 M=1 renverse=1 ordre faces=2 atomes=2/2 : 8
+C48 : 199 fullerenes
+   1 F asymetriques : 117
+   2 F_e~F ipr=0 T' morceaux=1 M=1 renverse=1 ordre faces=2 atomes=2/2 : 14
+C50 : 271 fullerenes
+   1 F asymetriques : 195
+   2 F_e~F ipr=0 T' morceaux=1 M=1 renverse=1 ordre faces=2 atomes=2/2 : 18
+C52 : 437 fullerenes
+   1 F asymetriques : 307
+   2 F_e~F ipr=0 T' morceaux=1 M=1 renverse=1 ordre faces=2 atomes=2/2 : 26
+C54 : 580 fullerenes
+   1 F asymetriques : 470
+   2 F_e~F ipr=0 T' morceaux=1 M=1 renverse=1 ordre faces=2 atomes=2/2 : 32
+C56 : 924 fullerenes
+   1 F asymetriques : 700
+   2 F_e~F ipr=0 T' morceaux=1 M=1 renverse=1 ordre faces=2 atomes=2/2 : 32

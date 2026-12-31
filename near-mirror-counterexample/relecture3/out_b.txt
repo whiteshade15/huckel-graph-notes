@@ -1,0 +1,14 @@
+A. produit vectoriel sur chaque morceau, angle total par periode, |z|=|z-u|
+  L=0.001    angle/periode=60.000000000  ecart mediatrice 0.0e+00
+  L=0.1      angle/periode=60.000000000  ecart mediatrice 0.0e+00
+  L=0.5      angle/periode=60.000000000  ecart mediatrice 2.2e-16
+  L=1        angle/periode=60.000000000  ecart mediatrice 2.2e-16
+  L=1.732    angle/periode=60.000000000  ecart mediatrice 0.0e+00
+  L=2.7      angle/periode=60.000000000  ecart mediatrice 0.0e+00
+  L=10       angle/periode=60.000000000  ecart mediatrice 0.0e+00
+  L=1000     angle/periode=60.000000000  ecart mediatrice 0.0e+00
+B. T' pour m=5, L=n*racine(3) : les 32 choix de cordes
+  n=1 faces=57 atomes=110 ; (|Aut|,|Aut+|) possibles [(2, 2), (10, 10)] ; min |Aut+|=2
+  n=2 faces=132 atomes=260 ; (|Aut|,|Aut+|) possibles [(2, 2), (10, 10)] ; min |Aut+|=2
+  n=3 faces=237 atomes=470 ; (|Aut|,|Aut+|) possibles [(2, 2), (10, 10)] ; min |Aut+|=2
+  n=4 faces=372 atomes=740 ; (|Aut|,|Aut+|) possibles [(2, 2), (10, 10)] ; min |Aut+|=2

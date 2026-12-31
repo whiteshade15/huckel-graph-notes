@@ -1,0 +1,12 @@
+ORDRE 6 ASYM n 104 IPR False (15, 49)
+ORDRE 6 ASYM n 104 IPR False (16, 50)
+ORDRE 6 ASYM n 110 IPR False (12, 49)
+ORDRE 6 ASYM n 110 IPR False (13, 50)
+marche 90 110 cages (IPR?,asym?) : {(False, False): 756, (False, True): 4607, (True, False): 252, (True, True): 762}
+   14 ('IPR', 'asym', -1, 'ordre', 2, 'r', 1, 'c', 1, 'connexe', 'disj')
+   6 ('IPR', 'sym', -1, 'ordre', 2, 'r', 1, 'c', 1, 'connexe', 'disj')
+   4 ('IPR', 'sym', -1, 'ordre', 8, 'r', 2, 'c', 1, 'connexe', 'disj')
+   41 ('non IPR', 'asym', -1, 'ordre', 2, 'r', 1, 'c', 1, 'connexe', 'disj')
+   4 ('non IPR', 'asym', -1, 'ordre', 6, 'r', 3, 'c', 1, 'connexe', 'disj')
+   2 ('non IPR', 'sym', -1, 'ordre', 2, 'r', 1, 'c', 1, 'connexe', 'disj')
+   2 ('non IPR', 'sym', -1, 'ordre', 6, 'r', 3, 'c', 1, 'connexe', 'disj')

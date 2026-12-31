@@ -1,0 +1,7 @@
+mot 22122122122122121
+k=1 faces=36 (|Aut|,|Aut+|)=[(2, 2), (4, 2)] degres(min,max,nb5)=[(5, 6, 12)] IPR={False}
+k=2 faces=47 (|Aut|,|Aut+|)=[(2, 2), (4, 2)] degres(min,max,nb5)=[(5, 6, 12)] IPR={True}
+k=3 faces=58 (|Aut|,|Aut+|)=[(2, 2), (4, 2)] degres(min,max,nb5)=[(5, 6, 12)] IPR={True}
+k=4 faces=69 (|Aut|,|Aut+|)=[(2, 2), (4, 2)] degres(min,max,nb5)=[(5, 6, 12)] IPR={True}
+k=5 faces=80 (|Aut|,|Aut+|)=[(2, 2), (4, 2)] degres(min,max,nb5)=[(5, 6, 12)] IPR={True}
+k=6 faces=91 (|Aut|,|Aut+|)=[(2, 2), (4, 2)] degres(min,max,nb5)=[(5, 6, 12)] IPR={True}

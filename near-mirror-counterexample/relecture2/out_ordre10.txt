@@ -1,0 +1,20 @@
+k 1 n 110 signes constants exclus ; toujours |Aut|>1
+   nb de + 1 IPR True |Aut| 2 ordres>2 () choix 5
+   nb de + 2 IPR True |Aut| 2 ordres>2 ((5, 5, True, True, 10, -1),) choix 10
+   nb de + 3 IPR True |Aut| 2 ordres>2 ((5, 5, True, True, 10, -1),) choix 10
+   nb de + 4 IPR True |Aut| 2 ordres>2 () choix 5
+k 2 n 260 signes constants exclus ; toujours |Aut|>1
+   nb de + 1 IPR True |Aut| 2 ordres>2 () choix 5
+   nb de + 2 IPR True |Aut| 2 ordres>2 ((5, 5, True, True, 10, -1),) choix 10
+   nb de + 3 IPR True |Aut| 2 ordres>2 ((5, 5, True, True, 10, -1),) choix 10
+   nb de + 4 IPR True |Aut| 2 ordres>2 () choix 5
+k 3 n 470 signes constants exclus ; toujours |Aut|>1
+   nb de + 1 IPR True |Aut| 2 ordres>2 () choix 5
+   nb de + 2 IPR True |Aut| 2 ordres>2 ((5, 5, True, True, 10, -1),) choix 10
+   nb de + 3 IPR True |Aut| 2 ordres>2 ((5, 5, True, True, 10, -1),) choix 10
+   nb de + 4 IPR True |Aut| 2 ordres>2 () choix 5
+k 4 n 740 signes constants exclus ; toujours |Aut|>1
+   nb de + 1 IPR True |Aut| 2 ordres>2 () choix 5
+   nb de + 2 IPR True |Aut| 2 ordres>2 ((5, 5, True, True, 10, -1),) choix 10
+   nb de + 3 IPR True |Aut| 2 ordres>2 ((5, 5, True, True, 10, -1),) choix 10
+   nb de + 4 IPR True |Aut| 2 ordres>2 () choix 5

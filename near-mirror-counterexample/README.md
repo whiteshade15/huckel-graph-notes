@@ -9,7 +9,7 @@ Cyrus White (whiteshade15), December 2026. Full text with proofs: [note-en.md](n
 **Results.**
 1. The conjecture is false. An explicit isolated-pentagon fullerene with 128 atoms and no symmetry has exactly six nontrivial matches after deletion of two atoms, and none is a near-mirror. The hidden symmetry has order 6: a third of a turn combined with a mirror. Four such cages are given, two with 128 atoms and two with 198.
 2. For any fullerene without symmetry, a nontrivial match after deletion of two atoms exists if and only if a Stone-Wales rotation of one bond gives back the same fullerene.
-3. Under an extra hypothesis, stated in the note, the hidden symmetry has order 2, 6 or 10. The hypothesis holds for the 198-atom cages and fails for the 128-atom cages.
+3. For any isolated-pentagon fullerene without symmetry, such a match after deletion of two atoms always comes from a hidden symmetry that reverses orientation and has order 2 or 6. Order 2 is the near-mirror case, so at this depth order 6 is the only way the conjecture can fail.
 
 **Still open.** The case where three atoms must be deleted, and the smallest counterexample.
 

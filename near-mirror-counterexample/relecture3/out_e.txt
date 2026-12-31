@@ -1,0 +1,12 @@
+128A.txt
+   1 F asymetriques : 1
+   2 F_e~F ipr=1 T' morceaux=1 M=3 renverse=1 ordre faces=6 atomes=6/6 : 2
+128B.txt
+   1 F asymetriques : 1
+   2 F_e~F ipr=1 T' morceaux=1 M=3 renverse=1 ordre faces=6 atomes=6/6 : 2
+198A.txt
+   1 F asymetriques : 1
+   2 F_e~F ipr=1 T' morceaux=1 M=3 renverse=1 ordre faces=6 atomes=6/6 : 2
+198B.txt
+   1 F asymetriques : 1
+   2 F_e~F ipr=1 T' morceaux=1 M=3 renverse=1 ordre faces=6 atomes=6/6 : 2
