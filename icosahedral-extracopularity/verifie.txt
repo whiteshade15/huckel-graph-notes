@@ -1,0 +1,6 @@
+icosaedre 12 [30, 30, 6] E=4.6958
+cuboctaedre 12 [24, 24, 12, 6] E=4.2213
+octaedre 6 [12, 3] E=3.1850
+cube 8 [12, 12, 4] E=3.3585
+icosaedre moins un sommet 11 [25, 25, 5] E=4.4328
+E_ico exact = log2(66) - H(30,30,6) = 4.695806223346031

@@ -13,6 +13,12 @@ Five short notes on Hückel theory and molecular graphs. **They are not peer rev
 | [negative-bond-orders](negative-bond-orders/note.md) | How negative the Hückel bond order of two bonded atoms can be in the ground state |
 | [benzenoid-bond-orders](benzenoid-bond-orders/note.md) | Every bond of every benzenoid, whatever its size, has a Hückel bond order between 0.325 and 0.83 (computer-assisted, exact certificates). The true limits are not known |
 
+One note on local order in liquids and crystals. The same warnings apply.
+
+| Folder | Content |
+|---|---|
+| [icosahedral-extracopularity](icosahedral-extracopularity/note.md) | A computer-assisted proof of the conjecture of J. Çamkıran, F. Parsch and G. D. Hibbard (arXiv:2602.10779): among k ≤ 12 bonds of equal length in three dimensions, the extracopularity parameter is largest for the regular icosahedron, which is the only maximizer (uniqueness via a theorem of Shinohara). SAT certificates checked with DRAT, and an independent enumeration with nauty |
+
 Four further notes, on crystals and lattice polymers. Full texts in French, with an English summary in each folder. The same warnings apply.
 
 | Folder | Content |

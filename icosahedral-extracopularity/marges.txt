@@ -1,0 +1,12 @@
+E_ico = 4.6958062233460310432  (30,30,6) : [30, 30, 6]
+k=8 q=27: E_ico - Emax = 0.11073613 ; q+1 : -0.1115487
+k=9 q=32: E_ico - Emax = 0.029139557 ; q+1 : -0.060301928
+k=10 q=34: E_ico - Emax = 0.0063065698 ; q+1 : -0.031842366
+k=11 q=27: E_ico - Emax = 0.027371221 ; q+1 : -0.085791965
+k=12 q=29: E_ico - Emax = 0.063035046 ; q+1 : 0.0
+k<=7 : E <= log2 21 = 4.392317423
+k=8, 28 arêtes : somme C(d,2) >= 168 contre 2C(k,2) = 56 => impossible
+k=9, 33 arêtes : somme C(d,2) >= 210 contre 2C(k,2) = 72 => impossible
+k=10, 35 arêtes : somme C(d,2) >= 210 contre 2C(k,2) = 90 => impossible
+k=11, 28 arêtes : somme C(d,2) >= 115 contre 2C(k,2) = 110 => impossible
+k=12, 31 arêtes : somme C(d,2) >= 130 contre 2C(k,2) = 132 => non tranché

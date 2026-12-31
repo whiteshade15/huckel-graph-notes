@@ -1,0 +1,49 @@
+== 1. Seuils (majorisation) ==
+E_ico = 4.695806223346031 = log2 66 - H(30,30,6)
+5 10 q max (strict): 10 q max (<=): 10
+6 15 q max (strict): 15 q max (<=): 15
+7 21 q max (strict): 21 q max (<=): 21
+8 28 q max (strict): 27 q max (<=): 27
+9 36 q max (strict): 32 q max (<=): 32
+10 45 q max (strict): 34 q max (<=): 34
+11 55 q max (strict): 27 q max (<=): 27
+12 66 q max (strict): 29 q max (<=): 30
+== 2. Valeurs de E pour quelques polyèdres ==
+icosaedre 12 [30, 30, 6] E=4.6958
+cuboctaedre 12 [24, 24, 12, 6] E=4.2213
+octaedre 6 [12, 3] E=3.1850
+cube 8 [12, 12, 4] E=3.3585
+icosaedre moins un sommet 11 [25, 25, 5] E=4.4328
+E_ico exact = log2(66) - H(30,30,6) = 4.695806223346031
+== 3. k = 12, angle hors 90° et 180° : pas de graphe sans K_{2,3} à 12 sommets et 31 arêtes ==
+k23_12_31 : s UNSATISFIABLE / drat-trim : s VERIFIED
+== 4. Angle droit : graphe des droites sans C4, d droites doublées, poids >= B ==
+droit_8_0 : s UNSATISFIABLE / drat-trim : s VERIFIED
+droit_8_1 : poids total 27 < 28, impossible sans calcul
+droit_8_2 : poids total 26 < 28, impossible sans calcul
+droit_8_3 : poids total 25 < 28, impossible sans calcul
+droit_8_4 : poids total 24 < 28, impossible sans calcul
+droit_9_0 : s UNSATISFIABLE / drat-trim : s VERIFIED
+droit_9_1 : s UNSATISFIABLE / drat-trim : s VERIFIED
+droit_9_2 : s UNSATISFIABLE / drat-trim : s VERIFIED
+droit_9_3 : s UNSATISFIABLE / drat-trim : s VERIFIED
+droit_9_4 : poids total 32 < 33, impossible sans calcul
+droit_10_0 : s UNSATISFIABLE / drat-trim : s VERIFIED
+droit_10_1 : s UNSATISFIABLE / drat-trim : s VERIFIED
+droit_10_2 : s UNSATISFIABLE / drat-trim : s VERIFIED
+droit_10_3 : s UNSATISFIABLE / drat-trim : s VERIFIED
+droit_10_4 : s UNSATISFIABLE / drat-trim : s VERIFIED
+droit_10_5 : s UNSATISFIABLE / drat-trim : s VERIFIED
+droit_11_0 : s UNSATISFIABLE / drat-trim : s VERIFIED
+droit_11_1 : s UNSATISFIABLE / drat-trim : s VERIFIED
+droit_11_2 : s UNSATISFIABLE / drat-trim : s VERIFIED
+droit_11_3 : s UNSATISFIABLE / drat-trim : s VERIFIED
+droit_11_4 : s UNSATISFIABLE / drat-trim : s VERIFIED
+droit_11_5 : s UNSATISFIABLE / drat-trim : s VERIFIED
+droit_12_0 : s UNSATISFIABLE / drat-trim : s VERIFIED
+droit_12_1 : s UNSATISFIABLE / drat-trim : s VERIFIED
+droit_12_2 : s UNSATISFIABLE / drat-trim : s VERIFIED
+droit_12_3 : s UNSATISFIABLE / drat-trim : s VERIFIED
+droit_12_4 : s UNSATISFIABLE / drat-trim : s VERIFIED
+droit_12_5 : s UNSATISFIABLE / drat-trim : s VERIFIED
+droit_12_6 : s UNSATISFIABLE / drat-trim : s VERIFIED
