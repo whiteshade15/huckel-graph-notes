@@ -1,0 +1,2 @@
+instances (q, couverture exacte ?) : {(1, True): 1, (2, False): 2, (2, True): 23, (3, False): 15, (3, True): 25, (4, False): 16, (4, True): 9, (5, False): 8, (5, True): 7}
+toutes les vérifications passent

@@ -1,0 +1,39 @@
+A/B/D. sections 3 and 4
+ q  instance        covers  solutions  n  L  N   all other graphs non-isomorphic to G
+ 1  012 012 012                           3   4  49 63 175  ok
+ 2  012 012 012 345 345 345               9  10  98 126 350  ok
+ 2  012 012 013 245 345 345               5   6  98 126 350  ok
+ 2  012 012 034 135 245 345               2   3  98 126 350  ok
+ 2  012 013 014 235 245 345               3   4  98 126 350  ok
+ 2  012 013 024 135 245 345               3   4  98 126 350  ok
+ 2  012 013 024 145 235 345               1   2  98 126 350  ok
+ 2  012 013 045 145 234 235               0   1  98 126 350  ok
+ 3  348 267 015 037 258 146 135 027 468   3   4  147 189 525  ok
+ 3  012 368 246 035 145 478 578 367 012   0   1  147 189 525  ok
+ 3  123 368 258 067 157 468 235 047 014   0   1  147 189 525  ok
+ 3  478 027 137 236 568 025 458 134 016   1   2  147 189 525  ok
+ 3  168 035 045 123 178 678 457 024 236   2   3  147 189 525  ok
+ 3  037 467 125 138 267 358 056 024 148   0   1  147 189 525  ok
+ 3  678 058 345 037 058 247 134 126 126   0   1  147 189 525  ok
+ 3  238 016 023 147 145 467 068 357 258   0   1  147 189 525  ok
+ 3  257 267 034 048 136 157 012 458 368   1   2  147 189 525  ok
+ 3  458 067 357 247 026 014 138 136 258   0   1  147 189 525  ok
+ 3  023 078 346 167 456 027 158 348 125   2   3  147 189 525  ok
+ 3  234 027 456 367 078 138 568 012 145   1   2  147 189 525  ok
+ summary (q, has cover): {(1, True): 1, (2, False): 1, (2, True): 6, (3, False): 6, (3, True): 6, (4, False): 4, (4, True): 4, (5, False): 3, (5, True): 1}  [7s]
+C. exhaustive bond-by-bond assembly at order <= N
+  q=1 covers=3: search nodes 759, complete graphs 4 (all of order 175), tile compositions 4, isomorphism classes other than G: 3
+  q=2 covers=0: search nodes 1569, complete graphs 1 (all of order 350), tile compositions 1, isomorphism classes other than G: 0
+  q=2 covers=9: search nodes 3285, complete graphs 10 (all of order 350), tile compositions 10, isomorphism classes other than G: 9
+  q=2 covers=5: search nodes 2058, complete graphs 6 (all of order 350), tile compositions 6, isomorphism classes other than G: 5
+  q=2 covers=2: search nodes 1749, complete graphs 3 (all of order 350), tile compositions 3, isomorphism classes other than G: 2
+  [201s]
+E. X3C -> exactly-three version
+  random X3C instances (has cover): {True: 777, False: 723} : exactly three occurrences, no repeated triple, same NUMBER of covers
+F. short alternative pot, straight from X3C
+  random X3C instances (has cover): {False: 249, True: 151} : other graphs of order N = number of covers, never isomorphic to G; every order is a multiple of N
+  bond-by-bond growth, 3 triples, 1 cover(s): complete graphs of order <= 11: 2, compositions 2, classes other than G: 1
+  bond-by-bond growth, 3 triples, 0 cover(s): complete graphs of order <= 11: 1, compositions 1, classes other than G: 0
+  bond-by-bond growth, 4 triples, 2 cover(s): complete graphs of order <= 13: 3, compositions 3, classes other than G: 1
+  q=1 excluded for F: checked that the two graphs are then isomorphic
+ALL CHECKS PASS  [265s]

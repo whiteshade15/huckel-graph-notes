@@ -49,6 +49,7 @@ Four further notes, on chemical equations, cubic graphs, alkanes and DNA cages. 
 | [minimum-paths-cubic-graphs](minimum-paths-cubic-graphs) | The exact minimum number of paths in a connected cubic graph, and all minimisers, a question left open by S. Cambie (arXiv:2608.23542). The proof relies on one exhaustive table |
 | [alkanes-spectral-twins](alkanes-spectral-twins) | Almost all alkanes have isomers with the same graph spectra. Low novelty: B. D. McKay (1977) had the exchange behind it and the result for trees |
 | [dna-cages-bond-types](dna-cages-bond-types) | In the flexible tile model of DNA self-assembly, the dodecahedron needs exactly 13 bond types (at least 12 was already known to follow from a published theorem), and the truncated icosahedron 39 (by computer only) |
+| [second-structure-np-hard](second-structure-np-hard) | Proof of a conjecture of Almodóvar, Ellis-Monaghan et al. (arXiv 2108.00035): deciding whether DNA tiles made for one structure can also form another of the same size is NP-hard, even with at most four arms per tile; construction checked in Lean 4 |
 
 One further note, on catalysis, partly checked in Lean 4. Full text in French, with an English summary. The same warnings apply.
 
