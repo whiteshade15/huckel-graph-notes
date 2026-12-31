@@ -146,6 +146,6 @@ To check: from a Mathlib v4.27.0 folder with its cache, `lake env lean path/to/S
 - Tiles with at most three arms are not settled here. Our tiles E_i have up to four, against ten in the cited Theorem 2.3.
 - Labels are numerous (189q − 1 bond-edge types). A bounded number of label types is not treated.
 - The model is combinatorial: no geometry, energy or yield.
-- Prior work: on 30 December 2026 we searched the web, OpenAlex and GitHub (repositories, issues, code) and found no proof of the conjecture. Zenodo answered only in part. The conjecture was read in the only arXiv version (30 July 2021). The journal version (Natural Computing, 2024, doi 10.1007/s11047-024-09998-x) could not be opened, so we do not know whether it still states the conjecture as open.
+- Prior work: on 30 December 2026 we searched the web, OpenAlex and GitHub (repositories, issues, code) and found no proof of the conjecture. Zenodo answered only in part. The conjecture was read in the only arXiv version (30 July 2021). The journal version (Natural Computing, 2024, doi 10.1007/s11047-024-09998-x) states it as open in the same words; we saw that passage as an extract, not the whole article.
 
-Most fragile points: for the mathematics, the classical results marked [S]; for novelty, the unread journal version.
+Most fragile points: for the mathematics, the classical results marked [S]; for novelty, the limits of the literature search.

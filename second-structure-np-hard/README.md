@@ -4,7 +4,7 @@ Author: Cyrus White (whiteshade15). Found and written with the help of an AI sys
 
 Almodóvar, Ellis-Monaghan, Harsy, Johnson and Sorrells ([arXiv 2108.00035](https://arxiv.org/abs/2108.00035), end of section 2.2) conjecture that it is NP-hard to decide whether a pot of DNA tiles made for a graph G can also form a different graph with the same number of vertices. This note proves it, and shows that it stays true when G is simple and connected, each molecule has at most four arms, no two molecules are equal, and nothing smaller than G can form.
 
-**Reservations.** The bare conjecture has a half-page proof, so the difficulty is modest; the restricted version is the main content. The journal version of the source could not be opened, so we do not know whether it already updates the conjecture. Our literature search found no earlier proof. Classical NP-completeness results are cited, not re-proved.
+**Reservations.** The bare conjecture has a half-page proof, so the difficulty is modest; the restricted version is the main content. The journal version of the source (2024) still states the conjecture as open. Our literature search found no earlier proof. Classical NP-completeness results are cited, not re-proved.
 
 - `note.md`: the note, with both proofs.
 - `lean/SecondStructure.lean`: Lean 4 proof that the construction for the restricted version is correct. Not covered: NP-completeness of the starting problems, running time, and the short proof.
