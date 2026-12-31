@@ -1,0 +1,5 @@
+blocks: 13 blocks of type D and 8 blocks of type J correct
+induction: every (rho,n) with 4<=rho<=600, n<=5rho+2 reduces to an admissible smaller pair or a base graph
+base: 90 graphs correct
+built and checked for rho<=30, n<=3rho+2: {'B': 89, 'F': 20, 'J': 189, 'D': 418}
+ALL CHECKS PASSED
