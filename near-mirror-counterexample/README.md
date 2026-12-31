@@ -1,6 +1,6 @@
 # A 128-atom fullerene that contradicts the near-mirror conjecture
 
-Cyrus White (whiteshade15), December 2026. Full text, in French: [note.md](note.md).
+Cyrus White (whiteshade15), December 2026. Full text with proofs: [note-en.md](note-en.md) (English), [note.md](note.md) (French original).
 
 > **Reservations.** No claim of novelty is made. The proofs, programs and reviews were produced with an AI assistant (Claude, by Anthropic) and re-checked by separate instances of the same assistant. No human specialist has checked them. One recent Zenodo record on the same conjecture (24778735) was read only as an abstract.
 
