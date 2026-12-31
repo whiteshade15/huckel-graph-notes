@@ -32,6 +32,8 @@ W(G) is the sum of the distances over all pairs of vertices. For even n, let w(n
 
 Simulated annealing on connected cubic graphs; a move exchanges the ends of two edges. As a test, from random starts it finds the proved minima 1683, 1928 and 2185 for n = 34, 36, 38 in 3 runs out of 3 each.
 
+Mark Prizmic recomputed the nine graphs from the edge lists with a separate script, and confirmed that each is connected and cubic, with the stated diameter and Wiener index. This does not address minimality.
+
 The weakest point is minimality. At n = 40 many runs stop at 2476 instead of 2474, so an isolated graph with W ≤ 2472 could have been missed.
 
 ## What did not work
