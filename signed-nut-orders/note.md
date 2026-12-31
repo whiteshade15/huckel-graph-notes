@@ -32,7 +32,7 @@ In this section G is a connected ρ₀-regular unbalanced signed nut graph of or
 
 **General principle.** Let N be an invertible symmetric m×m matrix, C an n₀×m matrix, and M = [[A, C],[Cᵀ, N]]. If C N⁻¹ Cᵀ = 0, the Schur complement of N in M is A. So M has nullity 1, with kernel vector (x, −N⁻¹Cᵀx). In the first two operations G is an induced subgraph of the new graph, so the new graph is unbalanced. It is connected, because G is connected and every new vertex is adjacent to an old one (in D because |V₁| > r ≥ 0 and |V₂| ≥ 1).
 
-**Operation J (join).** Let N be the matrix of a w-regular signed graph on m vertices, invertible, with c = N⁻¹**1** having no zero entry and sum zero. Join each new vertex to all old vertices, the edge at the old vertex i having sign ε_i. Then C = ε**1**ᵀ, C N⁻¹ Cᵀ = (**1**ᵀN⁻¹**1**) εεᵀ = 0, and the new entries are −(ε·x)c. We choose ε with ε·x ≠ 0 (ε_i = sign of x_i). Old vertices have degree ρ₀ + m and new ones n₀ + w. With δ = n₀ − 1 − ρ₀, the graph is regular if and only if m = δ + 1 + w, and
+**Operation J (join).** Let N be the matrix of a w-regular signed graph on m vertices, invertible, with c = N⁻¹**1** having no zero entry and sum zero. Join each new vertex to all old vertices, the edge at the old vertex i having sign εᵢ. Then C = ε**1**ᵀ, C N⁻¹ Cᵀ = (**1**ᵀN⁻¹**1**) εεᵀ = 0, and the new entries are −(ε·x)c. We choose ε with ε·x ≠ 0 (εᵢ = sign of x_i). Old vertices have degree ρ₀ + m and new ones n₀ + w. With δ = n₀ − 1 − ρ₀, the graph is regular if and only if m = δ + 1 + w, and
 
  (ρ₀, n₀) → (ρ₀ + m, n₀ + m), with δ unchanged.
 
@@ -40,7 +40,7 @@ Disjoint unions of admissible blocks N with the same w are again admissible.
 
 **Operation D.** Let N be the matrix of a signed graph on 8 vertices, the first four (class 1) of degree w₁ and the last four (class 2) of degree w₂. Let e₁, e₂ be the indicator vectors of the classes, N invertible, a = N⁻¹e₁, b = N⁻¹e₂. We require
 
- (i) e₁ᵀa = e₁ᵀb = e₂ᵀb = 0;  (ii) no index i has a_i = b_i = 0.
+condition (i) e₁ᵀa = e₁ᵀb = e₂ᵀb = 0;  condition (ii) no index i has a_i = b_i = 0.
 
 Let r be the number of distinct values −b_i/a_i with a_i ≠ 0 and b_i ≠ 0. Take j disjoint copies of N, so 8j new vertices, 4j in each class. The conditions, and the value r, are unchanged. Split the old vertices into V₁ and V₂ with |V₁| = ρ₀ + 4j − w₁ and |V₂| = ρ₀ + 4j − w₂. This is possible when both are non-negative and
 
