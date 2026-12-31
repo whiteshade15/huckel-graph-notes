@@ -2,6 +2,8 @@
 
 Cyrus White (whiteshade15), 31 December 2026. Computer-assisted proof. Not peer reviewed: the search, proof, programs and text were produced with an AI system (Claude) and checked by a separate AI reviewer and by programs; no human has checked them yet. Script comments are in French. Status tags: [P] proved here (script and exact output in this folder), [C] source actually read, [S] source not read or only its abstract.
 
+Short article version: [PDF](icosahedral-extracopularity.pdf) (source `article.tex`, figure `figure.py`).
+
 **Limits, first.** The proof is computer-assisted: two finite graph statements (Lemma 4b and Lemma 5) are settled by a SAT solver, with DRAT proofs checked by `drat-trim`, and cross-checked by a second, independent CP-SAT model. The equality case (uniqueness) relies on Shinohara's classification of 12-point 3-distance sets in R³: we read its statement, but its proof is itself computer-assisted, it is an arXiv preprint, and we did not re-verify it. The inequality does not depend on it. The two finite graph statements were also checked by a second, independent method: a complete enumeration with nauty's `geng` (folder `independent-check/`). Angles are compared exactly (the "microscopic" definition, Eq. (16) of the source), not with the smoothed entropy that the source uses for noisy data.
 
 ## 1. Statement

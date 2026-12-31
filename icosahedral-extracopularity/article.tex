@@ -1,0 +1,104 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{lmodern,microtype}
+\usepackage[a4paper,margin=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,tikz,url}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\title{The regular icosahedron maximizes\\ the extracopularity parameter among\\ spherical bond sets with at most twelve bonds}
+\author{Cyrus White (whiteshade15)}
+\date{31 December 2026\\[2pt]\small Preprint, not peer reviewed}
+\begin{document}\maketitle
+\begin{abstract}\noindent
+\c{C}amk\i ran, Parsch and Hibbard introduced the extracopularity parameter $E=\log_2\binom k2-H(\theta)$ of a bond set of $k$ bonds, where $H(\theta)$ is the Shannon entropy of the multiplicities of the bond angles. They conjectured that among spherical bond sets in $\R^3$ with $k\le 12$, $E$ is maximized by the regular icosahedron. We prove this conjecture, and show that the icosahedron is the only maximizer. The proof reduces the question, through a majorization argument, to bounds on the number of pairs of bonds that make one given angle. Each angle class is a graph with a forbidden subgraph ($K_{2,3}$, or a 4-cycle for right angles). Two finite graph statements are settled by a SAT solver with DRAT certificates, and independently by a complete enumeration. Uniqueness relies on Shinohara's classification of 12-point 3-distance sets in $\R^3$.
+\end{abstract}
+
+\begin{center}\fbox{\begin{minipage}{0.93\textwidth}\centering\textbf{Main result.} Among all arrangements of at most 12 bonds of equal length around an atom, the regular icosahedron, whose 66 pairs of bonds fall into angle classes of 30, 30 and 6 pairs, has the largest extracopularity $E$. No other arrangement reaches its value.\end{minipage}}\end{center}
+
+\begin{figure}[h!]\centering
+\input{fig}
+\caption{Left: the regular icosahedron; its 30 edges are the 30 pairs of bonds at angle $63.43^\circ$. The other classes are $116.57^\circ$ (30 pairs) and $180^\circ$ (6 pairs). Right: multiplicities of the angle classes for the icosahedron and the cuboctahedron, with their values of $E$.}\label{fig}
+\end{figure}
+
+\paragraph{How this note was produced.} The search for prior work, the proof, the programs and this text were produced with an AI system (Claude). A separate AI reviewer checked the proof and redid the finite computations by an independent method. No human has checked the proof yet.
+
+\section{Statement}
+Following~\cite{CPH}, a \emph{bond set} is a set $B$ of $k$ distinct vectors, the bonds of a particle to its neighbours, and it is \emph{spherical} if $k>2$ and all bonds have the same length (\cite{CPH}, Definition~9). Let $n_1,\dots,n_m$ be the multiplicities of the distinct angles among the $N=\binom k2$ pairs of bonds. The extracopularity parameter is (\cite{CPH}, Lemma~5 and Eq.~(16))
+\[E=\log_2 N-H(\theta),\qquad H(\theta)=-\sum_{i=1}^m\frac{n_i}{N}\log_2\frac{n_i}{N}.\]
+Angles are compared exactly; \cite{CPH} also define a smoothed entropy for noisy data, which we do not consider. Proposition~12 of~\cite{CPH} shows that a lower bound of $E$ is maximized by the regular icosahedron for spherical bond sets in $\R^3$ with $k\le12$, and the authors conjecture that $E$ itself is too.
+
+\begin{theorem}\label{main}
+Let $B$ be a spherical bond set in $\R^3$ with $3\le k\le 12$. Then
+\[E(B)\le E_{\mathrm{ico}}=\log_2 66-H(30,30,6)=4.69580622\ldots,\]
+with equality if and only if $k=12$ and $B$ is a regular icosahedron centred at the origin.
+\end{theorem}
+The inequality is proved below with two computer-checked finite statements. The equality case also uses Shinohara's theorem~\cite{Sh}.
+
+\section{Spreading the multiplicities}
+\begin{lemma}\label{maj}
+Let $n_1,\dots,n_m$ be positive integers with sum $N$, all at most $q$. Let $v^*=(q,\dots,q,r)$ have $\lfloor N/q\rfloor$ entries $q$ and, if $r=N\bmod q$ is positive, one entry $r$. Then $H(n)\ge H(v^*)$, with equality if and only if $n$ is a permutation of $v^*$.
+\end{lemma}
+\begin{proof}
+$H=\log_2N-\frac1N\sum g(n_i)$ with $g(x)=x\log_2x$ strictly convex on $[0,\infty)$. If two entries satisfy $0<a\le b<q$, replace them by $a-1$ and $b+1$ (dropping a zero). The sum and the cap are kept. Since $[a-1,a]$ lies strictly to the left of $[b,b+1]$, strict convexity gives $g(b+1)-g(b)>g(a)-g(a-1)$, so $\sum g$ strictly increases. Each move increases $\sum n_i^2$ by $2(b-a+1)>0$, so the process stops, and it stops only when at most one entry lies strictly between $0$ and $q$, that is at $v^*$. A vector other than $v^*$ admits at least one move, so its entropy is strictly larger.
+\end{proof}
+
+Let $E_{\max}(k,q)=\log_2N-H(v^*)$. Exact integer arithmetic gives, for $k=8,\dots,12$, the largest $q$ with $E_{\max}(k,q)<E_{\mathrm{ico}}$:
+\begin{center}\begin{tabular}{lccccc}\toprule
+$k$&8&9&10&11&12\\\midrule
+largest $q$ with $E_{\max}(k,q)<E_{\mathrm{ico}}$&27&32&34&27&29\\
+margin $E_{\mathrm{ico}}-E_{\max}(k,q)$&0.1107&0.0291&0.0063&0.0274&0.0630\\\bottomrule
+\end{tabular}\end{center}
+For $k=12$ and $q=30$, $v^*=(30,30,6)$ and $E_{\max}(12,30)=E_{\mathrm{ico}}$. For $k\le7$, $E\le\log_2 21<4.40<E_{\mathrm{ico}}$. Set $q_k=27,32,34,27,30$ for $k=8,\dots,12$. By Lemma~\ref{maj}, Theorem~\ref{main} follows from:
+\begin{center}\emph{for $8\le k\le 12$, every angle class has at most $q_k$ pairs,}\end{center}
+together with the equality analysis for $k=12$.
+
+\section{One angle class}
+Scale the bonds to unit length. For an angle $\alpha$ let $G_\alpha$ be the graph on $B$ joining two bonds at angle $\alpha$.
+
+\begin{lemma}\label{geo}\leavevmode
+\begin{enumerate}\itemsep1pt
+\item[(a)] If $\alpha\ne90^\circ,180^\circ$, two distinct vertices of $G_\alpha$ have at most two common neighbours, so $G_\alpha$ contains no $K_{2,3}$.
+\item[(b)] Group the bonds into lines through the origin; a line has weight $w=2$ if it carries a bond and its opposite, $w=1$ otherwise. The number of pairs at $90^\circ$ is $\sum w_Lw_M$ over the pairs $\{L,M\}$ of orthogonal lines, and the orthogonality graph on the lines contains no 4-cycle.
+\item[(c)] At most $\lfloor k/2\rfloor\le 6$ pairs are at $180^\circ$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(a) The neighbours of $a$ are the points $x$ of the sphere with $x\cdot a=\cos\alpha$. If $b\ne\pm a$, the planes $x\cdot a=\cos\alpha$ and $x\cdot b=\cos\alpha$ meet in a line, which meets the sphere in at most two points. If $b=-a$ they are parallel and distinct, since $\cos\alpha\ne0$.
+(b) Two bonds on one line make an angle of $0^\circ$ or $180^\circ$, so orthogonal pairs join distinct lines $L\perp M$, and there are $w_Lw_M$ of them. The only line orthogonal to two distinct lines is spanned by their cross product, so two lines have at most one common neighbour.
+(c) The pairs at $180^\circ$ are disjoint.
+\end{proof}
+
+\begin{lemma}\label{k23}
+A graph on $k$ vertices in which any two vertices have at most two common neighbours has at most $q_k$ edges, for $8\le k\le12$. For $k=12$ the maximum is 30.
+\end{lemma}
+\begin{proof}
+It suffices to exclude exactly $q_k+1$ edges, since such a graph with more edges contains one with $q_k+1$ edges. Counting paths of length two through their middle vertex gives $\sum_v\binom{d_v}2\le 2\binom k2$. With $q_k+1$ edges the left side is at least its value for degrees as equal as possible: $168,210,210,115$ for $k=8,\dots,11$, against $56,72,90,110$. For $k=12$ and 31 edges counting gives only $130\le132$, and we use a computer (Section~\ref{comp}). The icosahedral graph has 30 edges.
+\end{proof}
+
+\begin{lemma}\label{c4}
+Let $0\le d\le k/2$ and $l=k-d$. For a graph on $l$ vertices without 4-cycle, with weight 2 on $d$ vertices and 1 on the others, $\sum_{\text{edges }LM}w_Lw_M\le q_k$ for $8\le k\le 12$. The maxima over $d$ are $17,20,24,26,29$.
+\end{lemma}
+This is settled by computer (Section~\ref{comp}).
+
+\section{Proof of Theorem~\ref{main}}
+For $k\le7$ see above. For $8\le k\le12$, Lemmas~\ref{geo}, \ref{k23} and~\ref{c4} bound every angle class by $q_k$, so $E<E_{\mathrm{ico}}$ for $k\le11$ and $E\le E_{\mathrm{ico}}$ for $k=12$. If $E=E_{\mathrm{ico}}$ then $k=12$ and, by the equality case of Lemma~\ref{maj}, the multiplicities are $(30,30,6)$. So $B$ has exactly three angles and, all bonds having the same length, exactly three distances: it is a 12-point 3-distance set in $\R^3$. By Shinohara's theorem (\cite{Sh}, Theorem~1.2) it is a regular icosahedron up to similarity; 12 non-coplanar points lie on a unique sphere, which here is centred at the origin. Conversely the icosahedron has multiplicities $(30,30,6)$. \qed
+
+\section{Computations}\label{comp}
+\emph{SAT with certificates.} The statement ``a 12-vertex graph with at least 31 edges in which any two vertices have at most two common neighbours'' is written in CNF: one clause per pair $\{u,v\}$ and triple of other vertices forbids a $K_{2,3}$, and a sequential counter (PySAT) asks for 31 edges. Since $2\cdot31>5\cdot12$, a vertex has degree at least 6; we call it $0$ and six of its neighbours $1,\dots,6$. CaDiCaL~\cite{cadical} reports UNSAT and drat-trim~\cite{drat} verifies the proof. Lemma~\ref{c4} is encoded in the same way for every $(k,d)$, an edge of weight $w$ being counted through $w$ equivalent variables; all 24 nontrivial cases are UNSAT with verified DRAT proofs, and the others have total weight below the bound. As positive controls, the encodings are satisfiable at the exact maxima.
+
+\emph{Independent check.} The reviewer enumerated all graphs on 12 vertices in which any two vertices have at most two common neighbours with nauty's \texttt{geng}~\cite{nauty} and a pruning hook: none has 31 edges, and exactly two have 30 edges, both 5-regular (the icosahedral graph and a graph with 16 triangles). Enumerating all graphs without 4-cycle on at most 12 vertices gives the maxima of Lemma~\ref{c4}.
+
+Everything is reproduced by one script in~\cite{repo} (about two minutes).
+
+\section{Limits}
+The proof of the inequality depends on the two finite statements; DRAT checking certifies the CNF files, and the enumeration checks their meaning independently. Uniqueness depends on~\cite{Sh}, an arXiv preprint whose proof is itself computer-assisted and which we did not re-verify. The exact maximum of $E$ for $7\le k\le11$ remains open; for $k=11$ the icosahedron minus a vertex gives $4.433$ and our caps give at most $4.531$.
+
+\begin{thebibliography}{9}
+\bibitem{CPH} J. \c{C}amk\i ran, F. Parsch, G. D. Hibbard, A statistical theory of structure in many-particle systems with local interactions, arXiv:2602.10779 (2026).
+\bibitem{Sh} M. Shinohara, Uniqueness of maximum three-distance sets in the three-dimensional Euclidean space, arXiv:1309.2047.
+\bibitem{cadical} CaDiCaL SAT solver, \url{https://github.com/arminbiere/cadical}.
+\bibitem{drat} drat-trim proof checker, \url{https://github.com/marijnheule/drat-trim}.
+\bibitem{nauty} nauty and Traces, \url{https://pallini.di.uniroma1.it}.
+\bibitem{repo} Programs and outputs: \url{https://github.com/whiteshade15/huckel-graph-notes/tree/main/icosahedral-extracopularity}.
+\end{thebibliography}
+\end{document}

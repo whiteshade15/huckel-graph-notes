@@ -17,7 +17,7 @@ One note on local order in liquids and crystals. The same warnings apply.
 
 | Folder | Content |
 |---|---|
-| [icosahedral-extracopularity](icosahedral-extracopularity/note.md) | A computer-assisted proof of the conjecture of J. Çamkıran, F. Parsch and G. D. Hibbard (arXiv:2602.10779): among k ≤ 12 bonds of equal length in three dimensions, the extracopularity parameter is largest for the regular icosahedron, which is the only maximizer (uniqueness via a theorem of Shinohara). SAT certificates checked with DRAT, and an independent enumeration with nauty |
+| [icosahedral-extracopularity](icosahedral-extracopularity/note.md) | A computer-assisted proof of the conjecture of J. Çamkıran, F. Parsch and G. D. Hibbard (arXiv:2602.10779): among k ≤ 12 bonds of equal length in three dimensions, the extracopularity parameter is largest for the regular icosahedron, which is the only maximizer (uniqueness via a theorem of Shinohara). SAT certificates checked with DRAT, and an independent enumeration with nauty. Short article: [PDF](icosahedral-extracopularity/icosahedral-extracopularity.pdf) |
 
 Four further notes, on crystals and lattice polymers. Full texts in French, with an English summary in each folder. The same warnings apply.
 
