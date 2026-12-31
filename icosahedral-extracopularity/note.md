@@ -46,6 +46,8 @@ Write N = C(k,2). All points lie on the unit sphere and are distinct, so every a
 
 *Proof.* H = log₂ N − (1/N) Σ g(nᵢ), with g(x) = x log₂ x strictly convex. Suppose two entries satisfy 0 < a ≤ b < q. Replace (a, b) by (a−1, b+1), dropping a zero entry. This keeps the sum and the cap. By strict convexity, g(b+1) − g(b) > g(a) − g(a−1), so Σ g strictly increases and H strictly decreases. Each such move strictly increases Σ nᵢ², so the process ends. It ends only at a vector with at most one entry strictly between 0 and q, which is v*. Hence any n other than v* has strictly larger H than some vector reached from it, and therefore than v*. ∎
 
+*Lean.* The inequality of Lemma 1, in the form Σ nᵢ ln nᵢ ≤ ⌊N/q⌋·q ln q + r ln r, is checked in Lean 4 with Mathlib (v4.27.0), without `sorry`: `lean/Majorisation.lean` (`#print axioms` gives only propext, Classical.choice, Quot.sound). The proof there adds the entries one by one and uses the convexity of x ln x on two points. The equality case is not formalized.
+
 **Lemma 2 (thresholds) [P].** Let E_max(k, q) = log₂ N − H(v*). For k ≤ 7, E ≤ log₂ C(k,2) ≤ log₂ 21 = 4.392 < E_ico. For k = 8…12, `marges.py` gives (50-digit arithmetic):
 
 | k | 8 | 9 | 10 | 11 | 12 |
