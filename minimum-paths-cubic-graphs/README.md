@@ -6,6 +6,8 @@ The note gives the exact minimum of the number of paths (the "subpath number") o
 
 **Reservations.** The proof is by hand except for one exhaustive table (Lemma 2), on which everything depends. No human specialist has checked it. The version of Cambie's article registered under doi 10.66977/xsci.2611.006f could not be opened; the arXiv version was read.
 
-- `note.md`: the note.
+- `minimum-paths-cubic-graphs.pdf`: the note as a PDF, with the theorem and a picture of the extremal graphs on the first page.
+- `note.md`: the note (same text for the proof).
+- `figures/`: draws the graphs, checks each drawn graph by counting its paths, and builds the PDF.
 - `run_all.sh`: repeats every computation (about 30 minutes; C++ compiler, Python 3, `pip install passagemath-nauty networkx`). Expected outputs: `min.txt`, `blocks.txt`, `blocks7.txt`, `multi.txt`, `check.txt`.
 - `review/`: separate programs and outputs of the AI reviews.
