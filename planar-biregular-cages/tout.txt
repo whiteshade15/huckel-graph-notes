@@ -16,11 +16,6 @@ m 9 n 18 triangulations 12 graphes trouves 0
 m 9 n 19 triangulations 23 graphes trouves 0
 m 9 n 20 triangulations 73 graphes trouves 1
 exemple: k=2 sommets de degre m (3, 6) aretes retirees [] connexe True
-Traceback (most recent call last):
-  File "/mnt/attach/project-files/cages-planaires/plantri/cages_plantri.py", line 68, in <module>
-    print('T adj', adj)
-    ~~~~~^^^^^^^^^^^^^^
-BrokenPipeError: [Errno 32] Broken pipe
 m 10 n 12 triangulations 1 graphes trouves 0
 m 10 n 13 triangulations 0 graphes trouves 0
 m 10 n 14 triangulations 1 graphes trouves 0
@@ -83,7 +78,3 @@ exemple: k=1 sommets de degre m (6,) aretes retirees [(18, 19), (13, 20), (8, 11
 m 13 n 27 triangulations 329824 graphes trouves 0
 m 13 n 28 triangulations 1204737 graphes trouves 152
 exemple: k=2 sommets de degre m (3, 6) aretes retirees [] connexe True
-
-real	0m37.622s
-user	0m36.312s
-sys	0m1.328s
