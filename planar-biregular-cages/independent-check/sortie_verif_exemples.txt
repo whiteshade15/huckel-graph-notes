@@ -1,0 +1,25 @@
+[auteur] m=8 n=18 aretes=48 doublons=0 boucles=0 planaire=True degres=[5, 8] nb_deg_m=2 connexe=True triangles=32 => OK
+[auteur] m=9 n=20 aretes=54 doublons=0 boucles=0 planaire=True degres=[5, 9] nb_deg_m=2 connexe=True triangles=36 => OK
+[auteur] m=10 n=22 aretes=60 doublons=0 boucles=0 planaire=True degres=[5, 10] nb_deg_m=2 connexe=True triangles=40 => OK
+[auteur] m=11 n=24 aretes=66 doublons=0 boucles=0 planaire=True degres=[5, 11] nb_deg_m=2 connexe=True triangles=44 => OK
+[auteur] m=12 n=25 aretes=66 doublons=0 boucles=0 planaire=True degres=[5, 12] nb_deg_m=1 connexe=True triangles=43 => OK
+[auteur] m=13 n=26 aretes=69 doublons=0 boucles=0 planaire=True degres=[5, 13] nb_deg_m=1 connexe=True triangles=46 => OK
+[methodeB] m=8 n=18 aretes=48 doublons=0 boucles=0 planaire=True degres=[5, 8] nb_deg_m=2 connexe=True triangles=32 => OK
+[methodeB] m=9 n=20 aretes=54 doublons=0 boucles=0 planaire=True degres=[5, 9] nb_deg_m=2 connexe=True triangles=36 => OK
+[methodeB] m=10 n=22 aretes=60 doublons=0 boucles=0 planaire=True degres=[5, 10] nb_deg_m=2 connexe=True triangles=40 => OK
+[methodeB] m=11 n=24 aretes=63 doublons=0 boucles=0 planaire=True degres=[5, 11] nb_deg_m=1 connexe=True triangles=40 => OK
+[methodeB] m=12 n=25 aretes=66 doublons=0 boucles=0 planaire=True degres=[5, 12] nb_deg_m=1 connexe=True triangles=43 => OK
+[methodeB] m=12 n=26 aretes=72 doublons=0 boucles=0 planaire=True degres=[5, 12] nb_deg_m=2 connexe=True triangles=48 => OK
+[methodeB] m=13 n=26 aretes=69 doublons=0 boucles=0 planaire=True degres=[5, 13] nb_deg_m=1 connexe=True triangles=46 => OK
+[methodeB] m=13 n=28 aretes=74 doublons=0 boucles=0 planaire=True degres=[5, 13] nb_deg_m=1 connexe=True triangles=46 => OK
+[methodeA] m=8 n=18 aretes=48 doublons=0 boucles=0 planaire=True degres=[5, 8] nb_deg_m=2 connexe=True triangles=32 => OK
+[methodeA] m=9 n=20 aretes=54 doublons=0 boucles=0 planaire=True degres=[5, 9] nb_deg_m=2 connexe=True triangles=36 => OK
+[methodeA] m=10 n=22 aretes=60 doublons=0 boucles=0 planaire=True degres=[5, 10] nb_deg_m=2 connexe=True triangles=40 => OK
+[methodeA] m=11 n=24 aretes=63 doublons=0 boucles=0 planaire=True degres=[5, 11] nb_deg_m=1 connexe=True triangles=40 => OK
+[methodeA] m=11 n=24 aretes=66 doublons=0 boucles=0 planaire=True degres=[5, 11] nb_deg_m=2 connexe=True triangles=44 => OK
+[methodeA] m=12 n=25 aretes=66 doublons=0 boucles=0 planaire=True degres=[5, 12] nb_deg_m=1 connexe=True triangles=42 => OK
+[methodeA] m=12 n=26 aretes=72 doublons=0 boucles=0 planaire=True degres=[5, 12] nb_deg_m=2 connexe=True triangles=48 => OK
+[methodeA] m=13 n=26 aretes=69 doublons=0 boucles=0 planaire=True degres=[5, 13] nb_deg_m=1 connexe=True triangles=46 => OK
+[methodeA] m=13 n=28 aretes=74 doublons=0 boucles=0 planaire=True degres=[5, 13] nb_deg_m=1 connexe=True triangles=48 => OK
+[methodeA] m=13 n=28 aretes=78 doublons=0 boucles=0 planaire=True degres=[5, 13] nb_deg_m=2 connexe=True triangles=52 => OK
+TOUT_OK True

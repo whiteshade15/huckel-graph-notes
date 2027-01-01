@@ -1,0 +1,3 @@
+n=25 part=1/4 triangulations=3741 deg<=6:46 appels_couplage=0
+  m=12 couples(T,K)_realisables=0
+  m=13 couples(T,K)_realisables=0

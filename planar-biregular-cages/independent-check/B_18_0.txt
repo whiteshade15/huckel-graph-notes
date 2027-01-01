@@ -1,0 +1,8 @@
+n=18 part=0/4 triangulations=11 deg<=6:6 appels_couplage=1
+  m=8 couples(T,K)_realisables=1
+  EX m=8 n=18 K=(3, 6) H=[] G=0-1 0-2 0-3 0-4 0-5 1-2 1-5 1-6 1-7 2-3 2-7 2-8 3-4 3-8 3-9 3-10 3-11 3-12 4-5 4-12 4-13 5-6 5-13 6-7 6-13 6-14 6-15 6-16 6-17 7-8 7-17 8-9 8-17 9-10 9-16 9-17 10-11 10-15 10-16 11-12 11-14 11-15 12-13 12-14 13-14 14-15 15-16 16-17
+  m=9 couples(T,K)_realisables=0
+  m=10 couples(T,K)_realisables=0
+  m=11 couples(T,K)_realisables=0
+  m=12 couples(T,K)_realisables=0
+  m=13 couples(T,K)_realisables=0

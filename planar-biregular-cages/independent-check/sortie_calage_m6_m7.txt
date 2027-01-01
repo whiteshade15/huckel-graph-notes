@@ -1,0 +1,5 @@
+m=6 n=13 k=1 e=33 STAT m=6 E=33 cartes=0 invalides=0 trouves=0 degmin_vu=1000 degmax_vu=0
+m=6 n=14 k=2 e=36 STAT m=6 E=36 cartes=1 invalides=0 trouves=1 degmin_vu=5 degmax_vu=6
+m=7 n=14 k=1 e=36 STAT m=7 E=36 cartes=1 invalides=0 trouves=0 degmin_vu=5 degmax_vu=6
+m=7 n=16 k=1 e=41 STAT m=7 E=41 cartes=1 invalides=0 trouves=0 degmin_vu=5 degmax_vu=6
+m=7 n=16 k=2 e=42 STAT m=7 E=42 cartes=3 invalides=0 trouves=1 degmin_vu=5 degmax_vu=7

@@ -1,0 +1,27 @@
+/usr/local/lib/python3.13/site-packages/networkx/algorithms/graph_hashing.py:211: UserWarning: The hashes produced for graphs without node or edge attributes changed in v3.5 due to a bugfix (see documentation).
+  node_labels = _init_node_labels(G, edge_attr, node_attr)
+AinB=True BinA=True n=12 E=30 s=0 cartes_plantri_p=1 classes_graphes(i)=1 classes_graphes(ii)=1 OK
+AinB=True BinA=True n=13 E=33 s=0 cartes_plantri_p=0 classes_graphes(i)=0 classes_graphes(ii)=0 OK
+AinB=True BinA=True n=14 E=35 s=1 cartes_plantri_p=0 classes_graphes(i)=0 classes_graphes(ii)=0 OK
+AinB=True BinA=True n=14 E=36 s=0 cartes_plantri_p=1 classes_graphes(i)=1 classes_graphes(ii)=1 OK
+AinB=True BinA=True n=15 E=38 s=1 cartes_plantri_p=0 classes_graphes(i)=0 classes_graphes(ii)=0 OK
+AinB=True BinA=True n=15 E=39 s=0 cartes_plantri_p=1 classes_graphes(i)=1 classes_graphes(ii)=1 OK
+AinB=True BinA=True n=16 E=40 s=2 cartes_plantri_p=1 classes_graphes(i)=1 classes_graphes(ii)=1 OK
+AinB=True BinA=True n=16 E=41 s=1 cartes_plantri_p=1 classes_graphes(i)=1 classes_graphes(ii)=1 OK
+AinB=True BinA=True n=16 E=42 s=0 cartes_plantri_p=3 classes_graphes(i)=3 classes_graphes(ii)=3 OK
+AinB=True BinA=True n=17 E=43 s=2 cartes_plantri_p=1 classes_graphes(i)=1 classes_graphes(ii)=1 OK
+AinB=True BinA=True n=17 E=44 s=1 cartes_plantri_p=3 classes_graphes(i)=3 classes_graphes(ii)=3 OK
+AinB=True BinA=True n=17 E=45 s=0 cartes_plantri_p=4 classes_graphes(i)=4 classes_graphes(ii)=4 OK
+AinB=True BinA=True n=18 E=45 s=3 cartes_plantri_p=1 classes_graphes(i)=1 classes_graphes(ii)=1 OK
+AinB=True BinA=True n=18 E=46 s=2 cartes_plantri_p=7 classes_graphes(i)=7 classes_graphes(ii)=7 OK
+AinB=True BinA=True n=18 E=47 s=1 cartes_plantri_p=10 classes_graphes(i)=10 classes_graphes(ii)=10 OK
+AinB=True BinA=True n=18 E=48 s=0 cartes_plantri_p=12 classes_graphes(i)=12 classes_graphes(ii)=12 OK
+AinB=True BinA=True n=19 E=48 s=3 cartes_plantri_p=3 classes_graphes(i)=3 classes_graphes(ii)=3 OK
+AinB=True BinA=True n=19 E=49 s=2 cartes_plantri_p=24 classes_graphes(i)=24 classes_graphes(ii)=24 OK
+AinB=True BinA=True n=19 E=50 s=1 cartes_plantri_p=35 classes_graphes(i)=35 classes_graphes(ii)=35 OK
+AinB=True BinA=True n=19 E=51 s=0 cartes_plantri_p=23 classes_graphes(i)=23 classes_graphes(ii)=23 OK
+AinB=True BinA=True n=20 E=50 s=4 cartes_plantri_p=6 classes_graphes(i)=6 classes_graphes(ii)=6 OK
+AinB=True BinA=True n=20 E=51 s=3 cartes_plantri_p=37 classes_graphes(i)=37 classes_graphes(ii)=37 OK
+AinB=True BinA=True n=20 E=52 s=2 cartes_plantri_p=136 classes_graphes(i)=136 classes_graphes(ii)=136 OK
+AinB=True BinA=True n=20 E=53 s=1 cartes_plantri_p=140 classes_graphes(i)=140 classes_graphes(ii)=140 OK
+AinB=True BinA=True n=20 E=54 s=0 cartes_plantri_p=73 classes_graphes(i)=73 classes_graphes(ii)=73 OK

@@ -1,0 +1,2 @@
+n=27 part=2/4 triangulations=92342 deg<=6:85 appels_couplage=0
+  m=13 couples(T,K)_realisables=0

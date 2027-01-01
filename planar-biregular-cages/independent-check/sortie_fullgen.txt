@@ -1,0 +1,1 @@
+C20: reduced to 1 C22: reduced to 0 C24: reduced to 1 C26: reduced to 1 C28: reduced to 2 C30: reduced to 3 C32: reduced to 6 C34: reduced to 6 C36: reduced to 15 C38: reduced to 17 C40: reduced to 40 C42: reduced to 45 C44: reduced to 89 C46: reduced to 116 C48: reduced to 199 C50: reduced to 271 C52: reduced to 437 
