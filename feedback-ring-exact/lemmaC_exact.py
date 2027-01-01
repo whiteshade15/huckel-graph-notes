@@ -15,7 +15,7 @@ def exactP(tau,g,m,Ns):
     r=np.concatenate(rows);c=np.concatenate(cols);v=np.concatenate(vals); out=np.bincount(c,v,S_)
     Q=sp.csr_matrix((np.concatenate([v,-out]),(np.concatenate([r,idx]),np.concatenate([c,idx]))),shape=(S_,S_))
     Q=sp.vstack([sp.csr_matrix(np.ones((1,S_))),Q[1:,:]]).tocsc(); b=np.zeros(S_);b[0]=1
-    P=np.clip(sla.spsolve(Q,b),0,None); P/=P.sum(); return P.reshape(Ns),f
+    P=np.clip(sla.spsolve(Q,b,permc_spec='MMD_AT_PLUS_A'),0,None); P/=P.sum(); return P.reshape(Ns),f
 def Iplus(Pr,f,s):
     r=(s-1)%n; o=(s+1)%n
     Psr=np.moveaxis(Pr.sum(axis=o),[s if s<o else s-1, r if r<o else r-1],[0,1]) if True else None

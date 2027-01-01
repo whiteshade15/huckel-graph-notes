@@ -7,7 +7,8 @@ Tags: [P] proved here; [C] taken from a source we read; [G] conjectured or forma
 **Limits, first.** The feedback-ring conjecture stays **open**. Nothing here proves it, not even for three nodes. The note gives:
 - a proved reduction,
 - a computed counterexample to the most natural lemma,
-- a second lemma ("Lemma C") that would settle three-node rings. Lemma C is supported only by computation and by a formal large-copy-number limit.
+- a second lemma ("Lemma C") that would settle three-node rings. Lemma C is supported only by computation and by a formal large-copy-number limit;
+- a proof, in that limit only (LNA), of the form Lemma C takes there, for three-node rings with equal lifetimes (update of 1 January, about 07:30 UTC).
 
 ## 1. Setting and known results
 
@@ -71,7 +72,8 @@ On this ring Lemma B (§7) also fails in the exact model: l_0({2}) + l_1({0}) = 
 - 330 link pairs from random negative three-node rings. Lifetimes range from 0.05 to 20 and means up to 8; the draws favour rings whose LNA has a sub-Poisson component. Truncation mass is below 10⁻⁵. Minimum of İ⁺_s + İ⁺_t: +1.2·10⁻⁴, attained in near-Poisson rings (F ≈ 1), so it does not measure how close a violation is (`lemmaC_exact_runs.txt`; the seeds of those runs were not recorded, `lemmaC_exact.py SEED 15` reproduces the kind of run, and the script does not itself enforce the 10⁻⁵ truncation filter).
 - The independent reviewer: about 615 adjacent pairs from about 200 random rings with at least one negative link. Minimum +0.0008.
 - The reviewer's targeted searches (Nelder–Mead and hill-climbing on the normalised ratio J = (İ⁺_s+İ⁺_t)/(|İ⁺_s|+|İ⁺_t|)): best J = 0.117 (truncated linear rates, weak coupling), 0.21 (arbitrary tabulated f, means ≤ 2), 0.55 (sigmoid rates). No J < 0.
-- **Weakest point.** In the LNA form, J gets as low as about 0.05 at the edge of the box τ ∈ [0.05, 20] under extreme time-scale separation, and tends to 0 in degenerate limits. The exact model has not been tested there. This is the kind of regime where Lemma A's failure was first missed.
+- **Weakest point.** In the LNA form, J gets as low as about 0.05 at the edge of the box τ ∈ [0.05, 20] under extreme time-scale separation, and tends to 0 in degenerate limits. The exact model has been tested there only weakly (7 runs, see below; the LNA's worst points need gains so large that the truncation max(0,·) is active and the LNA no longer applies). This is the kind of regime where Lemma A's failure was first missed.
+- Extreme time-scale separation, exact model (`lemmaC_separation.py`, runs in `lemmaC_separation_runs.txt`): one species with τ = 0.05, the others τ up to 20 (ratio up to 400), means 2–8, Nelder–Mead on J. Only 7 runs passed the truncation filter in the time available; best J = +0.58. A weak test, but no violation.
 - Four-node rings, exact: 448 adjacent pairs with means ≤ 1, no violation, but no F below 0.99 (a very weak test).
 
 ## 6. Large-copy-number limit [formal computation, G]
@@ -87,7 +89,9 @@ The first term comes from the Lyapunov equation, A_{sr}C_{sr} = γ_s(C_{ss} − 
 Checks:
 - The strengthened inequality holds on 708,768 random LNA pairs of three-node rings (`lemmaC_lna.py`), and on 311,228 pairs of four-node rings (reviewer).
 - On one ring, exact values are within 4 % (λ = 1) and 2 % (λ = 2) of the limit (`lemmaC_limit.py`); this is not a convergence rate.
-- We have no LNA proof of the strengthened form.
+- We have no LNA proof of the strengthened form for unequal lifetimes or n ≥ 4 (for general lifetimes the numerator has degree 39 and 9,206 terms; we did not reach a certificate).
+
+**Equal lifetimes [P, LNA form only].** For n = 3 and τ_0 = τ_1 = τ_2, the strengthened inequality T_s + T_t > 0 (T_k = γ_k[(1 − 1/F_k) − ½ m_k β_k²/σ_k²], the right-hand side of the limit above) holds on the whole stable region, for every gain. Proof: `lemmaC_lna_equal_lifetimes.py`. After time scaling γ_i = 1, with normalised gains and WLOG h_0, h_2 > 0, h_1 = −p/(h_0 h_2), stability is 0 < p < 8. The script factors T_0 + T_1 exactly, substitutes p = 8t/(1+t), reads the sign of every factor from its coefficients, and certifies the one mixed factor (288 terms, 2 negative coefficients) by two disjoint AM–GM pairs with exact integers. By rotation this covers every pair. This is a statement about the LNA limit only; it says nothing about the exact model, and unequal lifetimes remain unproved (the general numerator has degree 39 and 9,206 terms). The inequality is strict, but its infimum is 0 (decoupling limit h → 0, p → 0). It proves neither Lemma C in the exact model nor the conjecture; the unstrengthened pairwise form is already proved in the LNA by [4]. An independent reviewer redid every step with separate code (sign reduction, stability, factor signs, the exact AM–GM margins) and checked 800,000 random stable points, recomputing every small value in exact rationals; all positive.
 
 ## 7. Also checked [computed]
 
@@ -107,4 +111,6 @@ Related: NetRxn/SK_EFT_Hawking issue #929 (30 Dec 2026). It proposes global boun
 - `python3 lemmaA_counterexample.py 40 32 35`: Lemma A counterexample.
 - `python3 lemmaC_exact.py SEED 40`: random rings; prints İ⁺_s + İ⁺_t, the pair score, and the RKH⁺ margins.
 - `python3 lemmaC_lna.py`: LNA form.
-- `python3 lemmaC_limit.py 1` (then 2): convergence to the limit.
+- `python3 lemmaC_limit.py 1` (then 2): comparison with the limit.
+- `python3 lemmaC_lna_equal_lifetimes.py`: exact certificate for equal lifetimes (about 10 min).
+- `python3 lemmaC_separation.py SEED 2 8 100`: exact search at extreme time-scale separation.
