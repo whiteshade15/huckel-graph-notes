@@ -70,6 +70,7 @@ One further note, on catalysis, partly checked in Lean 4. Full text in French, w
 |---|---|
 | [catalyst-volcano-single-summit](catalyst-volcano-single-summit/note.md) | Which single-route surface mechanisms always give a volcano plot with at most one summit: an exact criterion for a non-negative degree of rate control, log-concavity of the rate, and an exact competitive Langmuir-Hinshelwood example with at least two summits |
 | [feedback-ring-exact](feedback-ring-exact/README.md) | Partial note, the conjecture stays open: the feedback-ring noise conjecture (Yan et al. 2019) in the exact model; a proved reduction of three-node rings to a candidate lemma on information flows, a counterexample to the natural lemma, and numerical evidence |
+| [siphon-cyclic-feeding](siphon-cyclic-feeding/README.md) | Conjecture 3.7 (cyclic feeding) of M.-M. Beldiman and A.-D. Halanay (arXiv:2611.21420): proved for networks without hyperedge feeds, where every feeding cycle goes through a slow edge; and a two-species network showing that the exit clause, read literally, needs a restated hypothesis when no component exits on its own. Cycles through hyperedges remain open |
 
 The programs need Python 3. Some also need numpy, scipy, networkx, mpmath, sympy, a C++ compiler, or `geng` from nauty. Run each program from inside its own folder; usage is in the note or at the top of the program. Many comments and outputs are in French.
 

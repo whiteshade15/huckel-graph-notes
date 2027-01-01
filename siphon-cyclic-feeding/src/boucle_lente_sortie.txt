@@ -1,0 +1,6 @@
+prediction cyclique 3+sqrt5 = 5.23606797749979  ; acyclique (k=0) = 6
+eps=0.05    k=1 : tau_eps=5.1485    k=0 : tau_eps=5.9963
+eps=0.02    k=1 : tau_eps=5.1972    k=0 : tau_eps=5.9985
+eps=0.01    k=1 : tau_eps=5.2151    k=0 : tau_eps=5.9993
+eps=0.005   k=1 : tau_eps=5.2248    k=0 : tau_eps=5.9996
+eps=0.0025  k=1 : tau_eps=5.2301    k=0 : tau_eps=5.9998
