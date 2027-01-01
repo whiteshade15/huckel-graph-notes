@@ -11,7 +11,7 @@ The search, proofs, programs and text were produced with an AI system (Claude) a
   - Result B, §3: networks without hyperedge feeds.
   - Result C, §4.1–4.4: cycles through hyperedges whose species start below level 0.
   - Theorem D, §4.5: the start at level 0, the paper's model case, and entries of size e^{−M/ε} with M → ∞.
-- Two separate AI referees reviewed the whole chain. They found no error, and their gaps are fixed below. The most fragile point is the comparison inequality (★) with its a priori bootstrap, which we take from the paper's proof of Theorem 3.5 (§8).
+- Two separate AI referees reviewed the whole chain. They found no error, and their gaps are fixed below. The comparison inequality (★) and the a priori bounds are re-derived in full in §3.3 from the paper's setting. So is the internal comparability used by the lower bounds (§3.4).
 - The error order O(ε log 1/ε) of the paper's §8 is not addressed.
 - Tags: [P] proved here; [C] quoted from the source after reading it; [N] numerical check only.
 
@@ -92,7 +92,7 @@ Here u_in = 0 lies on the boundary of the orthant, while the paper states the si
 
 **Hypothesis (L).** No feed of any component is a hyperedge. Equivalently, every reaction with at least two siphon molecules among its reactants that produces a species of a component C has a siphon reactant in C. All feeds are then edges of the siphon graph, fast or slow.
 
-**Theorem B.** Assume (S1), (S2), s(0) < 0, hypothesis (L), and entry values as in Theorem 3.5. The feeding relation may be cyclic. Let ψ be the least solution of (3). Then:
+**Theorem B.** Assume (S1), (S2), (O), s(0) < 0, hypothesis (L), and entry values as in Theorem 3.5. The feeding relation may be cyclic. Let ψ be the least solution of (3). Then:
 1. ε log(ℓ_C(u(τ))·z_C(τ)) → ψ_C(τ) uniformly on [θ, τ_ex − η], for every η > 0 and 0 < θ < τ_ex − η. It holds on [0, τ_ex − η] if a_C ≥ F_C(ψ(0)) for every C.
 2. If τ_ex < T and s_C(τ_ex) > 0 for some C ∈ E, then τ_ε → τ_ex and u(τ_ε) → u_0(τ_ex), for every fixed ρ ≤ ρ_0.
 
@@ -133,25 +133,53 @@ with the supremum over:
 
 Write Z_C = ℓ_C(u)·z_C and φ_C = ε log Z_C.
 
-**Preliminaries** [C]. The equation for Z_C in the proof of Theorem 3.5 and the "internally comparable" estimate z_j ≤ Z_C / c (j ∈ C) do not use acyclicity. Under (L), they give
+**The comparison inequality (★)** [P]. It is re-derived here from the setting of the source, without using the proof of Theorem 3.5. Its hypotheses are (S1), (S2), ε ≤ ε_0, and |z|₁ ≤ 1 with u in a compact neighbourhood 𝒦 of the orbit u_0([0, T]).
 
-  ε Z_C' ≤ (s_C(u_0(τ)) + e(τ)) Z_C + Σ_{feeds D→C} (K κ_r / c) Z_D.   (★)
+**Standing assumption (O).** The coefficients of the fast edges of Λ stay positive along u_0([0, T]); for instance u_0(τ) > 0 componentwise. Then 𝒦 can be taken with the same property.
+- The source states the sign pattern of Λ(u) for u > 0 and uses (O) tacitly in its proofs of Theorems 3.1 and 3.5.
+- (O) gives irreducibility of each Λ_CC(u) on 𝒦 and a lower bound a_0 > 0 for the fast-edge rates there.
+- In Result A, u_in = 0, but the components are single species and the only off-diagonal coefficient is the constant rate of X1 → X2, so (O) holds there too.
 
-Here:
-- κ_r ≤ K for fast feeds and κ_r ≤ Kε for slow feeds;
-- e(τ) = K(ε + |z(τ)|₁ + |u(τ) − u_0(τ)|) collects three terms: the O(|z|₁ + ε) terms, including ε(Dℓ_C·f)·z; the terms with a siphon reactant in C, which are O(ε) Z_C for linear slow ones and O(|z|₁) Z_C for nonlinear ones, whatever (L) says; and the change of s_C along u.
-- (L) only serves to exclude hyperedge feeds. Consumption terms are nonpositive and are dropped.
+The bootstrap below guarantees |z|₁ ≤ 1 and u ∈ 𝒦.
 
-The right side of (★) is linear in Z with nonnegative off-diagonal coefficients. So the comparison principle for cooperative linear differential inequalities applies: if W ≥ 0 satisfies ε W' ≥ (right side of (★) with W in place of Z) and W(0) > Z(0), then Z ≤ W.
+*Setting* [C, §2 of the source]. εx' = N_0 v(x) + ε N_1 v(x), with mass-action rates v; z = x_Σ, and u the other species. By (S1), every term of the rows i ∈ Σ has a siphon species among its reactants. By (S2), u' = f(u, z, ε) with f smooth. Λ(u) collects the fast reactions with exactly one siphon molecule among their reactants. Its diagonal block Λ_CC(u) is irreducible, with Perron root s_C(u) and left Perron vector ℓ_C(u), normalised so that ℓ_C·1 = 1. By (O), Λ_CC(u) is irreducible on 𝒦, so the root s_C(u) is simple, so ℓ_C and s_C are smooth, and ℓ_C ≥ c·1 for some c > 0.
 
-*Proof of the comparison, first-touching time.* Suppose Z_C(τ*) = W_C(τ*) at a first time τ*, with Z ≤ W on [0, τ*]. Then at τ*, ε(Z_C − W_C)' ≤ (right side of (★) at Z) − (right side at W) − (slack) W_C < 0. The off-diagonal terms are monotone, and the slack 2δ − O(ε^m) is positive (see below). That contradicts Z_C − W_C reaching 0 from below. Dini derivatives suffice here.
+*Derivation.* Fix a component C. Then
+
+  εZ_C' = ℓ_C·(εz_C') + ε (Dℓ_C(u) u')·z_C,
+
+and εz_i' = Σ_r n_{ri} κ_r(u) z^{y_r} for i ∈ C, where n_{ri} is the net change of X_i in reaction r. κ_r carries the u-monomial, and a factor ε when r is slow. Since z ≥ 0 and ℓ_C ≥ c·1, we have z_j ≤ Z_C/c for j ∈ C. Sort the reactions r with n_{r,C} ≠ 0 by their siphon reactants:
+1. *Fast, exactly one siphon molecule, lying in C.* These terms are exactly Λ_CC(u) z_C, and ℓ_C Λ_CC(u) z_C = s_C(u) Z_C.
+2. *Slow, exactly one siphon molecule, lying in C.* Each term is at most εK z_j ≤ (εK/c) Z_C in absolute value.
+3. *At least two siphon molecules, at least one X_j in C.* Write the term as κ_r z^{y_r − e_j} · z_j. Its absolute value is at most K|z|₁ z_j ≤ (K/c)|z|₁ Z_C, since |z|₁ ≤ 1. Its sign does not matter.
+4. *Siphon reactants, none in C.* Such a reaction consumes no species of C, so n_{r,C} ≥ 0, and it produces a species of C: it is a **feed** of C in the sense of the source. Its contribution is κ_r (ℓ_C·n_{r,C}) z^{y_r^Σ} ≥ 0, with coefficient ≤ K (fast) or ≤ Kε (slow). Moreover z^{y_r^Σ} ≤ Π_j (Z_{c(j)}/c)^{y_j}: this is Z_D/c for a linear feed from D, and a product for a hyperedge.
+5. *No siphon reactant.* There is no such term, by (S1).
+
+The last term of the derivative is at most ε K |u'| |z_C| ≤ (εK/c) Z_C, with |u'| ≤ K by (S2). Finally, |s_C(u) − s_C(u_0(τ))| ≤ K|u − u_0| by smoothness. So, for all τ while the hypotheses hold,
+
+  ε Z_C' ≤ (s_C(u_0(τ)) + e(τ)) Z_C + Σ_{feeds r of C} Kκ_r Π_j (Z_{c(j)}/c)^{y_j},   (★)
+
+with e(τ) = K(ε + |z(τ)|₁ + |u(τ) − u_0(τ)|), κ_r ≤ K for fast feeds and κ_r ≤ Kε for slow feeds. K is a constant of the network and of 𝒦.
+- Under (L), all feeds are linear and the sum is Σ_{feeds D→C} (Kκ_r/c) Z_D.
+- In §4 and §4.5 the hyperedge terms are kept.
+- Nothing in this derivation uses acyclicity.
+
+It agrees with the equation the source writes for Z_C in the proof of its Theorem 3.5 [C], with an inequality in place of the factor (1 + O(|z|₁)). The source's derivation is a short sketch ("As in the proof of Theorem 3.1"), and the one above fills in the five cases.
+
+The right side of (★) is nondecreasing in each Z_D, D ≠ C (quasi-monotone); under (L) it is linear. So the comparison principle for cooperative differential inequalities applies: if W ≥ 0 satisfies ε W' ≥ (right side of (★) with W in place of Z) and W(0) > Z(0), then Z ≤ W.
+
+*Proof of the comparison, first-touching time.* Suppose Z_C(τ*) = W_C(τ*) at a first time τ*, with Z ≤ W on [0, τ*]. Then at τ*, ε(Z_C − W_C)' ≤ (right side of (★) at Z) − (right side at W) − (slack) W_C < 0. The off-diagonal terms are monotone, and the slack 2δ − O(ε) − O(ε^m) is positive (see below). That contradicts Z_C − W_C reaching 0 from below. Dini derivatives suffice here.
 
 **A priori smallness of z.**
-- On [0, τ_1]: s(0) < 0 gives p > 0 with p^T Λ(u_in) < 0, namely p^T = 1^T(−Λ(u_in))^{−1}. For ρ and τ_1 small this yields |z(τ)|₁ ≤ Cρ e^{−cτ/ε}, so ∫_0^{τ_1} |z|₁ ≤ Cρε.
+- On [0, τ_1] [P]. Let ϖ = 1^T(−Λ(u_in))^{−1}. It is positive, because Λ(u_in) is a Hurwitz Metzler matrix (s(0) < 0), and it satisfies ϖΛ(u_in) = −1^T [C, §3.3 of the source].
+  - By (S1), εz' = M(u, z, ε) z with M(u, 0, 0) = Λ(u). The entries of M are polynomial, so |M − Λ(u_in)| ≤ K(|u − u_in| + |z|₁ + ε) entrywise.
+  - Hence ε(ϖ·z)' ≤ −|z|₁ + K'(|u − u_in| + |z|₁ + ε)|z|₁.
+  - For τ ≤ τ_1 we have |u − u_in| ≤ Kτ_1. With τ_1, ρ_0 and ε small, this is ≤ −|z|₁/2 ≤ −(ϖ·z)/(2 max ϖ), as long as |z|₁ ≤ 2Kρ.
+  - So ϖ·z decays like e^{−cτ/ε}, which gives |z(τ)|₁ ≤ Cρ e^{−cτ/ε} and ∫_0^{τ_1} |z|₁ ≤ Cρε.
 - On [τ_1, τ_ex − η]: max_C ψ_C ≤ −c_1 < 0, because ψ < 0 on (0, τ_ex) and ψ is continuous.
 - The bound Z ≤ W below then gives |z|₁ ≤ e^{−c_1/(2ε)} there.
-- Bootstrap. Let J be the set of τ ≤ τ_ex − η such that, on [0, τ], ∫_0^τ |z|₁ ≤ Mρε and |z|₁ ≤ 2Kρ. J is closed and contains [0, τ_1]. On J, the comparison gives ∫|z|₁ ≤ Cρε + e^{−c_1/(3ε)} and |z|₁ ≤ Kρ, which for M = 2C and small ε improves both constants. So J is open in [0, τ_ex − η], hence equal to it.
-- So ∫_0^{τ_ex−η} |z|₁ = O(ρε). By Gronwall, |u − u_0| = O(ε), hence ∫ e(τ) dτ = O(ε).
+- Bootstrap. Let J be the set of τ ≤ τ_ex − η such that, on [0, τ], ∫_0^τ |z|₁ ≤ Mρε, |z|₁ ≤ 2Kρ and |u − u_0| ≤ Mε. Here K ≥ max ϖ/min ϖ. The Gronwall estimate below needs only ∫|z|₁ ≤ Mρε, so it runs inside J and keeps u in 𝒦. J is closed and contains [0, τ_1]. On J, the comparison gives ∫|z|₁ ≤ Cρε + e^{−c_1/(3ε)} and |z|₁ ≤ Kρ, which for M = 2C and small ε improves both constants. So J is open in [0, τ_ex − η], hence equal to it.
+- So ∫_0^{τ_ex−η} |z|₁ = O(ρε). Since u' = f(u, z, ε) and u_0' = f(u_0, 0, 0), we get |(u − u_0)'| ≤ L_f|u − u_0| + K(|z|₁ + ε). By Gronwall, |u − u_0| = O(ε); in particular u stays in 𝒦, and ∫ e(τ) dτ = O(ε).
 
 **Supersolution.** Fix β > 0 and δ > 0 with β + 2δT < c_1/4. Put L = log(1/ε) and
 
@@ -163,7 +191,7 @@ Check the differential inequality, with Dini derivatives:
 - w_C' = v_C' ≥ s_C + 2δ + K|z|₁, because ψ_C − Ψ_C(0, ·) is nondecreasing for every solution of (3). Here ψ is Lipschitz (§3.1), so it is differentiable almost everywhere and absolutely continuous.
 - For a feed D → C, pointwise ψ_C(τ) ≥ F_C(ψ(τ)) ≥ ψ_D(τ) (take σ = τ in (3)). Since v_D − v_C = ψ_D − ψ_C, the relative feed term satisfies (Kκ_r/c) W_D/W_C ≤ (Kκ_r/c) ε^{π_C − π_D}.
 - By Lemma 2 this is ≤ (K²/c) ε^m for fast feeds, and ≤ (K²/c) ε · ε^{m−1} = (K²/c) ε^m for slow feeds.
-- So ε W_C' − (right side of (★)) ≥ W_C (2δ + K|z|₁ − e(τ) − N(K²/c) ε^m) ≥ 0 for small ε, since e(τ) − K|z|₁ = K(ε + |u − u_0|) = O(ε).
+- So ε W_C' − (right side of (★)) ≥ W_C (2δ + K|z|₁ − e(τ) − N_r(K²/c) ε^m) ≥ 0 for small ε (N_r is the largest number of feed reactions into one component), since e(τ) − K|z|₁ = K(ε + |u − u_0|) = O(ε).
 - Entries a_C = −∞: replace every such a_C by −M, run the argument (all levels are then finite), and let M → ∞. The least solution depends monotonically and continuously on these entries through the path formula of §3.1.
 
 At τ = 0, w_C(0) ≥ a_C + β − εL max|π| > φ_C(0) for small ε, by the uniform entry assumption (this is trivial if a_C = −∞).
@@ -173,7 +201,14 @@ Therefore φ_C ≤ ψ_C + β + 2δT + εL max|π| + O(ρε) on [0, τ_ex − η]
 ### 3.4 Lower bound [P]
 
 Fix one path D_0 → … → D_k = C with its times σ_i. Along it, the lower half of the proof of Theorem 3.5 applies word for word, by induction on i. The path, unrolled, is acyclic. It uses:
-- R_C ≥ κ_r z_j and z_j(τ) ≥ c_1 Z_{D}(τ − ε) (internal comparability, valid without acyclicity);
+- R_C ≥ c κ_r z_j and z_j(τ) ≥ c_2 Z_{D}(τ − ε) (internal comparability, valid without acyclicity);
+  - *Proof of internal comparability* [P], following the source [C, proof of Theorem 3.5]. Write the equations of the species of D as εz_D' = A_D(τ) z_D + q_D(τ):
+    - q_D ≥ 0 collects the production terms whose siphon reactants all lie outside D.
+    - A_D collects every other term. A consumption term of X_i is written −(κz^{y−e_i}) z_i, and a production term with a reactant X_j ∈ D is written (κz^{y−e_j}) z_j.
+    - So A_D is Metzler. On {|z|₁ ≤ Kρ} its entries are bounded by K_1, and (A_D)_{ij} ≥ a_0 > 0 on the fast edges X_j → X_i inside D.
+    - Then A_D ≥ a_0 B_D − K_1 I entrywise, where B_D is the irreducible adjacency matrix of the fast edges of D. By comparison for linear cooperative systems, the propagator over a fast time 1 satisfies Φ_D(τ, τ − ε) ≥ e^{−K_1} e^{a_0 B_D} ≥ c_2·11^T.
+    - Since q_D ≥ 0, z_D(τ) ≥ Φ_D z_D(τ − ε) ≥ c_2 (1·z_D(τ − ε)) 1 ≥ c_2 Z_D(τ − ε) 1, because ℓ_D·1 = 1.
+    - Nothing here uses acyclicity or the absence of hyperedges.
 - ε Z' ≥ (s_C − e) Z with ∫ e = O(ε);
 - Laplace's principle, where a slow feed's extra factor ε costs only ε log ε → 0.
 
@@ -225,7 +260,7 @@ This proves part 2. ∎
 
 **Hypothesis (H1).** z_C(0) = 0 for every component C with ψ_C ≡ −∞. Such components form a siphon: a feed into one of them has a siphon reactant in another, since otherwise its offering would be finite. So z stays 0 there, and they can be discarded. All other components have ψ_C finite on [0, T]. (H1) avoids an entry that is positive but of size e^{−M/ε} with M → ∞. Step 0 of §4.5 removes (H1); (H0) is removed there too.
 
-**Theorem C.** Under (S1), (S2), s(0) < 0, (H0) and (H1), with entries as in Theorem 3.5 and ψ the least solution of (3), parts 1 and 2 of Theorem B hold (part 1 on [0, τ_ex − η] if a_C ≥ F_C(ψ(0)) for all C, otherwise on [θ, τ_ex − η]).
+**Theorem C.** Under (S1), (S2), (O), s(0) < 0, (H0) and (H1), with entries as in Theorem 3.5 and ψ the least solution of (3), parts 1 and 2 of Theorem B hold (part 1 on [0, τ_ex − η] if a_C ≥ F_C(ψ(0)) for all C, otherwise on [θ, τ_ex − η]).
 
 Throughout, J = [0, τ_ex − η], K ≥ max|s_C|, and the margin of Lemma 3 is called c_H, to keep it apart from the constant c of the Perron vectors. The least solution satisfies ψ ≤ 0 on [0, τ_ex): ψ(0) ≤ 0, and max_C ψ_C < 0 on (0, τ_ex) by the definition of τ_ex, once ψ is known to be continuous (Lemma 4). Spurious solutions need not satisfy this.
 
@@ -279,11 +314,11 @@ So ℓ·z ≤ W componentwise on J, by the first-touching argument restarted on 
 
 ### 4.4 Lower bound and exit [P]
 
-The least solution is the increasing limit of the Kleene iterates T^k(⊥), which are continuous; ψ is continuous (Lemma 4), so by Dini the convergence is uniform on J. Each iterate is a finite maximum, over tree shapes, of a supremum over switching times, where a tree shape is a finite derivation tree (a node is a feed, a hyperedge node has one child per siphon reactant molecule). Along one tree the lower half of the proof of Theorem 3.5 applies node by node: at a hyperedge node, R_C ≥ κ_r Π_j z_j^{y_j} ≥ κ_r Π_j (c_1 Z_{c(j)}(τ − ε))^{y_j}, and Laplace's principle gives the sum of the children's levels. Uniformity over trees uses a grid and the Lipschitz bound, as in §3.4. The exit argument of §3.5 uses only the upper bound on J and the own-block growth of one C ∈ E, so it is unchanged, except that the Lipschitz constant K there becomes Λ_L (Lemma 4 holds on [0, τ_ex) with a constant independent of η). So take η < s_0 h/(4Λ_L). ∎
+The least solution is the increasing limit of the Kleene iterates T^k(⊥), which are continuous; ψ is continuous (Lemma 4), so by Dini the convergence is uniform on J. Each iterate is a finite maximum, over tree shapes, of a supremum over switching times, where a tree shape is a finite derivation tree (a node is a feed, a hyperedge node has one child per siphon reactant molecule). Along one tree the lower half of the proof of Theorem 3.5 applies node by node: at a hyperedge node, R_C ≥ κ_r Π_j z_j^{y_j} ≥ c κ_r Π_j (c_2 Z_{c(j)}(τ − ε))^{y_j}, and Laplace's principle gives the sum of the children's levels. Uniformity over trees uses a grid and the Lipschitz bound, as in §3.4. The exit argument of §3.5 uses only the upper bound on J and the own-block growth of one C ∈ E, so it is unchanged, except that the Lipschitz constant K there becomes Λ_L (Lemma 4 holds on [0, τ_ex) with a constant independent of η). So take η < s_0 h/(4Λ_L). ∎
 
 ### 4.5 Start at level 0: removing (H0) and (H1) [P]
 
-**Theorem D.** Assume (S1), (S2), s(0) < 0 and entries as in Theorem 3.5: ε log Z_C(0) → a_C ∈ [−∞, 0], max a_C = 0, |z(0)|₁ ≤ ρ ≤ ρ_0. Let ψ be the least solution of (3). Then parts 1 and 2 of Theorem B hold, with no hypothesis on the feeds: no (L), no (H0), no (H1).
+**Theorem D.** Assume (S1), (S2), (O), s(0) < 0 and entries as in Theorem 3.5: ε log Z_C(0) → a_C ∈ [−∞, 0], max a_C = 0, |z(0)|₁ ≤ ρ ≤ ρ_0. Let ψ be the least solution of (3). Then parts 1 and 2 of Theorem B hold, with no hypothesis on the feeds: no (L), no (H0), no (H1).
 
 Together with Result A, this settles Conjecture 3.7, provided its exit clause is read as "s_C(τ_ex) > 0 for some C ∈ E".
 
@@ -331,7 +366,7 @@ The proof first shows, in a layer [0, θ_1], that φ ≤ (1 − λ)ψ + o(1). Th
   - A slow linear feed contributes ≤ (K²/c) ε ϑ_0^{−N}.
   - A hyperedge contributes ≤ Kκ c^{−Y} (ρc_0)^{|y|−1} ϑ_0^{−NY} e^{(|y|−1)KMρ}. This uses y·ψ̄ ≤ ψ̄_C and ∫|z|₁ ≤ Mρε (a priori bound, §3.3).
   - The term e(τ) − K|z|₁ is O(ε).
-- Choose ϑ_0 with N(K²/c)ϑ_0 ≤ s_0/16, then ρ_0 so small that the hyperedge terms add up to ≤ s_0/16, then ε small. Then εW⁰' ≥ (right side of (★)) on [0, εT_1], because −μ ≥ −s_0/2 + 3s_0/16 + O(ε).
+- Choose ϑ_0 with N_r(K²/c)ϑ_0 ≤ s_0/16, then ρ_0 so small that the hyperedge terms add up to ≤ s_0/16, then ε small. Then εW⁰' ≥ (right side of (★)) on [0, εT_1], because −μ ≥ −s_0/2 + 3s_0/16 + O(ε).
 - ϑ_0 and ρ_0 depend only on the network and s_0, not on λ.
 - *Initial data.* If a_C < 0, then Z_C(0) ≤ e^{(a_C + o(1))/ε} < ρ e^{(1−λ/2)a_C/ε} for small ε. If a_C = 0, then Z_C(0) ≤ max|ℓ| ρ. In both cases Z(0) < W⁰(0), since ψ̄ ≥ a.
 - The first-touching argument of §3.3 then gives Z ≤ W⁰ on [0, εT_1]. In particular Z_C(εT_1) ≤ ρ c_0 ϑ_0^{−N} e^{KMρ} e^{−μT_1} e^{(1−λ/2)ψ̄_C/ε}.
@@ -343,7 +378,7 @@ The proof first shows, in a layer [0, θ_1], that φ ≤ (1 − λ)ψ + o(1). Th
   - A fast linear feed contributes ≤ (K²/c)(v_D/v_C) e^{(1−λ)(ψ_D − ψ_C)/ε} ≤ (K²/c) ϑ.
   - A slow linear feed contributes ≤ (K²/c) ε ϑ^{−N}.
   - A hyperedge contributes ≤ Kκ c^{−Y} ρ'^{|y|−1} ϑ^{−NY} e^{(|y|−1)KMρ}, since (1 − λ)(y·ψ − ψ_C) ≤ 0.
-- Choose ϑ with N(K²/c)ϑ ≤ λ s_0/16, then ρ' with the hyperedge terms ≤ λ s_0/16, then ε small. The rate inequality holds with slack ≥ λ s_0/4.
+- Choose ϑ with N_r(K²/c)ϑ ≤ λ s_0/16, then ρ' with the hyperedge terms ≤ λ s_0/16, then ε small. The rate inequality holds with slack ≥ λ s_0/4.
 - *No potentials are needed here.* The constant ratios ϑ suffice, because the slack λ s_0/4 is present at every time of the layer, including at τ = εT_1. This is what the ε^{−π} prefactors of §4.3 could not provide near τ = 0.
 - *Start.* W_C(εT_1) ≥ ρ' e^{(1−λ)ψ̄_C/ε} ≥ ρ' e^{(1−λ/2)ψ̄_C/ε}, since ψ̄ ≤ 0 and v ≥ 1. Choose T_1 so large that ρ c_0 ϑ_0^{−N} e^{KMρ} e^{−μT_1} < ρ'. Step 2 then gives Z(εT_1) < W(εT_1).
 - So Z ≤ W on [εT_1, θ_1], and there φ_C ≤ (1 − λ)ψ_C(τ − εT_1) + ε log(ρ' ϑ^{−N}) + O(ρε) ≤ ψ_C(τ) + λM_1 + Λ_L εT_1 + o(1), where M_1 = max over *all* components of the problem with entries −M_S on S of sup_{[0, τ_ex)} |ψ^M_C|, so M_1 ≥ M_S. The hand-off at θ_1 needs the bound on every component.
@@ -423,6 +458,8 @@ A second referee, also separate and at high effort, reviewed §4 (Result C) alon
 - It corrected the constants and the description of the blocking point in §4.5.
 - Its independent simulations found no counterexample.
 
+A fourth referee, separate and at high effort, checked the re-derivation of (★), of the a priori bounds and of internal comparability against the source. It found no error. It asked for two repairs, both made above: stating assumption (O), which the source uses tacitly, and running Gronwall inside the bootstrap set.
+
 A third referee, separate and at high effort, who had not proposed the route of §4.5, then reviewed the whole chain, §2–§4.5:
 - It found no error.
 - It found four small gaps, all fixed above:
@@ -435,8 +472,8 @@ A third referee, separate and at high effort, who had not proposed the route of 
 
 ## 8. Most fragile points
 
-- §3.3 relies on (★). That in turn relies on the paper's derivation of the Z_C equation and on internal comparability, which we checked do not use acyclicity but did not re-derive in full.
+- §3.3 relies on (★), now re-derived in full (§3.3, five cases) from the setting (S1), (S2). The lower bounds (§3.4, §4.4) use internal comparability, z_j(τ) ≥ c_2 Z_C(τ − ε), now also re-derived (§3.4). What remains taken from the source is its setting (§2) and Laplace's principle along a single path, which is classical.
 - The bootstrap in §3.3 and the path induction in §3.4 are written at the level of detail of the paper's proofs of Theorems 3.1 and 3.5, not line by line.
 - The exit in §3.5 entangles the quantifiers ρ_0, η, h and s_0; the referee judged it the most fragile step.
-- For Results C and D: the extension of (★) and of the bootstrap to hyperedge terms and to the level-0 start, which is stated rather than re-derived.
+- For Results C and D: the bootstrap with hyperedge terms and the level-0 start is argued as in §3.3, not written line by line for each step.
 - In Theorem D, the hand-off at θ_1 from the multiplicative offset to §4.3; the third referee judged it the most delicate link.
