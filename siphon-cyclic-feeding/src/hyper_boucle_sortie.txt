@@ -1,0 +1,12 @@
+c2=0.5: prediction plus petite solution tau_ex=5.2362 ; sans hyperarete : 6
+   eps=0.05    tau_eps=5.3172
+   eps=0.02    tau_eps=5.2649
+   eps=0.01    tau_eps=5.2490
+   eps=0.005   tau_eps=5.2418
+   eps=0.0025  tau_eps=5.2385
+c2=1.0: prediction plus petite solution tau_ex=5.8285 ; sans hyperarete : 6
+   eps=0.05    tau_eps=5.8864
+   eps=0.02    tau_eps=5.8487
+   eps=0.01    tau_eps=5.8374
+   eps=0.005   tau_eps=5.8323
+   eps=0.0025  tau_eps=5.8301
