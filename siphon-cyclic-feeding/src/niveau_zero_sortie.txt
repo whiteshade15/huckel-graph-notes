@@ -1,0 +1,21 @@
+c2=0.5 h=1.0: plus petite solution (a1=a2=0) tau_ex=5.2362
+   eps=0.02      tau_eps=5.2425  ecart=+0.0063
+   eps=0.01      tau_eps=5.2378  ecart=+0.0016
+   eps=0.005     tau_eps=5.2361  ecart=-0.0000
+   eps=0.0025    tau_eps=5.2357  ecart=-0.0005
+   eps=0.00125   tau_eps=5.2357  ecart=-0.0005
+   eps=0.000625  tau_eps=5.2358  ecart=-0.0004
+c2=1.0 h=1.0: plus petite solution (a1=a2=0) tau_ex=5.8285
+   eps=0.02      tau_eps=5.8332  ecart=+0.0046
+   eps=0.01      tau_eps=5.8296  ecart=+0.0010
+   eps=0.005     tau_eps=5.8284  ecart=-0.0002
+   eps=0.0025    tau_eps=5.8281  ecart=-0.0004
+   eps=0.00125   tau_eps=5.8281  ecart=-0.0004
+   eps=0.000625  tau_eps=5.8282  ecart=-0.0004
+c2=0.2 h=10.0: plus petite solution (a1=a2=0) tau_ex=4.4968
+   eps=0.02      tau_eps=4.4667  ecart=-0.0301
+   eps=0.01      tau_eps=4.4795  ecart=-0.0173
+   eps=0.005     tau_eps=4.4870  ecart=-0.0098
+   eps=0.0025    tau_eps=4.4913  ecart=-0.0055
+   eps=0.00125   tau_eps=4.4937  ecart=-0.0031
+   eps=0.000625  tau_eps=4.4950  ecart=-0.0018

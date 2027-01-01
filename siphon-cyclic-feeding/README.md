@@ -1,14 +1,18 @@
-# Cyclic feeding at siphon faces: Conjecture 3.7 of arXiv 2611.21420 proved for linear feeding, and its exit clause restated
+# Cyclic feeding at siphon faces: Conjecture 3.7 of arXiv 2611.21420 settled, with its exit clause restated
 
 Cyrus White (whiteshade15), 1 January 2027.
 
 The search, proofs, programs and text were produced with an AI system (Claude) and checked by separate AI reviewers and by programs. No human has checked the proofs yet.
 
 **Limits, read first.**
-- This is a research note. It has not been peer reviewed.
-- Result A is a narrow, technical point. It shows that the *exit clause* of Conjecture 3.7, read literally, is false, because the hypothesis on the self-exiting set E* is empty when E* = ∅. The exit in our example has a zero rate, which the paper says it excludes "for simplicity", and it is not transversal in the sense of the paper's Definition 3.4. Conjecture 3.7 with a transversal exit is not affected. Result A says the exit hypothesis must be restated; it is not evidence against the content of the conjecture.
-- Result B proves the conjecture, with a corrected exit hypothesis, for networks **without hyperedge feeds**. In those networks every feeding cycle goes through a slow edge.
-- Result C extends the proof to cycles through hyperedges, the second mechanism named by the authors, **provided the species of those cycles start below level 0** (hypotheses (H0) and (H1)). When they start at level 0, for instance when every entry value is 0, the question remains **open**; §4.5 says where the proof blocks.
+- This is a research note. It has not been peer reviewed, and no human has checked the proofs yet.
+- **Restated exit hypothesis.** Everything below proves Conjecture 3.7 with its exit clause read as "τ_ex < T and **s_C(τ_ex) > 0 for at least one C ∈ E**". The literal clause ("for every C ∈ E*") is vacuous when E* = ∅, which cyclic feeding allows. Result A shows that the literal clause is then false. Its counterexample has a zero exit rate, which the paper excludes "for simplicity", and it is not transversal in the sense of the paper's Definition 3.4. Result A says the exit hypothesis must be restated; it is not evidence against the content of the conjecture.
+- With that reading, the conjecture is proved in all cases, in four steps:
+  - Result B, §3: networks without hyperedge feeds.
+  - Result C, §4.1–4.4: cycles through hyperedges whose species start below level 0.
+  - Theorem D, §4.5: the start at level 0, the paper's model case, and entries of size e^{−M/ε} with M → ∞.
+- Two separate AI referees reviewed the whole chain. They found no error, and their gaps are fixed below. The most fragile point is the comparison inequality (★) with its a priori bootstrap, which we take from the paper's proof of Theorem 3.5 (§8).
+- The error order O(ε log 1/ε) of the paper's §8 is not addressed.
 - Tags: [P] proved here; [C] quoted from the source after reading it; [N] numerical check only.
 
 ## 1. The question
@@ -219,7 +223,7 @@ This proves part 2. ∎
 
 **Hypothesis (H0).** ψ_C(0) < 0 for every C ∈ H. For instance, all components of H have entry values a_C < 0 and are not fed at level 0 at τ = 0.
 
-**Hypothesis (H1).** z_C(0) = 0 for every component C with ψ_C ≡ −∞. Such components form a siphon: a feed into one of them has a siphon reactant in another, since otherwise its offering would be finite. So z stays 0 there, and they can be discarded. All other components have ψ_C finite on [0, T]. (H1) avoids an entry that is positive but of size e^{−M/ε} with M → ∞. The referee sketched how to remove (H1): use v = −M + 2Kτ + μ on those components. This is not written out here.
+**Hypothesis (H1).** z_C(0) = 0 for every component C with ψ_C ≡ −∞. Such components form a siphon: a feed into one of them has a siphon reactant in another, since otherwise its offering would be finite. So z stays 0 there, and they can be discarded. All other components have ψ_C finite on [0, T]. (H1) avoids an entry that is positive but of size e^{−M/ε} with M → ∞. Step 0 of §4.5 removes (H1); (H0) is removed there too.
 
 **Theorem C.** Under (S1), (S2), s(0) < 0, (H0) and (H1), with entries as in Theorem 3.5 and ψ the least solution of (3), parts 1 and 2 of Theorem B hold (part 1 on [0, τ_ex − η] if a_C ≥ F_C(ψ(0)) for all C, otherwise on [θ, τ_ex − η]).
 
@@ -244,7 +248,7 @@ If n ≥ 2, Σ w_i g_i = (n − 1)(−ψ_{C_0}) − Σ w_i O_i ≥ c_H. If n = 1
 - *No jump from the left.* Let ℓ = lim_{σ↑τ*} ψ(σ) (the limit exists since ψ_C + Kσ is nondecreasing). By continuity of F and ψ_C(σ) ≥ F_C(ψ(σ)), ℓ ≥ F(ℓ). The least solution is the supremum of the Kleene iterates T^k(⊥), each continuous and ≤ ψ; by induction T^k(⊥)(τ*) ≤ max(ℓ, F(T^{k−1}(⊥)(τ*))) ≤ max(ℓ, F(ℓ)) = ℓ. So ψ(τ*) ≤ ℓ, and ψ(τ*) ≥ ℓ holds since ψ + K· is nondecreasing.
 - *Right derivative.* Fix τ ∈ J. Call a feed *tight at τ* if its gap at τ is 0. By Lemma 3 (used here only at the single time τ, where it needs no continuity), the tight feeds contain no hyperedge cycle. So the system λ_C ≥ K, λ_C ≥ λ_D (tight linear feed D → C), λ_C ≥ y_r·λ (tight hyperedge r into C) has a finite least solution, with λ ≤ Y^N K (its cycles are linear, with gain 1 and no offset, and a chain through the acyclic hyperedges multiplies by at most Y each time, at most N times). Put u_C(σ) = ψ_C(σ) for σ ≤ τ and u_C(σ) = ψ_C(τ) + λ_C(σ − τ) for σ ∈ [τ, τ + t_0]. For t_0 small (depending on τ), loose feeds keep a positive gap and tight ones are satisfied by the choice of λ, so u is a pre-fixed point of (3) on [0, τ + t_0] (u_C − Ψ_C nondecreasing, u_C ≥ F_C(u) pointwise, u_C(0) ≥ a_C). The least solution lies below every pre-fixed point, so ψ_C(τ + t) ≤ ψ_C(τ) + Y^N K t for t ≤ t_0.
 - A function g = ψ_C + K· that is nondecreasing, has no jump from the left and satisfies D^+ g ≤ Y^N K + K everywhere is Lipschitz with that constant.
-- The pointwise use of Lemma 3 needs ψ_C(τ) < 0 for C ∈ H. Before the first zero of the Perron integral this follows from ψ ≤ ∫_0^τ s: the Perron integral, or 0 if that is larger, is a pre-fixed point of (3). After that, a continuation argument on the first time where continuity could fail uses only the definition of τ_ex. ∎
+- The pointwise use of Lemma 3 needs ψ_C(τ) < 0 for C ∈ H. Near τ = 0 this follows from Step 1(b) of §4.5: ψ ≤ ψ̄ − (s_0/2)τ. After that, a continuation argument works. The supremum of the interval where ψ is continuous cannot be below τ_ex, because of the absence of left jumps, the definition of τ_ex and the right-derivative bound at that point. ∎
 
 ### 4.3 Upper bound [P]
 
@@ -277,39 +281,122 @@ So ℓ·z ≤ W componentwise on J, by the first-touching argument restarted on 
 
 The least solution is the increasing limit of the Kleene iterates T^k(⊥), which are continuous; ψ is continuous (Lemma 4), so by Dini the convergence is uniform on J. Each iterate is a finite maximum, over tree shapes, of a supremum over switching times, where a tree shape is a finite derivation tree (a node is a feed, a hyperedge node has one child per siphon reactant molecule). Along one tree the lower half of the proof of Theorem 3.5 applies node by node: at a hyperedge node, R_C ≥ κ_r Π_j z_j^{y_j} ≥ κ_r Π_j (c_1 Z_{c(j)}(τ − ε))^{y_j}, and Laplace's principle gives the sum of the children's levels. Uniformity over trees uses a grid and the Lipschitz bound, as in §3.4. The exit argument of §3.5 uses only the upper bound on J and the own-block growth of one C ∈ E, so it is unchanged, except that the Lipschitz constant K there becomes Λ_L (Lemma 4 holds on [0, τ_ex) with a constant independent of η). So take η < s_0 h/(4Λ_L). ∎
 
-### 4.5 Where the general case blocks
+### 4.5 Start at level 0: removing (H0) and (H1) [P]
 
-(H0) excludes the model case of the paper, where every a_C = 0, as soon as a hyperedge cycle exists.
+**Theorem D.** Assume (S1), (S2), s(0) < 0 and entries as in Theorem 3.5: ε log Z_C(0) → a_C ∈ [−∞, 0], max a_C = 0, |z(0)|₁ ≤ ρ ≤ ρ_0. Let ψ be the least solution of (3). Then parts 1 and 2 of Theorem B hold, with no hypothesis on the feeds: no (L), no (H0), no (H1).
 
-Without (H0), a component of a hyperedge cycle starts at level 0, and the margin of Lemma 3 vanishes at τ = 0.
+Together with Result A, this settles Conjecture 3.7, provided its exit clause is read as "s_C(τ_ex) > 0 for some C ∈ E".
 
-- Near τ = 0 the least solution is asymptotically linear, ψ(τ) = −kτ + o(τ), by scale invariance of the frozen-rate problem. So the pattern of tight feeds is eventually constant, and the amplification over many intervals that an earlier draft of this note described does not occur.
-- The real obstruction is at τ = 0 itself. An additive offset β there cannot coexist with a hyperedge cycle of zero margin.
-- A multiplicative offset ζ = λτζ̂ is possible, because on the real scale W(0) = 1 > ρ ≥ |z(0)|. It fails in a boundary layer τ ≲ ε log(1/ε). There, the prefactors ε^{−(y·π − π_C)} of the potentials beat the margin e^{−λτ/ε}. At τ = 0 a cycle made of a fast edge and a hyperedge would need a rate slack of order √(Kκρ).
+The proof first shows, in a layer [0, θ_1], that φ ≤ (1 − λ)ψ + o(1). The offset λ|ψ| is *multiplicative*: it vanishes at level 0, and it is compatible with hyperedges, because y·((1 − λ)ψ) = (1 − λ) y·ψ. At θ_1 every level is already below 0, so (H0) holds from θ_1 on, and §4.3 takes over with an additive offset β. The layer has length θ_1, fixed before λ; §4.3 only needs β small for the problem restarted at θ_1. So λ can be chosen after θ_1. That breaks the circle described by the referee of §4.
 
-A possible route, not checked:
-1. In the fast-time layer, use a supersolution on the real scale, with a slack that decays in time and whose integral is O(ε).
-2. On (p ε log(1/ε)/λ, θ_0], use ζ = λτζ̂ with the constant tight pattern.
-3. From θ_0 on, run §4.3. λ can be chosen after θ_0, since n_J depends on θ_0 but not on λ.
+**Notation.**
+- ψ̄ is the least fixed point of ψ̄_C = max(a_C, F_C(ψ̄)), where F_C(ψ) is ψ_D for a linear feed D → C and y_r·ψ for a hyperedge r.
+- The source writes s_C(τ) = s(Λ_CC(u_0(τ))) for the Perron root of block C, and s(τ) = max_C s_C(τ), and assumes s(0) < 0 [C]. So s_0 := −max_C s_C(0) > 0.
+- Fix θ_1 > 0 with s_C(u_0(τ)) ≤ −s_0/2 on [0, θ_1] for all C.
 
-**Numerical check** [N] in the uncovered case. Script [src/hyper_boucle.py](src/hyper_boucle.py), output [src/hyper_boucle_sortie.txt](src/hyper_boucle_sortie.txt). Network: s_1 = u − 3, s_2 = −c_2, fast edge X1 → X2, and the fast hyperedge 2X2 → 2X2 + X1, which feeds X1 at level 2ψ_2. Entry a_1 = 0, so (H0) fails. Least solution by Kleene iteration on a grid: τ_ex = 5.2362 (c_2 = 0.5) and 5.8285 (c_2 = 1); without the hyperedge, 6. Simulated τ_ε for ε = 0.05 … 0.0025: 5.317 → 5.2385 and 5.886 → 5.8301. The script computes the least solution with a_2 = −∞, while the simulation starts at z_2(0) = 10⁻⁶ρ, so a_2 = 0. This is harmless: ψ_2(0) = ψ_1(0) through the fast edge. The script imposes u = τ instead of simulating u.
+**Step 0: reduction to finite levels** [P]. Let S = {C : ψ_C ≡ −∞}.
+- A component's level is finite at some time if and only if it is finite at time 0. The reason is that finiteness spreads along feeds at the instant σ = τ.
+- So S is closed under being fed: a linear feed into S comes from S, and a hyperedge into S has a siphon reactant in S.
+- Replace a_C by −M_S on S, and call the new least solution ψ^M ≥ ψ. M_S is fixed before λ in the order of constants below. Then the following χ is a pre-fixed point of (3) on [0, τ_ex − η], for M_S > KT + max_{C∉S} sup|ψ_C|:
+  - χ = ψ off S;
+  - χ_C(τ) = −M_S + Kτ on S.
+- Proof that χ is a pre-fixed point:
+  - On S, every feed has a reactant in S, with the other reactants ≤ 0, so it offers at most −M_S + Kσ + K(τ − σ).
+  - Off S, a feed with a reactant in S offers at most −M_S + KT, which is less than ψ_C(τ). Any other feed satisfies (3) already.
+- Hence ψ^M = ψ off S, and ψ^M ≤ −M_S + KT on S. The exit time τ_ex is the same for both problems.
+- The upper bound uses only limsup ε log Z_C(0) ≤ a_C. Under that assumption the problem with entries −M_S on S has the same data. So the upper bound for finite entries gives φ ≤ ψ + o(1) off S and φ_C ≤ −M_S + KT + o(1) on S, for every M_S.
+- The lower bound concerns only components off S.
+- So from now on every ψ̄_C is finite. This removes (H1).
 
-The referee ran independent simulations (Kleene iteration on a grid, and LSODA in log coordinates) with every entry at level 0, where (H0) fails. The networks were:
+**Step 1: the least solution near τ = 0** [P].
+- (a) ψ(0) = ψ̄. Equation (3) is causal, and at τ = 0 it reduces to the fixed-point equation, so ψ(0) ≥ ψ̄. Equality follows from (b), which gives a pre-fixed point equal to ψ̄ at τ = 0.
+- (b) ψ ≤ ψ̄ − (s_0/2)τ on [0, θ_1]. To see this, check that χ = ψ̄ − (s_0/2)τ is a pre-fixed point on [0, θ_1], using Ψ_C(σ, τ) ≤ −(s_0/2)(τ − σ):
+  - entry term: a_C + Ψ_C(0, τ) ≤ ψ̄_C − (s_0/2)τ;
+  - linear feed: ψ̄_D − (s_0/2)σ − (s_0/2)(τ − σ) ≤ ψ̄_C − (s_0/2)τ;
+  - hyperedge: y·ψ̄ − |y|(s_0/2)σ − (s_0/2)(τ − σ) ≤ ψ̄_C − (s_0/2)τ.
+  
+  In particular, every finite level is < 0 on (0, θ_1]. With the definition of τ_ex, it is < 0 on (0, τ_ex).
+- (c) Pointwise, for every τ, ψ_C(τ) ≥ ψ_D(τ) for a linear feed and ψ_C(τ) ≥ y·ψ(τ) for a hyperedge: take σ = τ in (3). Moreover, ψ_C − Ψ_C(0, ·) is nondecreasing, so D_+ψ_C ≥ s_C everywhere, in the Dini sense.
+- (d) **Lemma 4 holds without (H0).** Its proof uses Lemma 3 only at single times τ > 0, where it needs ψ_C(τ) < 0 for C ∈ H; this is (b). At τ = 0, (a) and (b) give ψ(h) − ψ(0) ≤ 0. So ψ is Λ_L-Lipschitz on [0, τ_ex).
+- (e) **Restart.** For θ < τ_ex, the restriction of ψ to [θ, T] is the least solution of (3) started at θ with entries ψ(θ).
+  - It is a solution. Indeed Ψ_C(σ, τ) = Ψ_C(σ, θ) + Ψ_C(θ, τ), so all terms of (3) with σ ≤ θ collapse into ψ_C(θ) + Ψ_C(θ, τ).
+  - It is the least one. Let ψ' be the least restarted solution, so ψ' ≤ ψ. Then ψ on [0, θ] followed by ψ' on [θ, T] solves (3) on [0, T], so it is ≥ ψ.
+
+**Step 2: fast layer [0, εT_1]** [P]. We work with (★) as in §4.3, including the hyperedge terms Kκ_r Π_j (Z_{c(j)}/c)^{y_j}.
+- The fast linear feeds between distinct components form a directed acyclic graph, since components are the strongly connected classes of fast edges.
+- Let ht(C) be the height of C in this graph. For 0 < ϑ_0 ≤ 1 put ṽ_C = ϑ_0^{−ht(C)} ∈ [1, ϑ_0^{−N}]. Then ṽ_D/ṽ_C ≤ ϑ_0 for every fast linear feed D → C.
+- Put W⁰_C = ρ c_0 ṽ_C exp(((1 − λ/2)ψ̄_C − μτ + K∫_0^τ |z|₁)/ε), with μ = s_0/4 and c_0 ≥ 2 max|ℓ_C|.
+- Relative to W⁰_C, with μ = s_0/4:
+  - A fast linear feed contributes ≤ (K²/c) ϑ_0, since ψ̄_D ≤ ψ̄_C.
+  - A slow linear feed contributes ≤ (K²/c) ε ϑ_0^{−N}.
+  - A hyperedge contributes ≤ Kκ c^{−Y} (ρc_0)^{|y|−1} ϑ_0^{−NY} e^{(|y|−1)KMρ}. This uses y·ψ̄ ≤ ψ̄_C and ∫|z|₁ ≤ Mρε (a priori bound, §3.3).
+  - The term e(τ) − K|z|₁ is O(ε).
+- Choose ϑ_0 with N(K²/c)ϑ_0 ≤ s_0/16, then ρ_0 so small that the hyperedge terms add up to ≤ s_0/16, then ε small. Then εW⁰' ≥ (right side of (★)) on [0, εT_1], because −μ ≥ −s_0/2 + 3s_0/16 + O(ε).
+- ϑ_0 and ρ_0 depend only on the network and s_0, not on λ.
+- *Initial data.* If a_C < 0, then Z_C(0) ≤ e^{(a_C + o(1))/ε} < ρ e^{(1−λ/2)a_C/ε} for small ε. If a_C = 0, then Z_C(0) ≤ max|ℓ| ρ. In both cases Z(0) < W⁰(0), since ψ̄ ≥ a.
+- The first-touching argument of §3.3 then gives Z ≤ W⁰ on [0, εT_1]. In particular Z_C(εT_1) ≤ ρ c_0 ϑ_0^{−N} e^{KMρ} e^{−μT_1} e^{(1−λ/2)ψ̄_C/ε}.
+
+**Step 3: layer [εT_1, θ_1], multiplicative offset** [P].
+- Put χ_C(τ) = (1 − λ)ψ_C(τ − εT_1) + K∫_0^τ |z|₁ and W_C = ρ' v_C e^{χ_C/ε}, with v_C = ϑ^{−ht(C)}.
+- *Rate.* By (c), χ_C' ≥ (1 − λ) s_C(τ − εT_1) + K|z|₁ almost everywhere. Since s_C ≤ −s_0/2 there, (1 − λ)s_C = s_C − λ s_C ≥ s_C + λ s_0/2. Replacing s_C(τ − εT_1) by s_C(τ) costs o(1), by uniform continuity of s_C ∘ u_0. So the slack is at least λ s_0/2 − o(1).
+- *Feeds,* relative to W_C, using (c) at the time τ − εT_1:
+  - A fast linear feed contributes ≤ (K²/c)(v_D/v_C) e^{(1−λ)(ψ_D − ψ_C)/ε} ≤ (K²/c) ϑ.
+  - A slow linear feed contributes ≤ (K²/c) ε ϑ^{−N}.
+  - A hyperedge contributes ≤ Kκ c^{−Y} ρ'^{|y|−1} ϑ^{−NY} e^{(|y|−1)KMρ}, since (1 − λ)(y·ψ − ψ_C) ≤ 0.
+- Choose ϑ with N(K²/c)ϑ ≤ λ s_0/16, then ρ' with the hyperedge terms ≤ λ s_0/16, then ε small. The rate inequality holds with slack ≥ λ s_0/4.
+- *No potentials are needed here.* The constant ratios ϑ suffice, because the slack λ s_0/4 is present at every time of the layer, including at τ = εT_1. This is what the ε^{−π} prefactors of §4.3 could not provide near τ = 0.
+- *Start.* W_C(εT_1) ≥ ρ' e^{(1−λ)ψ̄_C/ε} ≥ ρ' e^{(1−λ/2)ψ̄_C/ε}, since ψ̄ ≤ 0 and v ≥ 1. Choose T_1 so large that ρ c_0 ϑ_0^{−N} e^{KMρ} e^{−μT_1} < ρ'. Step 2 then gives Z(εT_1) < W(εT_1).
+- So Z ≤ W on [εT_1, θ_1], and there φ_C ≤ (1 − λ)ψ_C(τ − εT_1) + ε log(ρ' ϑ^{−N}) + O(ρε) ≤ ψ_C(τ) + λM_1 + Λ_L εT_1 + o(1), where M_1 = max over *all* components of the problem with entries −M_S on S of sup_{[0, τ_ex)} |ψ^M_C|, so M_1 ≥ M_S. The hand-off at θ_1 needs the bound on every component.
+- On [0, εT_1], Step 2 gives φ_C ≤ (1 − λ/2)ψ̄_C + o(1) ≤ ψ_C(τ) + λM_1 + Λ_L εT_1 + o(1).
+
+**Step 4: from θ_1 on** [P].
+- By (b), (d) and (e), the problem restarted at θ_1 with entries ψ(θ_1) satisfies (H0), with margin c_H' = min over [θ_1, τ_ex − η] of −max_C ψ_C > 0. Its least solution is ψ.
+- §4.3 applies on J' = [θ_1, τ_ex − η], with the start v_C(θ_1) = ψ_C(θ_1) + β + K∫_0^{θ_1}|z|₁. Its constants γ_1, h, n_J and the admissible β depend on θ_1 and η, but not on λ.
+- Given β and δ admissible for J', take λ ≤ β/(2M_1). Step 3 gives φ(θ_1) ≤ ψ(θ_1) + β/2 + o(1). Potentials π ≥ 0 only enlarge W. So Z(θ_1) < W(θ_1) for small ε.
+- §4.3 gives φ ≤ ψ + B(β, δ) + o(1) on J'.
+- Together with Step 3, φ ≤ ψ + max(B(β, δ), β) + o(1) on [0, τ_ex − η]. Since β and δ are arbitrary, **φ ≤ ψ + o(1) uniformly on [0, τ_ex − η]**.
+
+**A priori bootstrap.** Steps 2 and 3 use ∫_0^τ|z|₁ ≤ Mρε and |z|₁ ≤ 2Kρ. This closes exactly as in §3.3. The set of times up to which both bounds hold is closed and contains [0, εT_1], and Steps 2 to 4 improve both constants, so it is open.
+
+**Step 5: lower bound and exit** [P]. §4.4 used (H0) only through Lemma 4, which holds by Step 1(d). The exit argument of §3.5 uses the upper bound on J and the Lipschitz constant Λ_L. ∎
+
+**Order of the constants:**
+1. θ_1 from s_0, and M_S (Step 0);
+2. η (exit), then β and δ from §4.3 on J';
+3. λ ≤ β/(2M_1);
+4. ϑ, then ρ', then T_1;
+5. ε small.
+
+ρ_0 and ϑ_0 are fixed once and for all, from the network and s_0.
+
+**Numerical check at level 0** [N]. Script [src/niveau_zero.py](src/niveau_zero.py), output [src/niveau_zero_sortie.txt](src/niveau_zero_sortie.txt). The network is the one of [src/hyper_boucle.py](src/hyper_boucle.py), with both entries at level 0 (z_1(0) = z_2(0) = ρ = 0.01), and ε going down from 0.02 to 0.000625. The gap τ_ε − τ_ex is:
+
+| c_2 | h | τ_ex | gap, ε = 0.02 → 0.000625 |
+|---|---|---|---|
+| 0.5 | 1 | 5.2362 | +0.0063, +0.0016, 0.0000, −0.0005, −0.0005, −0.0004 |
+| 1 | 1 | 5.8285 | +0.0046, +0.0010, −0.0002, −0.0004, −0.0004, −0.0004 |
+| 0.2 | 10 | 4.4968 | −0.0301, −0.0173, −0.0098, −0.0055, −0.0031, −0.0018 |
+
+- In the third case the gap halves with ε.
+- In the first two cases, the residual −0.0004 is of the order of the grid step of the least-solution computation (1.75·10⁻⁴) and does not grow as ε decreases.
+- No gap persists.
+
+The referee of §4 had also run independent simulations before Theorem D was proved. (Kleene iteration on a grid, and LSODA in log coordinates) with every entry at level 0, where (H0) fails. The networks were:
 - X1→X2, X1→X3, X2+X3→X1;
 - 2X1→X2, 3X2→X1;
 - a fast edge X1→X2, a slow edge X2→X3, and the hyperedge 2X3→X1.
 
-In every case the simulated exit time tended to the least-solution prediction, for example 4.5408, 4.5059, 4.4984 → 4.4967. This remained true on our network with h up to 100 and entry prefactors down to 10⁻⁸. The conjecture is supported in this case, but not proved.
+In every case the simulated exit time tended to the least-solution prediction, for example 4.5408, 4.5059, 4.4984 → 4.4967. This remained true on our network with h up to 100 and entry prefactors down to 10⁻⁸.
 
 ## 5. What remains open
 
-- **Hyperedge cycles that start at level 0**, i.e. the case excluded by (H0) in Result C. See §4.5 for where the proof blocks; the numerical checks support the conjecture there.
+- **A human, peer-level check** of the whole chain, above all (★) and the bootstrap.
 - **Whether the corrected exit hypothesis is the right one** in the presence of hyperedges.
 - **The error order** O(ε log 1/ε) (§8 of the source), not addressed here.
 
 ## 6. Prior-art search
 
-This search was done on 1 Jan 2027 and repeated before each publication (15:28 and 15:52 UTC). It found no answer. The places consulted were:
+This search is recorded in the working file `huitieme/anteriorite.md` of the project. It was done on 1 Jan 2027 and found no answer. The places consulted were:
 - extended web search;
 - GitHub code, issues and pull requests;
 - OpenAlex (one citing work: H. Lu, *Mode transfer and entry–exit laws…*, Zenodo 10.5281/zenodo.25675370, which treats linear coupled systems and states it does not solve the nonlinear network problem);
@@ -336,9 +423,20 @@ A second referee, also separate and at high effort, reviewed §4 (Result C) alon
 - It corrected the constants and the description of the blocking point in §4.5.
 - Its independent simulations found no counterexample.
 
+A third referee, separate and at high effort, who had not proposed the route of §4.5, then reviewed the whole chain, §2–§4.5:
+- It found no error.
+- It found four small gaps, all fixed above:
+  - the constant M_1 must cover every component;
+  - Step 1(a) needs (b);
+  - the bootstrap must be restated for Theorem D;
+  - a sentence of §4.2 was wrong as written.
+- Its own simulations, with every entry at level 0, used three networks with a hyperedge cycle that is tight at τ = 0, and ε down to 2.5·10⁻⁴. The gap τ_ε − τ_ex went to 0 in every case, for example +0.139, +0.0056, +0.0013.
+- Its verdict is that, with the restated exit clause, the conjecture is proved in all cases, subject to a human check.
+
 ## 8. Most fragile points
 
 - §3.3 relies on (★). That in turn relies on the paper's derivation of the Z_C equation and on internal comparability, which we checked do not use acyclicity but did not re-derive in full.
 - The bootstrap in §3.3 and the path induction in §3.4 are written at the level of detail of the paper's proofs of Theorems 3.1 and 3.5, not line by line.
 - The exit in §3.5 entangles the quantifiers ρ_0, η, h and s_0; the referee judged it the most fragile step.
-- For Result C: hypothesis (H1); and the extension of (★) and of the bootstrap to hyperedge terms, which is stated rather than re-derived.
+- For Results C and D: the extension of (★) and of the bootstrap to hyperedge terms and to the level-0 start, which is stated rather than re-derived.
+- In Theorem D, the hand-off at θ_1 from the multiplicative offset to §4.3; the third referee judged it the most delicate link.
